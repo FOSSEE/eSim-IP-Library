@@ -1,0 +1,30 @@
+* jtag_tap (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_tck0 net__u1_tms0 net__u1_tdi0 net__u1_trst_n0 net__u1_tdo0 net__u1_tdo_en0 jtag_chain_top
+* u2 tck_in tms_in tdi_in trst_n_in net__u1_tck0 net__u1_tms0 net__u1_tdi0 net__u1_trst_n0 adc_bridge_4
+* u3 net__u1_tdo0 net__u1_tdo_en0 tdo_out tdo_en_out dac_bridge_2
+v1 tms_in 0 pwl(0 5 10u 5 10.01u 0 20u 0 20.01u 5 30u 5 30.01u 0 760u 0 760.01u 5 780u 5 780.01u 0 850u 0)
+v2 tdi_in 0 pwl(0 0 50u 0 50.01u 5 90u 5 90.01u 0 110u 0 110.01u 5 130u 5 130.01u 0 850u 0)
+v3 trst_n_in 0 pwl(0 0 12u 0 12.01u 5 850u 5)
+v4 tck_in 0 pulse(0 5 5u 10n 10n 5u 10u)
+a1 [net__u1_tck0 ] [net__u1_tms0 ] [net__u1_tdi0 ] [net__u1_trst_n0 ] [net__u1_tdo0 ] [net__u1_tdo_en0 ] u1
+a2 [tck_in tms_in tdi_in trst_n_in ] [net__u1_tck0 net__u1_tms0 net__u1_tdi0 net__u1_trst_n0 ] u2
+a3 [net__u1_tdo0 net__u1_tdo_en0 ] [tdo_out tdo_en_out ] u3
+* Schematic Name:                             jtag_chain_top, Ngspice Name: jtag_chain_top
+.model u1 jtag_chain_top(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_2, Ngspice Name: dac_bridge
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.000001e-00 0.00085e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end
