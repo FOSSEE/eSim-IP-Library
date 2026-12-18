@@ -1,0 +1,13 @@
+* agc_8bit (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_xin7 net__u1_xin6 net__u1_xin5 net__u1_xin4 net__u1_xin3 net__u1_xin2 net__u1_xin1 net__u1_xin0 net__u1_target7 net__u1_target6 net__u1_target5 net__u1_target4 net__u1_target3 net__u1_target2 net__u1_target1 net__u1_target0 net__u1_yout7 net__u1_yout6 net__u1_yout5 net__u1_yout4 net__u1_yout3 net__u1_yout2 net__u1_yout1 net__u1_yout0 net__u1_gain7 net__u1_gain6 net__u1_gain5 net__u1_gain4 net__u1_gain3 net__u1_gain2 net__u1_gain1 net__u1_gain0 agc
+u2 net__u2_in1 net__u2_in1 net__u2_in1 net__u2_in1 net__u2_in1 net__u2_in1 net__u2_in1 net__u2_in1 net__u1_target7 net__u1_target6 net__u1_target5 net__u1_target4 net__u1_target3 net__u1_target2 net__u1_target1 net__u1_target0 adc_bridge_8
+u3 net__u3_in1 net__u3_in1 net__u3_in1 net__u3_in1 net__u3_in1 net__u3_in1 net__u3_in1 net__u3_in1 net__u1_xin7 net__u1_xin6 net__u1_xin5 net__u1_xin4 net__u1_xin3 net__u1_xin2 net__u1_xin1 net__u1_xin0 adc_bridge_8
+u4 net__u4_in1 net__u4_in2 net__u1_clk0 net__u1_rst0 adc_bridge_2
+u5 net__u1_gain7 net__u1_gain6 net__u1_gain5 net__u1_gain4 net__u1_gain3 net__u1_gain2 net__u1_gain1 net__u1_gain0 g8 g7 g6 g5 g4 g3 g2 g1 dac_bridge_8
+u6 net__u1_yout7 net__u1_yout6 net__u1_yout5 net__u1_yout4 net__u1_yout3 net__u1_yout2 net__u1_yout1 net__u1_yout0 y8 y7 y6 y5 y4 y3 y2 y1 dac_bridge_8
+v1 net__u4_in1 0 pulse
+v2 net__u4_in2 0 pulse
+v3 net__u2_in1 0 DC
+v4 net__u3_in1 0 sine
+.end
