@@ -1,0 +1,90 @@
+* tcam (esim netlist via kicad-cli kicadxml)
+
+r1 net_hitvec7 low 1000000
+r2 net_hitvec6 low 1000000
+r3 net_hitvec5 low 1000000
+r4 net_hitvec4 low 1000000
+r5 net_hitvec11 low 1000000
+r6 net_hitvec10 low 1000000
+r7 net_hitvec9 low 1000000
+r8 net_hitvec8 low 1000000
+r9 net_hitvec15 low 1000000
+r10 net_hitvec14 low 1000000
+r11 net_hitvec13 low 1000000
+r12 net_hitvec12 low 1000000
+r13 net_hitaddr3 low 1000000
+r14 net_hitaddr2 low 1000000
+r15 net_hitaddr1 low 1000000
+r16 net_hitaddr0 low 1000000
+r17 net_hitvec3 low 1000000
+r18 net_hitvec2 low 1000000
+r19 net_hitvec1 low 1000000
+r20 net_hitvec0 low 1000000
+r21 net_hit low 1000000
+* u1 net__u1_clk0 net__u1_rst_n0 net__u1_wren0 net__u1_wraddr3 net__u1_wraddr2 net__u1_wraddr1 net__u1_wraddr0 net__u1_wrdata7 net__u1_wrdata6 net__u1_wrdata5 net__u1_wrdata4 net__u1_wrdata3 net__u1_wrdata2 net__u1_wrdata1 net__u1_wrdata0 net__u1_wrmask7 net__u1_wrmask6 net__u1_wrmask5 net__u1_wrmask4 net__u1_wrmask3 net__u1_wrmask2 net__u1_wrmask1 net__u1_wrmask0 net__u1_searchkey7 net__u1_searchkey6 net__u1_searchkey5 net__u1_searchkey4 net__u1_searchkey3 net__u1_searchkey2 net__u1_searchkey1 net__u1_searchkey0 net__u1_hit0 net__u1_hitaddr3 net__u1_hitaddr2 net__u1_hitaddr1 net__u1_hitaddr0 net__u1_hitvec15 net__u1_hitvec14 net__u1_hitvec13 net__u1_hitvec12 net__u1_hitvec11 net__u1_hitvec10 net__u1_hitvec9 net__u1_hitvec8 net__u1_hitvec7 net__u1_hitvec6 net__u1_hitvec5 net__u1_hitvec4 net__u1_hitvec3 net__u1_hitvec2 net__u1_hitvec1 net__u1_hitvec0 tcam_controller
+* u2 net__u2_in1 net__u2_in2 net__u2_in3 net__u1_clk0 net__u1_rst_n0 net__u1_wren0 adc_bridge_3
+* u3 low low low net__u3_in4 net__u1_wraddr3 net__u1_wraddr2 net__u1_wraddr1 net__u1_wraddr0 adc_bridge_4
+* u4 high low high low low net__u4_in6 low net__u4_in8 net__u1_wrdata7 net__u1_wrdata6 net__u1_wrdata5 net__u1_wrdata4 net__u1_wrdata3 net__u1_wrdata2 net__u1_wrdata1 net__u1_wrdata0 adc_bridge_8
+* u5 low low low low net__u5_in5 net__u5_in6 net__u5_in7 net__u5_in8 net__u1_wrmask7 net__u1_wrmask6 net__u1_wrmask5 net__u1_wrmask4 net__u1_wrmask3 net__u1_wrmask2 net__u1_wrmask1 net__u1_wrmask0 adc_bridge_8
+* u6 high net__u6_in2 high net__u6_in4 net__u6_in5 high net__u6_in7 high net__u1_searchkey7 net__u1_searchkey6 net__u1_searchkey5 net__u1_searchkey4 net__u1_searchkey3 net__u1_searchkey2 net__u1_searchkey1 net__u1_searchkey0 adc_bridge_8
+* u7 net__u1_hit0 net_hit dac_bridge_1
+* u8 net__u1_hitaddr3 net__u1_hitaddr2 net__u1_hitaddr1 net__u1_hitaddr0 net_hitaddr3 net_hitaddr2 net_hitaddr1 net_hitaddr0 dac_bridge_4
+* u9 net__u1_hitvec15 net__u1_hitvec14 net__u1_hitvec13 net__u1_hitvec12 net__u1_hitvec11 net__u1_hitvec10 net__u1_hitvec9 net__u1_hitvec8 net_hitvec15 net_hitvec14 net_hitvec13 net_hitvec12 net_hitvec11 net_hitvec10 net_hitvec9 net_hitvec8 dac_bridge_8
+* u10 net__u1_hitvec7 net__u1_hitvec6 net__u1_hitvec5 net__u1_hitvec4 net__u1_hitvec3 net__u1_hitvec2 net__u1_hitvec1 net__u1_hitvec0 net_hitvec7 net_hitvec6 net_hitvec5 net_hitvec4 net_hitvec3 net_hitvec2 net_hitvec1 net_hitvec0 dac_bridge_8
+v1 net__u2_in1 low pulse(0 5 0 0.0000000001 0.0000000001 0.000000005 0.00000001)
+v2 net__u2_in2 low pulse(0 5 0.00000003 0.0000000001 0.0000000001 0.000005 0.00001)
+v3 net__u3_in4 low pwl(0 0 0.00000005 0 0.000000051 5 0.00000009 5 0.000000091 0 0.0000002 0)
+v4 net__u2_in3 low pwl(0 0 0.00000005 0 0.000000051 5 0.00000009 5 0.000000091 0 0.0000002 0)
+v5 net__u4_in6 low pwl(0 0 0.00000005 0 0.000000051 5 0.00000009 5 0.000000091 0 0.0000002 0)
+v6 net__u4_in8 low pwl(0 0 0.00000005 0 0.000000051 5 0.00000009 5 0.000000091 0 0.0000002 0)
+v7 net__u5_in5 low pwl(0 0 0.0000002 0)
+v8 net__u5_in6 low pwl(0 0 0.0000002 0)
+v9 net__u5_in7 low pwl(0 0 0.0000002 0)
+v10 net__u5_in8 low pwl(0 0 0.0000002 0)
+v11 net__u6_in2 low pwl(0 0 0.00000016 0 0.000000161 5 0.0000002 5)
+v12 net__u6_in4 low pwl(0 0 0.00000016 0 0.000000161 5 0.0000002 5)
+v13 net__u6_in5 low pwl(0 0 0.00000016 0 0.000000161 5 0.0000002 5)
+v14 net__u6_in7 low pwl(0 0 0.00000016 0 0.000000161 5 0.0000002 5)
+v15 high low  dc 5
+a1 [net__u1_clk0 ] [net__u1_rst_n0 ] [net__u1_wren0 ] [net__u1_wraddr3 net__u1_wraddr2 net__u1_wraddr1 net__u1_wraddr0 ] [net__u1_wrdata7 net__u1_wrdata6 net__u1_wrdata5 net__u1_wrdata4 net__u1_wrdata3 net__u1_wrdata2 net__u1_wrdata1 net__u1_wrdata0 ] [net__u1_wrmask7 net__u1_wrmask6 net__u1_wrmask5 net__u1_wrmask4 net__u1_wrmask3 net__u1_wrmask2 net__u1_wrmask1 net__u1_wrmask0 ] [net__u1_searchkey7 net__u1_searchkey6 net__u1_searchkey5 net__u1_searchkey4 net__u1_searchkey3 net__u1_searchkey2 net__u1_searchkey1 net__u1_searchkey0 ] [net__u1_hit0 ] [net__u1_hitaddr3 net__u1_hitaddr2 net__u1_hitaddr1 net__u1_hitaddr0 ] [net__u1_hitvec15 net__u1_hitvec14 net__u1_hitvec13 net__u1_hitvec12 net__u1_hitvec11 net__u1_hitvec10 net__u1_hitvec9 net__u1_hitvec8 net__u1_hitvec7 net__u1_hitvec6 net__u1_hitvec5 net__u1_hitvec4 net__u1_hitvec3 net__u1_hitvec2 net__u1_hitvec1 net__u1_hitvec0 ] u1
+a2 [net__u2_in1 net__u2_in2 net__u2_in3 ] [net__u1_clk0 net__u1_rst_n0 net__u1_wren0 ] u2
+a3 [low low low net__u3_in4 ] [net__u1_wraddr3 net__u1_wraddr2 net__u1_wraddr1 net__u1_wraddr0 ] u3
+a4 [high low high low low net__u4_in6 low net__u4_in8 ] [net__u1_wrdata7 net__u1_wrdata6 net__u1_wrdata5 net__u1_wrdata4 net__u1_wrdata3 net__u1_wrdata2 net__u1_wrdata1 net__u1_wrdata0 ] u4
+a5 [low low low low net__u5_in5 net__u5_in6 net__u5_in7 net__u5_in8 ] [net__u1_wrmask7 net__u1_wrmask6 net__u1_wrmask5 net__u1_wrmask4 net__u1_wrmask3 net__u1_wrmask2 net__u1_wrmask1 net__u1_wrmask0 ] u5
+a6 [high net__u6_in2 high net__u6_in4 net__u6_in5 high net__u6_in7 high ] [net__u1_searchkey7 net__u1_searchkey6 net__u1_searchkey5 net__u1_searchkey4 net__u1_searchkey3 net__u1_searchkey2 net__u1_searchkey1 net__u1_searchkey0 ] u6
+a7 [net__u1_hit0 ] [net_hit ] u7
+a8 [net__u1_hitaddr3 net__u1_hitaddr2 net__u1_hitaddr1 net__u1_hitaddr0 ] [net_hitaddr3 net_hitaddr2 net_hitaddr1 net_hitaddr0 ] u8
+a9 [net__u1_hitvec15 net__u1_hitvec14 net__u1_hitvec13 net__u1_hitvec12 net__u1_hitvec11 net__u1_hitvec10 net__u1_hitvec9 net__u1_hitvec8 ] [net_hitvec15 net_hitvec14 net_hitvec13 net_hitvec12 net_hitvec11 net_hitvec10 net_hitvec9 net_hitvec8 ] u9
+a10 [net__u1_hitvec7 net__u1_hitvec6 net__u1_hitvec5 net__u1_hitvec4 net__u1_hitvec3 net__u1_hitvec2 net__u1_hitvec1 net__u1_hitvec0 ] [net_hitvec7 net_hitvec6 net_hitvec5 net_hitvec4 net_hitvec3 net_hitvec2 net_hitvec1 net_hitvec0 ] u10
+* Schematic Name:                             tcam_controller, Ngspice Name: tcam_controller
+.model u1 tcam_controller(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u5 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_4, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u9 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u10 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.000000005e-00 0.0000002e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end
