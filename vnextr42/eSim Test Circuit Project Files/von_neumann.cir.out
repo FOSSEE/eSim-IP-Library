@@ -1,0 +1,32 @@
+* von_neumann (esim netlist via kicad-cli kicadxml)
+
+r1 rnd_bit 0 100000
+r2 rnd_valid 0 100000
+* u1 net__u1_clk0 net__u1_rst_n0 net__u1_raw_bit_in0 net__u1_raw_valid_in0 net__u1_rnd_bit_out0 net__u1_rnd_valid_out0 von_neumann_extractor
+* u2 net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u1_clk0 net__u1_rst_n0 net__u1_raw_bit_in0 net__u1_raw_valid_in0 adc_bridge_4
+* u3 net__u1_rnd_bit_out0 net__u1_rnd_valid_out0 rnd_bit rnd_valid dac_bridge_2
+v1 net__u2_in1 0 pulse(0 5 0 0.000000001 0.000000001 0.000005 0.00001)
+v2 net__u2_in2 0 pulse(0 5 0.000015 0.000000001 0.000000001 0.01 0.02)
+v3 net__u2_in3 0 pulse(0 5 0.000025 0.000000001 0.000000001 0.00002 0.00004)
+v4 net__u2_in4 0  dc 5
+a1 [net__u1_clk0 ] [net__u1_rst_n0 ] [net__u1_raw_bit_in0 ] [net__u1_raw_valid_in0 ] [net__u1_rnd_bit_out0 ] [net__u1_rnd_valid_out0 ] u1
+a2 [net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 ] [net__u1_clk0 net__u1_rst_n0 net__u1_raw_bit_in0 net__u1_raw_valid_in0 ] u2
+a3 [net__u1_rnd_bit_out0 net__u1_rnd_valid_out0 ] [rnd_bit rnd_valid ] u3
+* Schematic Name:                             von_neumann_extractor, Ngspice Name: von_neumann_extractor
+.model u1 von_neumann_extractor(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_2, Ngspice Name: dac_bridge
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.0000001e-00 0.0002e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end
