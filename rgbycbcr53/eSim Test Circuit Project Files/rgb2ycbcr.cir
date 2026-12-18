@@ -1,0 +1,38 @@
+* rgb2ycbcr (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 net__u8_out2 low 100k
+r2 net__u8_out3 low 100k
+r3 net__u8_out4 low 100k
+r4 net__u8_out5 low 100k
+r5 net__u8_out6 low 100k
+r6 net__u8_out7 low 100k
+r7 net__u7_out2 low 100k
+r8 net__u7_out3 low 100k
+r9 net__u7_out4 low 100k
+r10 net__u7_out5 low 100k
+r11 net__u7_out6 low 100k
+r12 net__u7_out7 low 100k
+r13 net__u6_out2 low 100k
+r14 net__u6_out3 low 100k
+r15 net__u6_out4 low 100k
+r16 net__u6_out5 low 100k
+r17 net__u6_out6 low 100k
+r18 net__u6_out7 low 100k
+u1 net__u1_clk0 net__u1_rst0 net__u1_r7 net__u1_r6 net__u1_r5 net__u1_r4 net__u1_r3 net__u1_r2 net__u1_r1 net__u1_r0 net__u1_g7 net__u1_g6 net__u1_g5 net__u1_g4 net__u1_g3 net__u1_g2 net__u1_g1 net__u1_g0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 net__u1_cb7 net__u1_cb6 net__u1_cb5 net__u1_cb4 net__u1_cb3 net__u1_cb2 net__u1_cb1 net__u1_cb0 net__u1_cr7 net__u1_cr6 net__u1_cr5 net__u1_cr4 net__u1_cr3 net__u1_cr2 net__u1_cr1 net__u1_cr0 rgb2ycbcr
+u2 high high high high high high high high net__u1_r7 net__u1_r6 net__u1_r5 net__u1_r4 net__u1_r3 net__u1_r2 net__u1_r1 net__u1_r0 adc_bridge_8
+u3 high high high high high high high high net__u1_g7 net__u1_g6 net__u1_g5 net__u1_g4 net__u1_g3 net__u1_g2 net__u1_g1 net__u1_g0 adc_bridge_8
+u4 high high high high high high high high net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 adc_bridge_8
+u5 net__u5_in1 net__u5_in2 net__u1_clk0 net__u1_rst0 adc_bridge_2
+u6 net__u1_cr7 net__u1_cr6 net__u1_cr5 net__u1_cr4 net__u1_cr3 net__u1_cr2 net__u1_cr1 net__u1_cr0 net__u6_out1 net__u6_out2 net__u6_out3 net__u6_out4 net__u6_out5 net__u6_out6 net__u6_out7 net__u6_out8 dac_bridge_8
+u7 net__u1_cb7 net__u1_cb6 net__u1_cb5 net__u1_cb4 net__u1_cb3 net__u1_cb2 net__u1_cb1 net__u1_cb0 net__u7_out1 net__u7_out2 net__u7_out3 net__u7_out4 net__u7_out5 net__u7_out6 net__u7_out7 net__u7_out8 dac_bridge_8
+u8 net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 net__u8_out1 net__u8_out2 net__u8_out3 net__u8_out4 net__u8_out5 net__u8_out6 net__u8_out7 net__u8_out8 dac_bridge_8
+u9 net__u6_out8 plot_v1
+u10 net__u6_out1 plot_v1
+u11 net__u7_out8 plot_v1
+u12 net__u7_out1 plot_v1
+u13 net__u8_out8 plot_v1
+u14 net__u8_out1 plot_v1
+v1 net__u5_in1 low pulse
+v2 net__u5_in2 low pulse
+v3 high low DC
+.end
