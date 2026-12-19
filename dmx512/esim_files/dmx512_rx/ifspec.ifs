@@ -1,0 +1,126 @@
+
+        /*
+        SUMMARY: This file is auto generated and it contains the interface
+         specification for the code model. */
+
+        NAME_TABLE:
+        C_Function_Name: cm_dmx512_rx
+        Spice_Model_Name: dmx512_rx
+        Description: "Model generated from Verilog code dmx512_rx.v" 
+
+
+PORT_TABLE:
+Port_Name:	clk
+Description:	"input port clk"
+Direction:	in
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	reset
+Description:	"input port reset"
+Direction:	in
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_serial
+Description:	"input port rx_serial"
+Direction:	in
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+
+PORT_TABLE:
+Port_Name:	rx_data
+Description:	"output port rx_data"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[8 8]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_channel_index
+Description:	"output port rx_channel_index"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[8 8]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_data_valid
+Description:	"output port rx_data_valid"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_frame_valid
+Description:	"output port rx_frame_valid"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_break_detected
+Description:	"output port rx_break_detected"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+PORT_TABLE:
+Port_Name:	rx_error
+Description:	"output port rx_error"
+Direction:	out
+Default_Type:	d
+Allowed_Types:	[d]
+Vector:	yes
+Vector_Bounds:	[1 1]
+Null_Allowed:	no
+
+
+
+
+        PARAMETER_TABLE:
+        Parameter_Name:     instance_id                  input_load
+        Description:        "instance_id"                "input load value (F)"
+        Data_Type:          real                         real
+        Default_Value:      0                            1.0e-12
+        Limits:             -                            -
+        Vector:              no                          no
+        Vector_Bounds:       -                           -
+        Null_Allowed:       yes                          yes
+
+        PARAMETER_TABLE:
+        Parameter_Name:     rise_delay                  fall_delay
+        Description:        "rise delay"                "fall delay"
+        Data_Type:          real                        real
+        Default_Value:      1.0e-9                      1.0e-9
+        Limits:             [1e-12 -]                   [1e-12 -]
+        Vector:              no                          no
+        Vector_Bounds:       -                           -
+        Null_Allowed:       yes                         yes
+
+        

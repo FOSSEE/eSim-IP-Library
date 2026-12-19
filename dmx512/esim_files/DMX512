@@ -1,0 +1,20 @@
+*
+
+.subckt DMX512
+
+
+U3 __U3
+U2 __U2
+U4 __U4
+Vv3 Net-_U7-IN1_ GND PULSE( 0 5 150n 1n 1n 40n 10m ) 
+U8 __U8
+Vv2 Net-_U6-IN1_ GND PULSE( 0 5 0 1n 1n 100n 10m ) 
+U7 __U7
+U5 __U5
+Vv1 Net-_U5-IN1_ GND PULSE( 0 5 0 1n 1n 10n 20n ) 
+U6 __U6
+U9 __U9
+U10 __U10
+U1 __U1
+
+.ends
