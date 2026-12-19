@@ -1,0 +1,82 @@
+* hardware_priority_queue (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_enqueue0 net__u1_dequeue0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_priority_in3 net__u1_priority_in2 net__u1_priority_in1 net__u1_priority_in0 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 net__u1_priority_out3 net__u1_priority_out2 net__u1_priority_out1 net__u1_priority_out0 net__u1_full0 net__u1_empty0 net__u1_valid0 hardware_priority_queue
+* u2 clk rst enqueue dequeue data_7 data_6 data_5 data_4 net__u1_clk0 net__u1_rst0 net__u1_enqueue0 net__u1_dequeue0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 adc_bridge_8
+* u3 data_3 data_2 data_1 data_0 priority_3 priority_2 priority_1 priority_0 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_priority_in3 net__u1_priority_in2 net__u1_priority_in1 net__u1_priority_in0 adc_bridge_8
+* u4 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 out_7 out_6 out_5 out_4 out_3 out_2 out_1 out_0 dac_bridge_8
+* u5 net__u1_priority_out3 net__u1_priority_out2 net__u1_priority_out1 net__u1_priority_out0 net__u1_full0 net__u1_empty0 net__u1_valid0 priority_out3 priority_out2 priority_out1 priority_out0 full empty valid dac_bridge_7
+* u6 out_7 plot_v1
+* u7 out_6 plot_v1
+* u8 out_5 plot_v1
+* u9 out_4 plot_v1
+* u10 out_3 plot_v1
+* u11 out_2 plot_v1
+* u12 out_1 plot_v1
+* u13 out_0 plot_v1
+* u14 priority_out3 plot_v1
+* u15 priority_out2 plot_v1
+* u16 priority_out1 plot_v1
+* u17 priority_out0 plot_v1
+* u18 full plot_v1
+* u19 empty plot_v1
+* u20 valid plot_v1
+v1 clk 0 pulse(0 5 0 1n 1n 5u 10u)
+v2 rst 0 pulse(5 0 2u 1n 1n 1m 2m)
+v3 enqueue 0 pwl(0 0 9u 0 9.1u 5 10.9u 5 11u 0 19u 0 19.1u 5 20.9u 5 21u 0 29u 0 29.1u 5 30.9u 5 31u 0 59u 0 59.1u 5 60.9u 5 61u 0)
+v4 dequeue 0 pwl(0 0 49u 0 49.1u 5 50.9u 5 51u 0 59u 0 59.1u 5 60.9u 5 61u 0)
+v5 data_7 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 0 59.1u 0 59.101u 5)
+v6 data_6 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 0 29.1u 0 29.101u 0 59.1u 0 59.101u 5)
+v7 data_5 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 5 59.1u 5 59.101u 5)
+v8 data_4 0 pwl(0 0 9.1u 0 9.101u 5 19.1u 5 19.101u 0 29.1u 0 29.101u 5 59.1u 5 59.101u 0)
+v9 data_3 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 0 29.1u 0 29.101u 5 59.1u 5 59.101u 0)
+v10 data_2 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 5 59.1u 5 59.101u 5)
+v11 data_1 0 pwl(0 0 9.1u 0 9.101u 5 19.1u 5 19.101u 0 29.1u 0 29.101u 0 59.1u 0 59.101u 5)
+v12 data_0 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 0 59.1u 0 59.101u 5)
+v13 priority_3 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 0 59.1u 0 59.101u 5)
+v14 priority_2 0 pwl(0 0 9.1u 0 9.101u 0 19.1u 0 19.101u 5 29.1u 5 29.101u 5 59.1u 5 59.101u 0)
+v15 priority_1 0 pwl(0 0 9.1u 0 9.101u 5 19.1u 5 19.101u 0 29.1u 0 29.101u 5 59.1u 5 59.101u 0)
+v16 priority_0 0 pwl(0 0 9.1u 0 9.101u 5 19.1u 5 19.101u 0 29.1u 0 29.101u 5 59.1u 5 59.101u 5)
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_enqueue0 ] [net__u1_dequeue0 ] [net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 ] [net__u1_priority_in3 net__u1_priority_in2 net__u1_priority_in1 net__u1_priority_in0 ] [net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 ] [net__u1_priority_out3 net__u1_priority_out2 net__u1_priority_out1 net__u1_priority_out0 ] [net__u1_full0 ] [net__u1_empty0 ] [net__u1_valid0 ] u1
+a2 [clk rst enqueue dequeue data_7 data_6 data_5 data_4 ] [net__u1_clk0 net__u1_rst0 net__u1_enqueue0 net__u1_dequeue0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 ] u2
+a3 [data_3 data_2 data_1 data_0 priority_3 priority_2 priority_1 priority_0 ] [net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_priority_in3 net__u1_priority_in2 net__u1_priority_in1 net__u1_priority_in0 ] u3
+a4 [net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 ] [out_7 out_6 out_5 out_4 out_3 out_2 out_1 out_0 ] u4
+a5 [net__u1_priority_out3 net__u1_priority_out2 net__u1_priority_out1 net__u1_priority_out0 net__u1_full0 net__u1_empty0 net__u1_valid0 ] [priority_out3 priority_out2 priority_out1 priority_out0 full empty valid ] u5
+* Schematic Name:                             hardware_priority_queue, Ngspice Name: hardware_priority_queue
+.model u1 hardware_priority_queue(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_7, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 10e-09 80e-06 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(out_7)
+  plot v(out_6)
+  plot v(out_5)
+  plot v(out_4)
+  plot v(out_3)
+  plot v(out_2)
+  plot v(out_1)
+  plot v(out_0)
+  plot v(priority_out3)
+  plot v(priority_out2)
+  plot v(priority_out1)
+  plot v(priority_out0)
+  plot v(full)
+  plot v(empty)
+  plot v(valid)
+end
+.endc
+.end

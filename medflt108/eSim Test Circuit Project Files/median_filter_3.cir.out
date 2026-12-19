@@ -1,0 +1,54 @@
+* median_filter_3 (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 median_filter_3
+* u2 clk rst net__u1_clk0 net__u1_rst0 adc_bridge_2
+* u3 d1 d2 d3 d4 d5 d6 d7 d8 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 adc_bridge_8
+* u4 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 o1 o2 o3 o4 o5 o6 o7 o8 dac_bridge_8
+* u5 o1 plot_v1
+* u6 o2 plot_v1
+* u7 o3 plot_v1
+* u8 o4 plot_v1
+* u9 o5 plot_v1
+* u10 o6 plot_v1
+* u11 o7 plot_v1
+* u12 o8 plot_v1
+v1 clk 0 pulse(0 5 0 0.1n 0.1n 4.9n 10n)
+v2 rst 0 pulse(5 0 20n 1n 1n 100u 200u)
+v3 d1 0 pwl(0n 0 150n 0)
+v4 d2 0 pwl(0n 0 41n 0 42n 5 51n 5 52n 0 150n 0)
+v5 d3 0 pwl(0n 0 71n 0 72n 5 150n 5)
+v6 d4 0 pwl(0n 0 51n 0 52n 5 71n 5 72n 0 150n 0)
+v7 d5 0 pwl(0n 0 31n 0 32n 5 41n 5 42n 0 61n 0 62n 5 71n 5 72n 0 150n 0)
+v8 d6 0 pwl(0n 0 150n 0)
+v9 d7 0 pwl(0n 0 150n 0)
+v10 d8 0 pwl(0n 0 150n 0)
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 ] [net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 ] u1
+a2 [clk rst ] [net__u1_clk0 net__u1_rst0 ] u2
+a3 [d1 d2 d3 d4 d5 d6 d7 d8 ] [net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 ] u3
+a4 [net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 ] [o1 o2 o3 o4 o5 o6 o7 o8 ] u4
+.model u1 median_filter_3(rise_delay=10e-12 fall_delay=10e-12 input_load=1.0e-12 instance_id=1 )
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=10e-12 fall_delay=10e-12 )
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=10e-12 fall_delay=10e-12 )
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=10e-12 t_fall=10e-12 )
+.tran 0.2e-09 150e-09 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(o1)
+  plot v(o2)
+  plot v(o3)
+  plot v(o4)
+  plot v(o5)
+  plot v(o6)
+  plot v(o7)
+  plot v(o8)
+end
+.endc
+.end
