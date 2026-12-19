@@ -1,0 +1,43 @@
+* tree_plru_replacement_engine (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_access_valid0 net__u1_access_way1 net__u1_access_way0 net__u1_replace_valid0 net__u1_victim_way1 net__u1_victim_way0 net__u1_victim_valid0 net__u1_tree_state2 net__u1_tree_state1 net__u1_tree_state0 tree_plru_4way
+* u2 clk rst access_valid way_1 way_0 replace_valid net__u1_clk0 net__u1_rst0 net__u1_access_valid0 net__u1_access_way1 net__u1_access_way0 net__u1_replace_valid0 adc_bridge_6
+* u3 net__u1_victim_way1 net__u1_victim_way0 net__u1_victim_valid0 net__u1_tree_state2 net__u1_tree_state1 net__u1_tree_state0 victim_way1 v_way0 v_valid0 t_state2 t_state1 t_state0 dac_bridge_6
+* u4 victim_way1 plot_v1
+* u5 v_way0 plot_v1
+* u6 v_valid0 plot_v1
+* u7 t_state2 plot_v1
+* u8 t_state1 plot_v1
+* u9 t_state0 plot_v1
+v1 clk 0 pulse(0 5 0n 0.1n 0.1n 4.9n 10n)
+v2 rst 0 pulse(5 0 20ns 1ns 1ns 1us 2us)
+v3 access_valid 0  dc 5
+v4 way_1 0 pwl(0n 0 34n 0 35n 5 44n 5 45n 0 54n 0 55n 5 100n 5)
+v5 way_0 0 pwl(0n 0 44n 0 45n 5 100n 5)
+v6 replace_valid 0  dc 5
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_access_valid0 ] [net__u1_access_way1 net__u1_access_way0 ] [net__u1_replace_valid0 ] [net__u1_victim_way1 net__u1_victim_way0 ] [net__u1_victim_valid0 ] [net__u1_tree_state2 net__u1_tree_state1 net__u1_tree_state0 ] u1
+a2 [clk rst access_valid way_1 way_0 replace_valid ] [net__u1_clk0 net__u1_rst0 net__u1_access_valid0 net__u1_access_way1 net__u1_access_way0 net__u1_replace_valid0 ] u2
+a3 [net__u1_victim_way1 net__u1_victim_way0 net__u1_victim_valid0 net__u1_tree_state2 net__u1_tree_state1 net__u1_tree_state0 ] [victim_way1 v_way0 v_valid0 t_state2 t_state1 t_state0 ] u3
+.model u1 tree_plru_4way(rise_delay=10e-12 fall_delay=10e-12 input_load=1.0e-12 instance_id=1 )
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=10e-12 fall_delay=10e-12 )
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=10e-12 t_fall=10e-12 )
+.tran 0.2e-09 100e-09 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(victim_way1)
+  plot v(v_way0)
+  plot v(v_valid0)
+  plot v(t_state2)
+  plot v(t_state1)
+  plot v(t_state0)
+end
+.endc
+.end
