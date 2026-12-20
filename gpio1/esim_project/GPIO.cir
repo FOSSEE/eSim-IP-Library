@@ -1,0 +1,12 @@
+* GPIO (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 net__u1_gpio_out0 0 1M
+r2 net__u1_gpio_oe0 0 1M
+r3 net__u1_data_out0 0 1M
+u1 net__u1_clk0 net__u1_reset0 net__u1_direction0 net__u1_data_in0 net__u1_gpio_in0 net__u1_gpio_out0 net__u1_gpio_oe0 net__u1_data_out0 gpio_cell
+v1 net__u1_reset0 0 pulse
+v2 net__u1_direction0 0 pulse
+v3 net__u1_data_in0 0 pulse
+v4 net__u1_gpio_in0 0 pulse
+v5 net__u1_clk0 0 pulse
+.end

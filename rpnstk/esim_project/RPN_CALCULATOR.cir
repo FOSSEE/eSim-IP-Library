@@ -1,0 +1,64 @@
+* RPN_CALCULATOR (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_start0 net__u1_op3 net__u1_op2 net__u1_op1 net__u1_op0 net__u1_data_in15 net__u1_data_in14 net__u1_data_in13 net__u1_data_in12 net__u1_data_in11 net__u1_data_in10 net__u1_data_in9 net__u1_data_in8 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_tos15 net__u1_tos14 net__u1_tos13 net__u1_tos12 net__u1_tos11 net__u1_tos10 net__u1_tos9 net__u1_tos8 net__u1_tos7 net__u1_tos6 net__u1_tos5 net__u1_tos4 net__u1_tos3 net__u1_tos2 net__u1_tos1 net__u1_tos0 net__u1_nos15 net__u1_nos14 net__u1_nos13 net__u1_nos12 net__u1_nos11 net__u1_nos10 net__u1_nos9 net__u1_nos8 net__u1_nos7 net__u1_nos6 net__u1_nos5 net__u1_nos4 net__u1_nos3 net__u1_nos2 net__u1_nos1 net__u1_nos0 net__u1_count3 net__u1_count2 net__u1_count1 net__u1_count0 net__u1_done0 net__u1_err_overflow0 net__u1_err_underflow0 net__u1_err_arith0 rpn_stack_calc
+u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+u3 net__u3_in1 net__u1_rst0 adc_bridge_1
+u4 net__u4_in1 net__u1_start0 adc_bridge_1
+u5 net__u5_in1 net__u5_in2 net__u5_in3 net__u5_in4 net__u1_op3 net__u1_op2 net__u1_op1 net__u1_op0 adc_bridge_4
+u6 0 0 0 0 0 0 0 0 net__u1_data_in15 net__u1_data_in14 net__u1_data_in13 net__u1_data_in12 net__u1_data_in11 net__u1_data_in10 net__u1_data_in9 net__u1_data_in8 adc_bridge_8
+u7 0 0 0 0 0 net__u7_in6 0 net__u7_in6 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 adc_bridge_8
+u8 net__u1_tos15 net__u1_tos14 net__u1_tos13 net__u1_tos12 net__u1_tos11 net__u1_tos10 net__u1_tos9 net__u1_tos8 net__u8_out1 net__u8_out2 net__u8_out3 net__u8_out4 net__u8_out5 net__u8_out6 net__u8_out7 net__u8_out8 dac_bridge_8
+u9 net__u1_tos7 net__u1_tos6 net__u1_tos5 net__u1_tos4 net__u1_tos3 net__u1_tos2 net__u1_tos1 net__u1_tos0 net__u9_out1 net__u9_out2 net__u9_out3 net__u9_out4 net__u9_out5 net__u9_out6 net__u9_out7 net__u9_out8 dac_bridge_8
+u10 net__u1_nos15 net__u1_nos14 net__u1_nos13 net__u1_nos12 net__u1_nos11 net__u1_nos10 net__u1_nos9 net__u1_nos8 net__u10_out1 net__u10_out2 net__u10_out3 net__u10_out4 net__u10_out5 net__u10_out6 net__u10_out7 net__u10_out8 dac_bridge_8
+u11 net__u1_nos7 net__u1_nos6 net__u1_nos5 net__u1_nos4 net__u1_nos3 net__u1_nos2 net__u1_nos1 net__u1_nos0 net__u11_out1 net__u11_out2 net__u11_out3 net__u11_out4 net__u11_out5 net__u11_out6 net__u11_out7 net__u11_out8 dac_bridge_8
+u12 net__u8_out1 plot_v1
+u13 net__u8_out2 plot_v1
+u14 net__u8_out3 plot_v1
+u15 net__u8_out4 plot_v1
+u16 net__u8_out5 plot_v1
+u17 net__u8_out6 plot_v1
+u18 net__u8_out7 plot_v1
+u19 net__u8_out8 plot_v1
+u20 net__u9_out1 plot_v1
+u21 net__u9_out2 plot_v1
+u22 net__u9_out3 plot_v1
+u23 net__u9_out4 plot_v1
+u24 net__u9_out5 plot_v1
+u25 net__u9_out6 plot_v1
+u26 net__u9_out7 plot_v1
+u27 net__u9_out8 plot_v1
+u28 net__u10_out1 plot_v1
+u29 net__u10_out2 plot_v1
+u30 net__u10_out3 plot_v1
+u31 net__u10_out4 plot_v1
+u32 net__u10_out5 plot_v1
+u33 net__u10_out6 plot_v1
+u34 net__u10_out7 plot_v1
+u35 net__u10_out8 plot_v1
+u36 net__u11_out1 plot_v1
+u37 net__u11_out2 plot_v1
+u38 net__u11_out3 plot_v1
+u39 net__u11_out4 plot_v1
+u40 net__u11_out5 plot_v1
+u41 net__u11_out6 plot_v1
+u42 net__u11_out7 plot_v1
+u43 net__u1_count3 net__u1_count2 net__u1_count1 net__u1_count0 count_3 count_2 count_1 count_0 dac_bridge_4
+u44 count_3 plot_v1
+u45 count_2 plot_v1
+u46 count_1 plot_v1
+u47 count_0 plot_v1
+u48 net__u11_out8 plot_v1
+u49 net__u1_done0 net__u1_err_overflow0 net__u1_err_underflow0 net__u1_err_arith0 done err_overflow err_underflow err_airth dac_bridge_4
+u50 done plot_v1
+u51 err_overflow plot_v1
+u52 err_underflow plot_v1
+u53 err_airth plot_v1
+v1 net__u2_in1 0 pulse
+v2 net__u3_in1 0 pulse
+v3 net__u4_in1 0 pulse
+v4 net__u5_in2 0 0
+v5 net__u5_in4 0 5V
+v6 net__u5_in3 0 0
+v7 net__u5_in1 0 0
+v9 net__u7_in6 0 5V
+.end

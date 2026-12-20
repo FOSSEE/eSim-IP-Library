@@ -1,0 +1,159 @@
+* chacha20_block_core (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero net__u1_start0 zero zero zero zero net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u1_rd_data7 net__u1_rd_data6 net__u1_rd_data5 net__u1_rd_data4 net__u1_rd_data3 net__u1_rd_data2 net__u1_rd_data1 net__u1_rd_data0 net__u1_busy0 net__u1_done0 chacha20_core
+* u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+* u3 net__u3_in1 net__u1_rst0 adc_bridge_1
+* u4 net__u4_in1 net__u1_start0 adc_bridge_1
+* u5 0 zero adc_bridge_1
+* u6 net__u1_rd_data6 net__u6_out1 dac_bridge_1
+* u7 net__u1_rd_data5 net__u7_out1 dac_bridge_1
+* u8 net__u1_rd_data4 net__u8_out1 dac_bridge_1
+* u9 net__u1_rd_data3 net__u9_out1 dac_bridge_1
+* u10 net__u1_rd_data2 net__u10_out1 dac_bridge_1
+* u11 net__u1_rd_data1 net__u11_out1 dac_bridge_1
+* u12 net__u1_rd_data7 net__u12_out1 dac_bridge_1
+* u13 net__u1_rd_data0 net__u13_out1 dac_bridge_1
+* u14 net__u1_busy0 net__u14_out1 dac_bridge_1
+* u15 net__u1_done0 net__u15_out1 dac_bridge_1
+* u16 net__u12_out1 plot_v1
+* u17 net__u6_out1 plot_v1
+* u18 net__u7_out1 plot_v1
+* u19 net__u8_out1 plot_v1
+* u20 net__u9_out1 plot_v1
+* u21 net__u14_out1 plot_v1
+* u22 net__u10_out1 plot_v1
+* u23 net__u15_out1 plot_v1
+* u24 net__u11_out1 plot_v1
+* u25 net__u13_out1 plot_v1
+* u26 net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 net__u26_out1 net__u26_out2 net__u26_out3 net__u26_out4 net__u26_out5 net__u26_out6 net__u26_out7 net__u26_out8 dac_bridge_8
+* u27 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u27_out1 net__u27_out2 net__u27_out3 net__u27_out4 net__u27_out5 net__u27_out6 net__u27_out7 net__u27_out8 dac_bridge_8
+* u28 net__u29_out1 plot_v1
+* u29 net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 net__u29_out1 net__u29_out2 net__u29_out3 net__u29_out4 net__u29_out5 net__u29_out6 net__u29_out7 net__u29_out8 dac_bridge_8
+* u30 net__u29_out2 plot_v1
+* u31 net__u29_out3 plot_v1
+* u32 net__u29_out4 plot_v1
+* u33 net__u29_out5 plot_v1
+* u34 net__u29_out6 plot_v1
+* u35 net__u29_out7 plot_v1
+* u36 net__u26_out1 plot_v1
+* u37 net__u26_out2 plot_v1
+* u38 net__u26_out3 plot_v1
+* u39 net__u26_out4 plot_v1
+* u40 net__u26_out5 plot_v1
+* u41 net__u26_out6 plot_v1
+* u42 net__u26_out7 plot_v1
+* u43 net__u29_out8 plot_v1
+* u44 net__u27_out1 plot_v1
+* u45 net__u27_out2 plot_v1
+* u46 net__u27_out3 plot_v1
+* u47 net__u27_out4 plot_v1
+* u48 net__u26_out8 plot_v1
+* u49 net__u27_out5 plot_v1
+* u50 net__u27_out6 plot_v1
+* u51 net__u27_out7 plot_v1
+* u52 net__u27_out8 plot_v1
+v1 net__u3_in1 0 pulse(5 0 50e-6 1e-9 1e-9 900e-6 2)
+v2 net__u2_in1 0 pulse(0 5 0 1e-9 1e-9 10e-6 20e-6)
+v3 net__u4_in1 0 pulse(0 5 100e-6 1e-9 1e-9 20e-6 1.5ms)
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [zero ] [zero zero zero zero ] [zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero ] [net__u1_start0 ] [zero zero zero zero ] [net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u1_rd_data7 net__u1_rd_data6 net__u1_rd_data5 net__u1_rd_data4 net__u1_rd_data3 net__u1_rd_data2 net__u1_rd_data1 net__u1_rd_data0 ] [net__u1_busy0 ] [net__u1_done0 ] u1
+a2 [net__u2_in1 ] [net__u1_clk0 ] u2
+a3 [net__u3_in1 ] [net__u1_rst0 ] u3
+a4 [net__u4_in1 ] [net__u1_start0 ] u4
+a5 [0 ] [zero ] u5
+a6 [net__u1_rd_data6 ] [net__u6_out1 ] u6
+a7 [net__u1_rd_data5 ] [net__u7_out1 ] u7
+a8 [net__u1_rd_data4 ] [net__u8_out1 ] u8
+a9 [net__u1_rd_data3 ] [net__u9_out1 ] u9
+a10 [net__u1_rd_data2 ] [net__u10_out1 ] u10
+a11 [net__u1_rd_data1 ] [net__u11_out1 ] u11
+a12 [net__u1_rd_data7 ] [net__u12_out1 ] u12
+a13 [net__u1_rd_data0 ] [net__u13_out1 ] u13
+a14 [net__u1_busy0 ] [net__u14_out1 ] u14
+a15 [net__u1_done0 ] [net__u15_out1 ] u15
+a16 [net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 ] [net__u26_out1 net__u26_out2 net__u26_out3 net__u26_out4 net__u26_out5 net__u26_out6 net__u26_out7 net__u26_out8 ] u26
+a17 [net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 ] [net__u27_out1 net__u27_out2 net__u27_out3 net__u27_out4 net__u27_out5 net__u27_out6 net__u27_out7 net__u27_out8 ] u27
+a18 [net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 ] [net__u29_out1 net__u29_out2 net__u29_out3 net__u29_out4 net__u29_out5 net__u29_out6 net__u29_out7 net__u29_out8 ] u29
+* Schematic Name:                             chacha20_core, Ngspice Name: chacha20_core
+.model u1 chacha20_core(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u5 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u9 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u10 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u11 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u12 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u13 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u14 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u15 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u26 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u27 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u29 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 1e-06 1e-03 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(net__u12_out1)
+  plot v(net__u6_out1)
+  plot v(net__u7_out1)
+  plot v(net__u8_out1)
+  plot v(net__u9_out1)
+  plot v(net__u14_out1)
+  plot v(net__u10_out1)
+  plot v(net__u15_out1)
+  plot v(net__u11_out1)
+  plot v(net__u13_out1)
+  plot v(net__u29_out1)
+  plot v(net__u29_out2)
+  plot v(net__u29_out3)
+  plot v(net__u29_out4)
+  plot v(net__u29_out5)
+  plot v(net__u29_out6)
+  plot v(net__u29_out7)
+  plot v(net__u26_out1)
+  plot v(net__u26_out2)
+  plot v(net__u26_out3)
+  plot v(net__u26_out4)
+  plot v(net__u26_out5)
+  plot v(net__u26_out6)
+  plot v(net__u26_out7)
+  plot v(net__u29_out8)
+  plot v(net__u27_out1)
+  plot v(net__u27_out2)
+  plot v(net__u27_out3)
+  plot v(net__u27_out4)
+  plot v(net__u26_out8)
+  plot v(net__u27_out5)
+  plot v(net__u27_out6)
+  plot v(net__u27_out7)
+  plot v(net__u27_out8)
+end
+.endc
+.end

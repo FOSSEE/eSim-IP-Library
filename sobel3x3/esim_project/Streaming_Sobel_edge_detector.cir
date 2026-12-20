@@ -1,0 +1,30 @@
+* Streaming_Sobel_edge_detector (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_pixel_valid0 net__u1_pixel_in3 net__u1_pixel_in2 net__u1_pixel_in1 net__u1_pixel_in0 net__u1_out_valid0 net__u1_mag3 net__u1_mag2 net__u1_mag1 net__u1_mag0 net__u1_edge_out0 sobel_small
+u2 net__u1_out_valid0 net__u2_out1 dac_bridge_1
+u3 net__u2_out1 plot_v1
+u4 net__u1_mag3 net__u4_out1 dac_bridge_1
+u5 net__u1_mag2 net__u5_out1 dac_bridge_1
+u6 net__u1_mag1 net__u6_out1 dac_bridge_1
+u7 net__u1_mag0 net__u7_out1 dac_bridge_1
+u8 net__u1_edge_out0 net__u8_out1 dac_bridge_1
+u9 net__u4_out1 plot_v1
+u10 net__u5_out1 plot_v1
+u11 net__u6_out1 plot_v1
+u12 net__u7_out1 plot_v1
+u13 net__u8_out1 plot_v1
+u14 net__u14_in1 net__u1_clk0 adc_bridge_1
+u15 net__u15_in1 net__u1_rst0 adc_bridge_1
+u16 net__u16_in1 net__u1_pixel_valid0 adc_bridge_1
+u17 net__u17_in1 net__u1_pixel_in3 adc_bridge_1
+u18 net__u18_in1 net__u1_pixel_in2 adc_bridge_1
+u19 net__u19_in1 net__u1_pixel_in1 adc_bridge_1
+u20 net__u20_in1 net__u1_pixel_in0 adc_bridge_1
+v1 net__u20_in1 0 pulse
+v2 net__u19_in1 0 pulse
+v3 net__u18_in1 0 pulse
+v4 net__u17_in1 0 pulse
+v5 net__u16_in1 0 pulse
+v6 net__u15_in1 0 pulse
+v7 net__u14_in1 0 pulse
+.end

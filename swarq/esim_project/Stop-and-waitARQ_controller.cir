@@ -1,0 +1,49 @@
+* Stop-and-waitARQ_controller (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst_n0 net__u1_send_req0 one zero one zero zero one zero one zero zero zero zero zero zero net__u1_busy0 net__u1_done0 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 net__u1_data_valid0 net__u1_retx_count15 net__u1_retx_count14 net__u1_retx_count13 net__u1_retx_count12 net__u1_retx_count11 net__u1_retx_count10 net__u1_retx_count9 net__u1_retx_count8 net__u1_retx_count7 net__u1_retx_count6 net__u1_retx_count5 net__u1_retx_count4 net__u1_retx_count3 net__u1_retx_count2 net__u1_retx_count1 net__u1_retx_count0 net__u1_tx_frame_valid0 net__u1_rx_ack_valid0 arq_top
+u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+u3 net__u3_in1 net__u1_rst_n0 adc_bridge_1
+u4 net__u4_in1 net__u1_send_req0 adc_bridge_1
+u5 net__u5_in1 one adc_bridge_1
+u6 net__u6_in1 zero adc_bridge_1
+u7 net__u1_busy0 busy dac_bridge_1
+u8 net__u1_done0 done dac_bridge_1
+u9 busy plot_v1
+u10 done plot_v1
+u11 net__u1_data_out7 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 data_out7 data_out6 data_out5 data_out4 data_out3 data_out2 data_out1 data_out0 dac_bridge_8
+u12 data_out7 plot_v1
+u13 data_out6 plot_v1
+u14 data_out5 plot_v1
+u15 data_out4 plot_v1
+u16 data_out3 plot_v1
+u17 data_out2 plot_v1
+u18 data_out1 plot_v1
+u19 data_out0 plot_v1
+u20 net__u1_data_valid0 net__u1_retx_count15 net__u1_retx_count14 net__u1_retx_count13 net__u1_retx_count12 net__u1_retx_count11 net__u1_retx_count10 net__u1_retx_count9 data_valid retx_count15 retx_count14 retx_count13 retx_count12 retx_count11 retx_count10 retx_count9 dac_bridge_8
+u21 data_valid plot_v1
+u22 retx_count15 plot_v1
+u23 retx_count14 plot_v1
+u24 retx_count13 plot_v1
+u25 retx_count12 plot_v1
+u26 retx_count11 plot_v1
+u27 retx_count10 plot_v1
+u28 retx_count9 plot_v1
+u29 net__u1_retx_count8 net__u1_retx_count7 net__u1_retx_count6 net__u1_retx_count5 net__u1_retx_count4 net__u1_retx_count3 net__u1_retx_count2 net__u1_retx_count1 retx_count8 retx_count7 retx_count6 retx_count5 retx_count4 retx_count3 retx_count2 retx_count1 dac_bridge_8
+u30 retx_count8 plot_v1
+u31 retx_count7 plot_v1
+u32 retx_count6 plot_v1
+u33 retx_count5 plot_v1
+u34 retx_count4 plot_v1
+u35 retx_count3 plot_v1
+u36 retx_count2 plot_v1
+u37 retx_count1 plot_v1
+u38 net__u1_retx_count0 net__u1_tx_frame_valid0 net__u1_rx_ack_valid0 retx_count0 tx_frame_valid0 rx_ack_valid dac_bridge_3
+u39 retx_count0 plot_v1
+u40 tx_frame_valid0 plot_v1
+u41 rx_ack_valid plot_v1
+v1 net__u2_in1 0 pulse
+v2 net__u3_in1 0 pulse
+v3 net__u4_in1 0 pulse
+v4 net__u5_in1 0 pulse
+v5 net__u6_in1 0 pulse
+.end

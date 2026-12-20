@@ -1,0 +1,26 @@
+* gpio (esim netlist via kicad-cli kicadxml)
+
+r1 net__u1_gpio_out0 0 1m
+r2 net__u1_gpio_oe0 0 1m
+r3 net__u1_data_out0 0 1m
+* u1 net__u1_clk0 net__u1_reset0 net__u1_direction0 net__u1_data_in0 net__u1_gpio_in0 net__u1_gpio_out0 net__u1_gpio_oe0 net__u1_data_out0 gpio_cell
+v1 net__u1_reset0 0 pulse(5 0 2m 1u 1u 100m 200m)
+v2 net__u1_direction0 0 pulse(0 5 5m 1u 1u 10m 20m)
+v3 net__u1_data_in0 0 pulse(0 5 3m 1u 1u 4m 8m)
+v4 net__u1_gpio_in0 0 pulse(0 5 6m 1u 1u 3m 6m)
+v5 net__u1_clk0 0 pulse(0 5 0 1u 1u 500u 1m)
+a1 [net__u1_clk0 ] [net__u1_reset0 ] [net__u1_direction0 ] [net__u1_data_in0 ] [net__u1_gpio_in0 ] [net__u1_gpio_out0 ] [net__u1_gpio_oe0 ] [net__u1_data_out0 ] u1
+* Schematic Name:                             gpio_cell, Ngspice Name: gpio_cell
+.model u1 gpio_cell(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+.tran 10e-06 40e-03 0e-03
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end

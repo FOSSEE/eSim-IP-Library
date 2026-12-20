@@ -1,0 +1,180 @@
+* irnec_protocol_controller (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_start0 net__u1_repeat_req0 zero zero zero zero zero zero zero zero zero one zero zero zero one zero one net__u1_ir_out0 net__u1_tx_busy0 net__u1_tx_done0 net__u1_rx_addr7 net__u1_rx_addr6 net__u1_rx_addr5 net__u1_rx_addr4 net__u1_rx_addr3 net__u1_rx_addr2 net__u1_rx_addr1 net__u1_rx_addr0 net__u1_rx_cmd7 net__u1_rx_cmd6 net__u1_rx_cmd5 net__u1_rx_cmd4 net__u1_rx_cmd3 net__u1_rx_cmd2 net__u1_rx_cmd1 net__u1_rx_cmd0 net__u1_rx_cmd0 net__u1_rx_repeat0 net__u1_rx_error0 nec_ir_top
+* u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+* u3 net__u3_in1 net__u1_rst0 adc_bridge_1
+* u4 net__u4_in1 net__u1_start0 adc_bridge_1
+* u5 0 net__u1_repeat_req0 adc_bridge_1
+* u6 0 zero adc_bridge_1
+* u7 net__u7_in1 one adc_bridge_1
+* u8 net__u1_ir_out0 ir_out_a dac_bridge_1
+* u9 ir_out_a plot_v1
+* u10 net__u1_tx_busy0 tx_busy_a dac_bridge_1
+* u11 tx_busy_a plot_v1
+* u12 net__u1_tx_done0 tx_done_a dac_bridge_1
+* u13 net__u1_rx_cmd0 rx_valid_a dac_bridge_1
+* u14 tx_done_a plot_v1
+* u15 net__u1_rx_repeat0 rx_return_a dac_bridge_1
+* u16 net__u1_rx_error0 rx_error_a dac_bridge_1
+* u17 rx_valid_a plot_v1
+* u18 rx_return_a plot_v1
+* u19 rx_error_a plot_v1
+* u20 net__u1_rx_addr7 rx_addr_7_a dac_bridge_1
+* u21 net__u1_rx_addr6 rx_addr_6_a dac_bridge_1
+* u22 net__u1_rx_addr5 rx_addr_5_a dac_bridge_1
+* u23 rx_addr_7_a plot_v1
+* u24 rx_addr_6_a plot_v1
+* u25 rx_addr_5_a plot_v1
+* u26 net__u1_rx_addr4 rx_addr_4_a dac_bridge_1
+* u27 net__u1_rx_addr3 rx_addr_3_a dac_bridge_1
+* u28 net__u1_rx_addr2 rx_addr_2_a dac_bridge_1
+* u29 rx_addr_4_a plot_v1
+* u30 rx_addr_3_a plot_v1
+* u31 rx_addr_2_a plot_v1
+* u32 net__u1_rx_cmd6 rx_cmd_6_a dac_bridge_1
+* u33 net__u1_rx_cmd5 rx_cmd_5_a dac_bridge_1
+* u34 net__u1_rx_cmd4 rx_cmd_4_a dac_bridge_1
+* u35 rx_cmd_5_a plot_v1
+* u36 rx_cmd_4_a plot_v1
+* u37 net__u1_rx_cmd3 rx_cmd_3_a dac_bridge_1
+* u38 net__u1_rx_cmd2 rx_cmd_2_a dac_bridge_1
+* u39 net__u1_rx_cmd1 rx_cmd_1_a dac_bridge_1
+* u40 rx_cmd_2_a plot_v1
+* u41 rx_cmd_1_a plot_v1
+* u42 net__u1_rx_addr1 rx_addr_1_a dac_bridge_1
+* u43 net__u1_rx_addr0 rx_addr_0_a dac_bridge_1
+* u44 net__u1_rx_cmd7 rx_cmd_7_a dac_bridge_1
+* u45 rx_addr_0_a plot_v1
+* u46 rx_cmd_7_a plot_v1
+* u47 rx_addr_1_a plot_v1
+* u48 rx_cmd_6_a plot_v1
+* u49 rx_cmd_3_a plot_v1
+* u50 net__u1_rx_cmd0 rx_cmd_0_a dac_bridge_1
+* u51 rx_cmd_0_a plot_v1
+v1 net__u2_in1 0 pulse(0 5 0 1n 1n 500n 1u)
+v2 net__u3_in1 0 pulse(0 5 1u 1n 1n 5u 1.5m)
+v3 net__u4_in1 0 pulse(0 5 20u 1n 1n 2u 1.5m)
+v4 net__u7_in1 0  dc 5
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_start0 ] [net__u1_repeat_req0 ] [zero zero zero zero zero zero zero zero ] [zero one zero zero zero one zero one ] [net__u1_ir_out0 ] [net__u1_tx_busy0 ] [net__u1_tx_done0 ] [net__u1_rx_addr7 net__u1_rx_addr6 net__u1_rx_addr5 net__u1_rx_addr4 net__u1_rx_addr3 net__u1_rx_addr2 net__u1_rx_addr1 net__u1_rx_addr0 ] [net__u1_rx_cmd7 net__u1_rx_cmd6 net__u1_rx_cmd5 net__u1_rx_cmd4 net__u1_rx_cmd3 net__u1_rx_cmd2 net__u1_rx_cmd1 net__u1_rx_cmd0 ] [net__u1_rx_cmd0 ] [net__u1_rx_repeat0 ] [net__u1_rx_error0 ] u1
+a2 [net__u2_in1 ] [net__u1_clk0 ] u2
+a3 [net__u3_in1 ] [net__u1_rst0 ] u3
+a4 [net__u4_in1 ] [net__u1_start0 ] u4
+a5 [0 ] [net__u1_repeat_req0 ] u5
+a6 [0 ] [zero ] u6
+a7 [net__u7_in1 ] [one ] u7
+a8 [net__u1_ir_out0 ] [ir_out_a ] u8
+a9 [net__u1_tx_busy0 ] [tx_busy_a ] u10
+a10 [net__u1_tx_done0 ] [tx_done_a ] u12
+a11 [net__u1_rx_cmd0 ] [rx_valid_a ] u13
+a12 [net__u1_rx_repeat0 ] [rx_return_a ] u15
+a13 [net__u1_rx_error0 ] [rx_error_a ] u16
+a14 [net__u1_rx_addr7 ] [rx_addr_7_a ] u20
+a15 [net__u1_rx_addr6 ] [rx_addr_6_a ] u21
+a16 [net__u1_rx_addr5 ] [rx_addr_5_a ] u22
+a17 [net__u1_rx_addr4 ] [rx_addr_4_a ] u26
+a18 [net__u1_rx_addr3 ] [rx_addr_3_a ] u27
+a19 [net__u1_rx_addr2 ] [rx_addr_2_a ] u28
+a20 [net__u1_rx_cmd6 ] [rx_cmd_6_a ] u32
+a21 [net__u1_rx_cmd5 ] [rx_cmd_5_a ] u33
+a22 [net__u1_rx_cmd4 ] [rx_cmd_4_a ] u34
+a23 [net__u1_rx_cmd3 ] [rx_cmd_3_a ] u37
+a24 [net__u1_rx_cmd2 ] [rx_cmd_2_a ] u38
+a25 [net__u1_rx_cmd1 ] [rx_cmd_1_a ] u39
+a26 [net__u1_rx_addr1 ] [rx_addr_1_a ] u42
+a27 [net__u1_rx_addr0 ] [rx_addr_0_a ] u43
+a28 [net__u1_rx_cmd7 ] [rx_cmd_7_a ] u44
+a29 [net__u1_rx_cmd0 ] [rx_cmd_0_a ] u50
+* Schematic Name:                             nec_ir_top, Ngspice Name: nec_ir_top
+.model u1 nec_ir_top(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u5 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u7 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u10 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u12 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u13 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u15 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u16 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u20 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u21 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u22 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u26 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u27 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u28 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u32 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u33 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u34 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u37 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u38 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u39 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u42 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u43 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u44 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u50 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.1e-06 3e-03 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(ir_out_a)
+  plot v(tx_busy_a)
+  plot v(tx_done_a)
+  plot v(rx_valid_a)
+  plot v(rx_return_a)
+  plot v(rx_error_a)
+  plot v(rx_addr_7_a)
+  plot v(rx_addr_6_a)
+  plot v(rx_addr_5_a)
+  plot v(rx_addr_4_a)
+  plot v(rx_addr_3_a)
+  plot v(rx_addr_2_a)
+  plot v(rx_cmd_5_a)
+  plot v(rx_cmd_4_a)
+  plot v(rx_cmd_2_a)
+  plot v(rx_cmd_1_a)
+  plot v(rx_addr_0_a)
+  plot v(rx_cmd_7_a)
+  plot v(rx_addr_1_a)
+  plot v(rx_cmd_6_a)
+  plot v(rx_cmd_3_a)
+  plot v(rx_cmd_0_a)
+end
+.endc
+.end
