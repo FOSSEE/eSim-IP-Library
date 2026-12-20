@@ -25,7 +25,7 @@ The outside pin value `gpio_in` passes through a two-flip-flop synchroniser (`sy
 
 ## Block Diagram
 
-![Block diagram](block_diagram_gpio.png)
+![Block diagram](block_diagram.png)
 
 ## Ports
 
@@ -45,8 +45,8 @@ The outside pin value `gpio_in` passes through a two-flip-flop synchroniser (`sy
 ```
 gpio1/
 ├── README.md
-├── block_diagram.png         eSim test circuit
-├── block_diagram_gpio.png    IP block diagram
+├── block_diagram.png         block diagram and eSim test circuit
+├── simulation_gpio.png       eSim simulation waveform
 ├── esim_project/             eSim test circuit project files
 └── verilog/                  Verilog design and testbenches
 ```
@@ -60,16 +60,26 @@ gpio1/
 | `gpio_makerchip.v` | The same cell with a Makerchip top module, driven from the cycle counter (output 1, output 0, input 1, input 0 and the mode switches) |
 
 ## eSim Test Circuit
-Pulse sources drive the `clk`, `reset`, `direction`, `data_in` and `gpio_in` pins through ADC bridges. The clock is a 1 kHz input. The `direction` input is toggled during the run so that the cell switches between output and input mode. The outputs are plotted.
+Pulse sources drive the `clk`, `reset`, `direction`, `data_in` and `gpio_in` pins through ADC bridges. The clock is a 1 kHz input. The `direction` input is toggled during the run so that the cell switches between output and input mode. The outputs are brought back through DAC bridges to the plot.
 
 ## Simulation Result
 
-| Signal | What it shows |
-|--------|---------------|
-| Clock | 1 kHz clock input |
-| `direction` | Selects input or output mode |
-| `gpio_oe` | Changes with the selected mode |
-| `gpio_out` / `data_out` | Follow the mode |
+![Simulation waveform](simulation_gpio.png)
+
+| Signal | Setting in the test |
+|--------|---------------------|
+| `clk` | 1 kHz clock |
+| `reset` | High for the first 2 ms, then low |
+| `data_in` | 125 Hz pulse |
+| `gpio_in` | 167 Hz pulse |
+| `direction` | High from 5 ms to 15 ms, low otherwise |
+
+What the waveform shows:
+
+- **Reset:** All outputs stay low while `reset` is high.
+- **Output mode (about 5 to 16 ms):** `gpio_oe` goes high one clock after `direction` goes high, and `gpio_out` follows `data_in`. `data_out` stays low, even though `gpio_in` is pulsing.
+- **Switch to input mode (15 ms):** `gpio_oe` and `gpio_out` go low one clock after `direction` goes low.
+- **Input mode (after 16 ms):** `data_out` follows `gpio_in` with a delay of about 2 clocks, because of the synchroniser.
 
 The output and input paths switch correctly when the direction changes.
 
