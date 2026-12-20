@@ -90,4 +90,4 @@ PUSH is verified in eSim. The directed testbench checks the other operations in 
 ## Author
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
-Mentor: Ms. Shanthi Priya K
+
