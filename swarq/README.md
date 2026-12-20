@@ -35,7 +35,6 @@ swarq/
 ├── README.md
 ├── block_diagram_arq.png.jpeg   block diagram
 ├── block_diagram_arq.pdf        block diagram (PDF)
-├── esim_schematic_arq.png       eSim test circuit
 ├── simulation_arq.png           eSim simulation waveform
 ├── esim_project/                eSim test circuit project files
 └── verilog/                     Verilog design and testbench
@@ -63,7 +62,6 @@ A scoreboard compares every delivered word with the word that was sent, and a wa
 ## eSim Test Circuit
 Pulse sources drive `clk` (v1), `rst_n` (v2) and `send_req` (v3) through ADC bridges. Sources v4 and v5 drive the ONE and ZERO nets. The `data_in[7:0]` inputs are wired to these nets to set `data_in = 0xA5`. The inputs `loss_rate`, `force_drop_fwd` and `force_drop_rev` are tied to the ZERO net, which is the no-loss case. The clock is a 0 to 5 V pulse with a 10 us period. The transient analysis runs from 0 to 1 ms with a 1 us step, and `send_req` is pulsed four times in the run. The outputs return through DAC bridges to the plots.
 
-![eSim test circuit](esim_schematic_arq.png)
 
 ## Simulation Result
 ![Simulation waveform](simulation_arq.png)
