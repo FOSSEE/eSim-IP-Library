@@ -1,0 +1,7 @@
+# Yosys synthesis check for the RPN stack calculator
+# Run:  yosys -s synth.ys
+read_verilog rpn_stack_calc.v
+hierarchy -check -top rpn_stack_calc
+synth -top rpn_stack_calc
+check
+stat
