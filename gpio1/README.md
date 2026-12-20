@@ -85,7 +85,7 @@ The output and input paths switch correctly when the direction changes.
 
 **Next test:** run more combinations of GPIO modes.
 
-## Author
+## contact
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
-Mentor: Ms. Shanthi Priya K
+
