@@ -83,6 +83,7 @@ The no-loss case works: four frames were sent, four ACKs were received, `0xA5` w
 
 **Next test:** set `loss_rate` above 0 or use `force_drop_fwd` / `force_drop_rev`. The timer should expire, the sender should resend, and `retx_count` should rise.
 
-## contact
+## Author
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
+Mentor: Ms. Shanthi Priya K
