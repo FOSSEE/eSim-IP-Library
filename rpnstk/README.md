@@ -87,7 +87,7 @@ PUSH is verified in eSim. The directed testbench checks the other operations in 
 
 **Next test:** run to 250 µs to check overflow, push a larger value, and test ADD, SUB, MUL, DUP, SWAP and DROP in eSim.
 
-## Author
+## contact
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
 
