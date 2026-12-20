@@ -67,10 +67,7 @@ chacha20/
 
 A watchdog stops the run if `done` never rises.
 
-## eSim Test Circuit
-The default all-zero key, nonce and counter are used, and word 0 is read. A 50 kHz clock is used with `rst` held high for the first 0.1 ms, followed by a single clock-wide `start` pulse. ADC bridges drive the inputs and DAC bridges bring `rd_data`, `busy` and `done` back to the plots.
 
-![eSim test circuit](esim_schematic_chacha20.jpeg)
 
 ## Simulation Result
 ![Simulation waveform](simulation_chacha20.png)
