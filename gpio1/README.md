@@ -1,54 +1,81 @@
 # gpio1 - 1-bit GPIO Cell
 
-A 1-bit General Purpose Input/Output (GPIO) cell written in Verilog for eSim. It is small (8 ports), so it fits easily in a KiCad/eSim symbol. A direction input decides whether the pin works as an output or as an input.
+## Description
+GPIO stands for General-Purpose Input/Output. A GPIO pin can either read an outside signal or drive one, depending on a direction control. GPIO controllers are used in microcontrollers and SoCs to connect the chip to switches, LEDs, sensors and other devices.
+
+This IP is a 1-bit GPIO cell written in Verilog for eSim. It has only 8 ports, so it fits easily in a KiCad/eSim symbol. Wider GPIO ports are built by repeating the cell.
+
+The cell works in two modes:
+
+- **Output mode** (`direction = 1`): `gpio_oe = 1` and `gpio_out` follows `data_in`.
+- **Input mode** (`direction = 0`): `gpio_oe = 0` and `data_out` follows `gpio_in`.
+
+A high `reset` puts the cell into a known starting state.
+
+## How It Works
+All inputs are registered on the rising clock edge, and the outputs are formed from the registered values:
+
+```
+gpio_oe  = dir_reg
+gpio_out = out_reg  & dir_reg
+data_out = sync2    & ~dir_reg
+```
+
+The outside pin value `gpio_in` passes through a two-flip-flop synchroniser (`sync1`, `sync2`). The input path therefore has a latency of 2 clock cycles. The output path and the direction have a latency of 1 clock cycle.
 
 ## Block Diagram
 
-![GPIO block diagram](block_diagram.png)
+![Block diagram](block_diagram_gpio.png)
 
 ## Ports
 
-| Port | Direction | Width | Description |
-|------|-----------|-------|-------------|
-| clk | input | 1 | Clock, all logic works on the rising edge |
-| reset | input | 1 | Active-high synchronous reset |
-| direction | input | 1 | 1 = pin is an output, 0 = pin is an input |
-| data_in | input | 1 | Value to drive on the pin when direction = 1 |
-| gpio_in | input | 1 | Value read from the external pin |
-| gpio_out | output | 1 | Value driven to the external pin (out_reg AND dir_reg) |
-| gpio_oe | output | 1 | Output enable, follows the direction register |
-| data_out | output | 1 | Synchronised pin value, valid when direction = 0 |
+| Direction | Port | Description |
+|-----------|------|-------------|
+| Input | `clk` | Clock |
+| Input | `reset` | Active-high synchronous reset; puts the cell in a known state |
+| Input | `direction` | Selects mode: 1 = output, 0 = input |
+| Input | `data_in` | Data to drive in output mode |
+| Input | `gpio_in` | Outside signal read in input mode |
+| Output | `gpio_out` | Pin output, follows `data_in` in output mode |
+| Output | `gpio_oe` | Output enable, changes with the mode |
+| Output | `data_out` | Follows `gpio_in` in input mode |
 
-## How it works
+## Folder Structure
 
-- `direction` and `data_in` are registered on every rising clock edge (`dir_reg`, `out_reg`).
-- `gpio_oe = dir_reg`, so the output is enabled only in output mode.
-- `gpio_out = out_reg & dir_reg`, so the pin is driven only in output mode.
-- `gpio_in` passes through a 2-flip-flop synchroniser (`sync1`, `sync2`) to avoid metastability.
-- `data_out = sync2 & ~dir_reg`, so the input value is shown only in input mode.
-- On `reset = 1`, all registers are cleared to 0 (input mode).
+```
+gpio1/
+├── README.md
+├── block_diagram.png         eSim test circuit
+├── block_diagram_gpio.png    IP block diagram
+├── esim_project/             eSim test circuit project files
+└── verilog/                  Verilog design and testbenches
+```
 
-## Folder contents
+## Verilog Files
 
-| Folder / File | Description |
-|---------------|-------------|
-| verilog/gpio_cell.v | GPIO cell RTL |
-| verilog/gpio_makerchip.v | Makerchip version of the design |
-| verilog/tb_gpio_cell.v | Testbench |
-| esim_project/ | eSim project files (GPIO.proj, schematic, netlist) |
-| block_diagram.png | Block diagram |
+| File | Purpose |
+|------|---------|
+| `gpio_cell.v` | 1-bit GPIO cell (the IP) |
+| `tb_gpio_cell.v` | Self-checking testbench: reset, output mode, input mode with its 2-clock latency, direction change input -> output -> input, and reset during operation |
+| `gpio_makerchip.v` | The same cell with a Makerchip top module, driven from the cycle counter (output 1, output 0, input 1, input 0 and the mode switches) |
 
-## How to run in eSim
+## eSim Test Circuit
+Pulse sources drive the `clk`, `reset`, `direction`, `data_in` and `gpio_in` pins through ADC bridges. The clock is a 1 kHz input. The `direction` input is toggled during the run so that the cell switches between output and input mode. The outputs are plotted.
 
-1. Open eSim and open the project in `esim_project/`.
-2. Go to the Verilog / NgVeri tab and add `gpio_cell.v` and the testbench.
-3. Run the simulation and view the waveforms.
+## Simulation Result
 
-## Simulation result
+| Signal | What it shows |
+|--------|---------------|
+| Clock | 1 kHz clock input |
+| `direction` | Selects input or output mode |
+| `gpio_oe` | Changes with the selected mode |
+| `gpio_out` / `data_out` | Follow the mode |
 
-![GPIO simulation](esim_project/CORRECTGPIOSIMULATION.png)
+The output and input paths switch correctly when the direction changes.
 
-## Contact
+**Next test:** run more combinations of GPIO modes.
 
-Shaik Yasmin, Rajiv Gandhi University Of Knowledge And 
-Technologies Nuzvid
+## Author
+Shaik Yasmin, RGUKT Nuzvid
+eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
+Mentor: Ms. Shanthi Priya K
