@@ -1,0 +1,51 @@
+* bch(15,7)encoder_decoder (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 clk rst_n net__u1_data_valid0 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_error_mask14 net__u1_error_mask13 net__u1_error_mask12 net__u1_error_mask11 net__u1_error_mask10 net__u1_error_mask9 net__u1_error_mask8 net__u1_error_mask7 net__u1_error_mask6 net__u1_error_mask5 net__u1_error_mask4 net__u1_error_mask3 net__u1_error_mask2 net__u1_error_mask1 net__u1_error_mask0 net__u1_codeword14 net__u1_codeword13 net__u1_codeword12 net__u1_codeword11 net__u1_codeword10 net__u1_codeword9 net__u1_codeword8 net__u1_codeword7 net__u1_codeword6 net__u1_codeword5 net__u1_codeword4 net__u1_codeword3 net__u1_codeword2 net__u1_codeword1 net__u1_codeword0 net__u1_data_out6 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 net__u1_error_detected0 net__u1_uncorrectable0 net__u1_num_errors1 net__u1_num_errors0 net__u1_dec_valid0 bch_codec_top
+u2 net__u2_in1 net__u2_in2 clk rst_n adc_bridge_2
+u3 net__u3_in1 net__u3_in2 net__u3_in3 net__u3_in4 net__u3_in5 net__u3_in6 net__u3_in7 net__u3_in8 net__u1_data_valid0 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 adc_bridge_8
+u4 0 0 0 0 net__u4_in5 0 0 0 net__u1_error_mask14 net__u1_error_mask13 net__u1_error_mask12 net__u1_error_mask11 net__u1_error_mask10 net__u1_error_mask9 net__u1_error_mask8 net__u1_error_mask7 adc_bridge_8
+u5 0 0 0 net__u5_in4 0 0 0 net__u1_error_mask6 net__u1_error_mask5 net__u1_error_mask4 net__u1_error_mask3 net__u1_error_mask2 net__u1_error_mask1 net__u1_error_mask0 adc_bridge_7
+u6 net__u1_codeword14 net__u1_codeword13 net__u1_codeword12 net__u1_codeword11 net__u1_codeword10 net__u1_codeword9 net__u1_codeword8 net__u1_codeword7 codeword14 codeword13 cordword12 cordword11 cordword10 cordword9 cordword8 cordword7 dac_bridge_8
+u7 codeword14 plot_v1
+u8 codeword13 plot_v1
+u9 cordword12 plot_v1
+u10 cordword11 plot_v1
+u11 cordword10 plot_v1
+u12 cordword9 plot_v1
+u13 cordword8 plot_v1
+u14 cordword7 plot_v1
+u15 net__u1_codeword6 net__u1_codeword5 net__u1_codeword4 net__u1_codeword3 net__u1_codeword2 net__u1_codeword1 net__u1_codeword0 net__u1_data_out6 codeword6 codeword5 cordword4 cordword3 cordword2 cordword1 cordword0 data_out6 dac_bridge_8
+u16 codeword6 plot_v1
+u17 codeword5 plot_v1
+u18 cordword4 plot_v1
+u19 cordword3 plot_v1
+u20 cordword2 plot_v1
+u21 cordword1 plot_v1
+u22 cordword0 plot_v1
+u23 data_out6 plot_v1
+u24 net__u1_data_out5 net__u1_data_out4 net__u1_data_out3 net__u1_data_out2 net__u1_data_out1 net__u1_data_out0 net__u1_error_detected0 net__u1_uncorrectable0 data_out5 data_out4 data_out3 data_out2 data_out1 data_out0 error_detected uncorrected dac_bridge_8
+u25 data_out5 plot_v1
+u26 data_out4 plot_v1
+u27 data_out3 plot_v1
+u28 data_out2 plot_v1
+u29 data_out1 plot_v1
+u30 data_out0 plot_v1
+u31 error_detected plot_v1
+u32 uncorrected plot_v1
+u33 net__u1_num_errors1 net__u1_num_errors0 net__u1_dec_valid0 num_errors1 num_errors0 dec_valid dac_bridge_3
+u34 num_errors1 plot_v1
+u35 num_errors0 plot_v1
+u36 dec_valid plot_v1
+v1 net__u2_in1 0 pulse
+v2 net__u2_in2 0 pulse
+v3 net__u3_in1 0 5V
+v4 net__u3_in5 0 pulse
+v5 net__u3_in6 0 pulse
+v6 net__u3_in7 0 pulse
+v7 net__u3_in8 0 pulse
+v8 net__u4_in5 0 pulse
+v9 net__u5_in4 0 pulse
+v10 net__u3_in2 0 pulse
+v11 net__u3_in3 0 pulse
+v12 net__u3_in4 0 pulse
+.end
