@@ -87,7 +87,7 @@ The core computes a correct ChaCha20 block: word 0 matches the reference exactly
 
 **Next test:** read the other 15 words with `rd_addr` (word 1 should be `0x903DF1A0`), then load a real key through the load port.
 
-## Author
+## contact
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
-Mentor: Ms. Shanthi Priya K
+
