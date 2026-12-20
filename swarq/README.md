@@ -3,20 +3,18 @@
 ## Description
 ARQ stands for Automatic Repeat reQuest. In Stop-and-Wait ARQ the sender sends one frame and then waits for an acknowledgement (ACK). If the ACK arrives, the sender moves on to the next frame. If a timer expires first, the sender assumes the frame was lost and resends the same frame.
 
-This IP is a complete Stop-and-Wait ARQ link written in Verilog for eSim. The top module `arq_top` contains a sender, a receiver, a channel that can lose frames, and a timer.
+This IP is a complete Stop-and-Wait ARQ link written in Verilog for eSim. The top module `arq_top` contains a sender, a receiver, a channel that can lose frames, and a timer. The channel loss is controlled by `loss_rate` (4 bits) and can also be forced in either direction with `force_drop_fwd` and `force_drop_rev`. The design uses fixed widths (no parameters on the top module) so the eSim NgVeri parser can read the port list.
 
 ## How It Works
 - **Sender:** sends one frame and waits for an ACK with the matching sequence bit. The ACK wins over a timeout in the same cycle, and ACKs with the wrong sequence bit are ignored.
 - **Receiver:** sends an ACK for every frame, including duplicates, but delivers only the in-order frame.
 - **Channel:** has one clock of latency in each direction. It drops frames or ACKs either by force (`force_drop_fwd`, `force_drop_rev`) or pseudo-randomly with an LFSR, controlled by `loss_rate` (0 to 15 out of 16).
-- **Timer:** raises a one-cycle timeout after about 10 clocks. The sender then resends the frame and `retx_count` goes up.
+- **Timer:** raises a one-cycle timeout after 10 clocks. The sender then resends the frame and `retx_count` goes up.
 
 ## Block Diagram
-
-![Block diagram](block_diagram_arq.png)
+![Block diagram](block_diagram_arq.png.jpeg)
 
 ## Ports
-
 | Direction | Port | Description |
 |-----------|------|-------------|
 | Input | `clk`, `rst_n` | Clock and active-low reset |
@@ -27,22 +25,23 @@ This IP is a complete Stop-and-Wait ARQ link written in Verilog for eSim. The to
 | Output | `busy`, `done` | Transfer in progress / transfer finished |
 | Output | `data_out[7:0]`, `data_valid` | Received data and its valid flag |
 | Output | `retx_count[15:0]` | Number of retransmissions |
-| Output | `tx_frame_valid`, `rx_ack_valid` | Frame sent / ACK sent (probe points for directed testbench drops) |
+| Output | `tx_frame_valid`, `rx_ack_valid` | Frame sent / ACK sent by the receiver (probe points for directed testbench drops) |
+
+The `arq_top` symbol in eSim has 46 pins: 17 inputs and 29 outputs. Buses are shown bit by bit, for example `data_in7` to `data_in0`.
 
 ## Folder Structure
-
 ```
 swarq/
 ├── README.md
-├── block_diagram_arq.png     block diagram
-├── esim_schematic_arq.png    eSim test circuit
-├── simulation_arq.png        eSim simulation waveform
-├── esim_project/             eSim test circuit project files
-└── verilog/                  Verilog design and testbench
+├── block_diagram_arq.png.jpeg   block diagram
+├── block_diagram_arq.pdf        block diagram (PDF)
+├── esim_schematic_arq.png       eSim test circuit
+├── simulation_arq.png           eSim simulation waveform
+├── esim_project/                eSim test circuit project files
+└── verilog/                     Verilog design and testbench
 ```
 
 ## Verilog Files
-
 | File | Purpose |
 |------|---------|
 | `arq_top.v` | Top module: sender, channel, receiver and timer |
@@ -54,7 +53,6 @@ swarq/
 
 ## Testbench
 `tb_arq.v` checks four cases:
-
 1. Clean channel with four words
 2. One lost data frame
 3. One lost ACK (the receiver must not deliver the duplicate)
@@ -63,12 +61,11 @@ swarq/
 A scoreboard compares every delivered word with the word that was sent, and a watchdog stops the run if it hangs.
 
 ## eSim Test Circuit
-Pulse sources drive `clk`, `rst_n`, `send_req` and the data inputs through ADC bridges. `loss_rate`, `force_drop_fwd` and `force_drop_rev` are tied to 0, which is the no-loss case. `send_req` is pulsed four times during a 1 ms run. The outputs return through DAC bridges to the plots.
+Pulse sources drive `clk` (v1), `rst_n` (v2) and `send_req` (v3) through ADC bridges. Sources v4 and v5 drive the ONE and ZERO nets. The `data_in[7:0]` inputs are wired to these nets to set `data_in = 0xA5`. The inputs `loss_rate`, `force_drop_fwd` and `force_drop_rev` are tied to the ZERO net, which is the no-loss case. The clock is a 0 to 5 V pulse with a 10 us period. The transient analysis runs from 0 to 1 ms with a 1 us step, and `send_req` is pulsed four times in the run. The outputs return through DAC bridges to the plots.
 
 ![eSim test circuit](esim_schematic_arq.png)
 
 ## Simulation Result
-
 ![Simulation waveform](simulation_arq.png)
 
 | Signal | What it shows |
@@ -83,7 +80,6 @@ The no-loss case works: four frames were sent, four ACKs were received, `0xA5` w
 
 **Next test:** set `loss_rate` above 0 or use `force_drop_fwd` / `force_drop_rev`. The timer should expire, the sender should resend, and `retx_count` should rise.
 
-## Author
+## contact
 Shaik Yasmin, RGUKT Nuzvid
 eSim Digital IP Design Internship 2026, FOSSEE, IIT Bombay
-Mentor: Ms. Shanthi Priya K
