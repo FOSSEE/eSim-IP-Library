@@ -45,7 +45,6 @@ chacha20/
 ├── README.md
 ├── block_diagram_chacha20.png.jpeg   block diagram
 ├── block_diagram_chacha20.pdf        block diagram (PDF)
-├── esim_schematic_chacha20.jpeg      eSim test circuit
 ├── simulation_chacha20.png           eSim simulation waveform
 ├── esim_project/                     eSim test circuit project files
 └── verilog/                          Verilog design and testbench
@@ -67,6 +66,8 @@ chacha20/
 
 A watchdog stops the run if `done` never rises.
 
+## eSim Test Circuit
+The default all-zero key, nonce and counter are used, and word 0 is read. A 50 kHz clock is used with `rst` held high for the first 0.1 ms, followed by a single clock-wide `start` pulse. ADC bridges drive the inputs and DAC bridges bring `rd_data`, `busy` and `done` back to the plots. The schematic is in the `esim_project` folder.
 
 
 ## Simulation Result
