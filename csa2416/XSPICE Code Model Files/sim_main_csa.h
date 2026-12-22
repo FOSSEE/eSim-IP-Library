@@ -1,0 +1,11 @@
+int foo_csa(int,int);
+        int csa_temp_A[8];
+        int csa_port_A;
+        int csa_temp_B[8];
+        int csa_port_B;
+        int csa_temp_C[8];
+        int csa_port_C;
+        int csa_temp_SUM[8];
+        int csa_port_SUM;
+        int csa_temp_CARRY[8];
+        int csa_port_CARRY;

@@ -1,0 +1,3 @@
+	A                   input   8
+	count               output  4
+	valid               output  1

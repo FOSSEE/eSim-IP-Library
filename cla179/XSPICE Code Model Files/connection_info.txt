@@ -1,0 +1,5 @@
+	A                   input   8
+	B                   input   8
+	Cin                 input   1
+	SUM                 output  8
+	Cout                output  1
