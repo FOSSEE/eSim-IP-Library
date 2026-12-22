@@ -1,0 +1,2 @@
+	A                   input   8
+	Y                   output  8
