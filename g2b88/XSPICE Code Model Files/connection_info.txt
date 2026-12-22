@@ -1,0 +1,2 @@
+	G                   input   8
+	B                   output  8
