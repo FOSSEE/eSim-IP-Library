@@ -1,0 +1,77 @@
+{
+  "inputs": "8-point complex DC frame: x[0..7]=250+j50",
+  "expected": "bin0=250+j50; bins1..7=0+j0; out_last=1",
+  "observed": "bin0=250+j50; bins1..7=0+j0; out_last=1",
+  "all_bins_expected": [
+    [
+      250,
+      50
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "all_bins_observed": [
+    [
+      250,
+      50
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "title": "FFT case 2: 8-point complex DC frame: x[0..7]=250+j50; expected bins verified",
+  "ip": "fft_core",
+  "case": 2,
+  "status": "PASS"
+}

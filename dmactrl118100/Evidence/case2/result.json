@@ -1,0 +1,9 @@
+{
+  "inputs": "one-word transfer from 0x00001100 to 0x00002100, read data 0x12345678",
+  "expected": "rd_addr=0x00001100; wr_addr=0x00002100; wr_data=0x12345678; done=1",
+  "observed": "rd_addr=0x00001100; wr_addr=0x00002100; wr_data=0x12345678; done=1",
+  "title": "DMA case 2: 00001100 to 00002100, data 12345678",
+  "ip": "dma_controller",
+  "case": 2,
+  "status": "PASS"
+}

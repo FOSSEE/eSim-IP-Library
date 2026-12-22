@@ -1,0 +1,77 @@
+{
+  "inputs": "8-point real bin-1 tone: [0, 707, 1000, 707, 0, -707, -1000, -707]",
+  "expected": "bin1=0-j500; bin7=0+j500; other bins=0; out_last=1",
+  "observed": "bin1=-1+j-500; bin7=0+j500; other bins=0; out_last=1",
+  "all_bins_expected": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -500
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      500
+    ]
+  ],
+  "all_bins_observed": [
+    [
+      0,
+      0
+    ],
+    [
+      -1,
+      -500
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      500
+    ]
+  ],
+  "title": "FFT case 3: 8-point real bin-1 tone: [0, 707, 1000, 707, 0, -707, -1000, -707]; expected bins verified",
+  "ip": "fft_core",
+  "case": 3,
+  "status": "PASS"
+}

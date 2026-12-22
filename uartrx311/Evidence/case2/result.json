@@ -1,0 +1,9 @@
+{
+  "inputs": "8-N-1 UART serial frame carrying 0x3C (LSB first)",
+  "expected": "data_out=0x3C; data_valid pulse; framing_error=0",
+  "observed": "data_out=0x3C; data_valid=1; framing_error=0",
+  "title": "UART RX case 2: serial byte 0x3C; expected decoded byte 0x3C",
+  "ip": "uart_rx",
+  "case": 2,
+  "status": "PASS"
+}
