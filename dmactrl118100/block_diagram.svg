@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 576" width="1040" height="576" role="img" aria-labelledby="title desc">
+<title id="title">Memory-to-memory DMA controller</title><desc id="desc">NgVeri interface. 118 input bits and 100 output bits.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08796c"/></marker></defs>
+<rect width="1040" height="576" rx="16" fill="#f7fafc"/>
+<text x="36" y="48" fill="#13324a" font-family="sans-serif" font-size="27" text-anchor="start">Memory-to-memory DMA controller</text>
+<text x="1004" y="47" fill="#08796c" font-family="monospace" font-size="21" text-anchor="end">dmactrl118100</text>
+<rect x="327" y="89" width="386" height="451" rx="12" fill="#102f46"/>
+<text x="520" y="125" fill="#d7e9ef" font-family="sans-serif" font-size="19" text-anchor="middle">NgVeri interface</text>
+<text x="250" y="118" fill="#08796c" font-family="sans-serif" font-size="15" text-anchor="end">INPUTS  /  118 bits</text>
+<text x="250" y="159" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">clk</text>
+<path d="M263 153 L326 153" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="197" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rst_n</text>
+<path d="M263 191 L326 191" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="235" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">start</text>
+<path d="M263 229 L326 229" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="273" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">src_addr[31:0]</text>
+<path d="M263 267 L326 267" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="311" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">dst_addr[31:0]</text>
+<path d="M263 305 L326 305" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="349" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">word_count[15:0]</text>
+<path d="M263 343 L326 343" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="387" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rd_ready</text>
+<path d="M263 381 L326 381" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="425" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rd_data[31:0]</text>
+<path d="M263 419 L326 419" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="463" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rd_data_valid</text>
+<path d="M263 457 L326 457" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="501" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">wr_ready</text>
+<path d="M263 495 L326 495" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="118" fill="#08796c" font-family="sans-serif" font-size="15" text-anchor="start">OUTPUTS  /  100 bits</text>
+<text x="790" y="159" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">rd_valid</text>
+<path d="M713 153 L777 153" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="197" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">rd_addr[31:0]</text>
+<path d="M713 191 L777 191" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="235" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">wr_valid</text>
+<path d="M713 229 L777 229" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="273" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">wr_addr[31:0]</text>
+<path d="M713 267 L777 267" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="311" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">wr_data[31:0]</text>
+<path d="M713 305 L777 305" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="349" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">busy</text>
+<path d="M713 343 L777 343" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="387" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">done</text>
+<path d="M713 381 L777 381" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="374" y="237" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="268" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">Read request</text>
+<path d="M520 287v27" stroke="#95dacc" stroke-width="2"/><path d="M514 306l6 9 6-9" fill="#95dacc"/>
+<rect x="374" y="316" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="347" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">Word buffer</text>
+<path d="M520 366v27" stroke="#95dacc" stroke-width="2"/><path d="M514 385l6 9 6-9" fill="#95dacc"/>
+<rect x="374" y="395" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="426" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">Write request</text>
+</svg>
