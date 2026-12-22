@@ -1,0 +1,9 @@
+{
+  "inputs": "standard CAN data frame: ID=0x155, DLC=2, transmitted data=0x1234",
+  "expected": "RX ID=0x155, DLC=2, RX data=0x3412 (bit-serial receiver order); rx_valid=1; tx_done=1; no errors",
+  "observed": "RX ID=0x155, DLC=2, RX data=0x3412; rx_valid=1; tx_done=1; ack_error=0; tx_error=0",
+  "title": "CAN case 2: transmitted ID 0x155, data 0x1234; received 0x3412",
+  "ip": "can2_controller",
+  "case": 2,
+  "status": "PASS"
+}
