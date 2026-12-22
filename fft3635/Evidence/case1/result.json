@@ -1,0 +1,77 @@
+{
+  "inputs": "8-point impulse: x[0]=8000+j0; x[1..7]=0",
+  "expected": "all bins=1000+j0; out_last=1",
+  "observed": "all bins=1000+j0; out_last=1",
+  "all_bins_expected": [
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ]
+  ],
+  "all_bins_observed": [
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ],
+    [
+      1000,
+      0
+    ]
+  ],
+  "title": "FFT case 1: 8-point impulse: x[0]=8000+j0; x[1..7]=0; expected bins verified",
+  "ip": "fft_core",
+  "case": 1,
+  "status": "PASS"
+}

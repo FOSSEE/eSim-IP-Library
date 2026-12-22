@@ -1,0 +1,52 @@
+* eSim NgVeri pin-level demonstration: fft3635
+V_clk a_clk 0 PULSE(0 1 0 1ps 1ps 5ns 10ns)
+V_rst_n a_rst_n 0 PWL(0ns 0 20.099ns 0 20.1ns 1 400ns 1)
+V_in_valid a_in_valid 0 PWL(0ns 0 40.099ns 0 40.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_0 a_in_real_0 0 PWL(0ns 0 40.1ns 0 50.099ns 0 50.1ns 1 60.099ns 1 60.1ns 0 70.099ns 0 70.1ns 1 80.099ns 1 80.1ns 0 90.099ns 0 90.1ns 1 100.099ns 1 100.1ns 0 110.099ns 0 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_1 a_in_real_1 0 PWL(0ns 0 40.1ns 0 50.099ns 0 50.1ns 1 60.099ns 1 60.1ns 0 70.099ns 0 70.1ns 1 80.099ns 1 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_real_2 a_in_real_2 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.099ns 1 100.1ns 0 110.099ns 0 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_3 a_in_real_3 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.099ns 0 60.1ns 1 70.099ns 1 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_4 a_in_real_4 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_5 a_in_real_5 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.099ns 0 60.1ns 1 70.099ns 1 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.099ns 1 100.1ns 0 110.099ns 0 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_6 a_in_real_6 0 PWL(0ns 0 40.1ns 0 50.099ns 0 50.1ns 1 60.1ns 1 70.1ns 1 80.099ns 1 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_real_7 a_in_real_7 0 PWL(0ns 0 40.1ns 0 50.099ns 0 50.1ns 1 60.1ns 1 70.1ns 1 80.099ns 1 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_real_8 a_in_real_8 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.099ns 0 60.1ns 1 70.099ns 1 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.099ns 1 100.1ns 0 110.099ns 0 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_9 a_in_real_9 0 PWL(0ns 0 40.1ns 0 50.099ns 0 50.1ns 1 60.1ns 1 70.1ns 1 80.099ns 1 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_real_10 a_in_real_10 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_11 a_in_real_11 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_12 a_in_real_12 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_13 a_in_real_13 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_14 a_in_real_14 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_real_15 a_in_real_15 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.099ns 0 90.1ns 1 100.1ns 1 110.1ns 1 120.099ns 1 120.1ns 0 400ns 0)
+V_in_imag_0 a_in_imag_0 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_1 a_in_imag_1 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_2 a_in_imag_2 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_3 a_in_imag_3 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_4 a_in_imag_4 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_5 a_in_imag_5 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_6 a_in_imag_6 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_7 a_in_imag_7 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_8 a_in_imag_8 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_9 a_in_imag_9 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_10 a_in_imag_10 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_11 a_in_imag_11 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_12 a_in_imag_12 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_13 a_in_imag_13 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_14 a_in_imag_14 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_in_imag_15 a_in_imag_15 0 PWL(0ns 0 40.1ns 0 50.1ns 0 60.1ns 0 70.1ns 0 80.1ns 0 90.1ns 0 100.1ns 0 110.1ns 0 120.1ns 0 400ns 0)
+V_out_ready a_out_ready 0 1
+A_ADC [a_clk a_rst_n a_in_valid a_in_real_0 a_in_real_1 a_in_real_2 a_in_real_3 a_in_real_4 a_in_real_5 a_in_real_6 a_in_real_7 a_in_real_8 a_in_real_9 a_in_real_10 a_in_real_11 a_in_real_12 a_in_real_13 a_in_real_14 a_in_real_15 a_in_imag_0 a_in_imag_1 a_in_imag_2 a_in_imag_3 a_in_imag_4 a_in_imag_5 a_in_imag_6 a_in_imag_7 a_in_imag_8 a_in_imag_9 a_in_imag_10 a_in_imag_11 a_in_imag_12 a_in_imag_13 a_in_imag_14 a_in_imag_15 a_out_ready] [clk rst_n in_valid in_real_0 in_real_1 in_real_2 in_real_3 in_real_4 in_real_5 in_real_6 in_real_7 in_real_8 in_real_9 in_real_10 in_real_11 in_real_12 in_real_13 in_real_14 in_real_15 in_imag_0 in_imag_1 in_imag_2 in_imag_3 in_imag_4 in_imag_5 in_imag_6 in_imag_7 in_imag_8 in_imag_9 in_imag_10 in_imag_11 in_imag_12 in_imag_13 in_imag_14 in_imag_15 out_ready] adc_model
+.model adc_model adc_bridge (in_low=0.2 in_high=0.8 rise_delay=1ps fall_delay=1ps)
+A_DUT [clk] [rst_n] [in_valid] [in_real_15 in_real_14 in_real_13 in_real_12 in_real_11 in_real_10 in_real_9 in_real_8 in_real_7 in_real_6 in_real_5 in_real_4 in_real_3 in_real_2 in_real_1 in_real_0] [in_imag_15 in_imag_14 in_imag_13 in_imag_12 in_imag_11 in_imag_10 in_imag_9 in_imag_8 in_imag_7 in_imag_6 in_imag_5 in_imag_4 in_imag_3 in_imag_2 in_imag_1 in_imag_0] [out_ready] [in_ready] [out_valid] [out_real_15 out_real_14 out_real_13 out_real_12 out_real_11 out_real_10 out_real_9 out_real_8 out_real_7 out_real_6 out_real_5 out_real_4 out_real_3 out_real_2 out_real_1 out_real_0] [out_imag_15 out_imag_14 out_imag_13 out_imag_12 out_imag_11 out_imag_10 out_imag_9 out_imag_8 out_imag_7 out_imag_6 out_imag_5 out_imag_4 out_imag_3 out_imag_2 out_imag_1 out_imag_0] [out_last] fft_core_model
+.model fft_core_model fft3635 (rise_delay=1ps fall_delay=1ps input_load=1e-12 instance_id=1)
+A_DAC [in_ready out_valid out_real_0 out_real_1 out_real_2 out_real_3 out_real_4 out_real_5 out_real_6 out_real_7 out_real_8 out_real_9 out_real_10 out_real_11 out_real_12 out_real_13 out_real_14 out_real_15 out_imag_0 out_imag_1 out_imag_2 out_imag_3 out_imag_4 out_imag_5 out_imag_6 out_imag_7 out_imag_8 out_imag_9 out_imag_10 out_imag_11 out_imag_12 out_imag_13 out_imag_14 out_imag_15 out_last] [aout_in_ready aout_out_valid aout_out_real_0 aout_out_real_1 aout_out_real_2 aout_out_real_3 aout_out_real_4 aout_out_real_5 aout_out_real_6 aout_out_real_7 aout_out_real_8 aout_out_real_9 aout_out_real_10 aout_out_real_11 aout_out_real_12 aout_out_real_13 aout_out_real_14 aout_out_real_15 aout_out_imag_0 aout_out_imag_1 aout_out_imag_2 aout_out_imag_3 aout_out_imag_4 aout_out_imag_5 aout_out_imag_6 aout_out_imag_7 aout_out_imag_8 aout_out_imag_9 aout_out_imag_10 aout_out_imag_11 aout_out_imag_12 aout_out_imag_13 aout_out_imag_14 aout_out_imag_15 aout_out_last] dac_model
+.model dac_model dac_bridge (out_low=0 out_high=1 out_undef=0.5 input_load=1e-12 t_rise=1ps t_fall=1ps)
+.control
+set noaskquit
+tran 1ns 360ns
+eprint clk rst_n in_valid in_real_0 in_real_1 in_real_2 in_real_3 in_real_4 in_real_5 in_real_6 in_real_7 in_real_8 in_real_9 in_real_10 in_real_11 in_real_12 in_real_13 in_real_14 in_real_15 in_imag_0 in_imag_1 in_imag_2 in_imag_3 in_imag_4 in_imag_5 in_imag_6 in_imag_7 in_imag_8 in_imag_9 in_imag_10 in_imag_11 in_imag_12 in_imag_13 in_imag_14 in_imag_15 out_ready in_ready out_valid out_real_0 out_real_1 out_real_2 out_real_3 out_real_4 out_real_5 out_real_6 out_real_7 out_real_8 out_real_9 out_real_10 out_real_11 out_real_12 out_real_13 out_real_14 out_real_15 out_imag_0 out_imag_1 out_imag_2 out_imag_3 out_imag_4 out_imag_5 out_imag_6 out_imag_7 out_imag_8 out_imag_9 out_imag_10 out_imag_11 out_imag_12 out_imag_13 out_imag_14 out_imag_15 out_last > fft_core_case3_ngveri_events.txt
+wrdata fft_core_case3_ngveri_waveforms.dat v(aout_in_ready) v(aout_out_valid) v(aout_out_real_0) v(aout_out_real_1) v(aout_out_real_2) v(aout_out_real_3) v(aout_out_real_4) v(aout_out_real_5) v(aout_out_real_6) v(aout_out_real_7) v(aout_out_real_8) v(aout_out_real_9) v(aout_out_real_10) v(aout_out_real_11) v(aout_out_real_12) v(aout_out_real_13) v(aout_out_real_14) v(aout_out_real_15) v(aout_out_imag_0) v(aout_out_imag_1) v(aout_out_imag_2) v(aout_out_imag_3) v(aout_out_imag_4) v(aout_out_imag_5) v(aout_out_imag_6) v(aout_out_imag_7) v(aout_out_imag_8) v(aout_out_imag_9) v(aout_out_imag_10) v(aout_out_imag_11) v(aout_out_imag_12) v(aout_out_imag_13) v(aout_out_imag_14) v(aout_out_imag_15) v(aout_out_last)
+wrdata fft_core_case3_ngveri_input_waveforms.dat v(a_clk) v(a_rst_n) v(a_in_valid) v(a_in_real_0) v(a_in_real_1) v(a_in_real_2) v(a_in_real_3) v(a_in_real_4) v(a_in_real_5) v(a_in_real_6) v(a_in_real_7) v(a_in_real_8) v(a_in_real_9) v(a_in_real_10) v(a_in_real_11) v(a_in_real_12) v(a_in_real_13) v(a_in_real_14) v(a_in_real_15) v(a_in_imag_0) v(a_in_imag_1) v(a_in_imag_2) v(a_in_imag_3) v(a_in_imag_4) v(a_in_imag_5) v(a_in_imag_6) v(a_in_imag_7) v(a_in_imag_8) v(a_in_imag_9) v(a_in_imag_10) v(a_in_imag_11) v(a_in_imag_12) v(a_in_imag_13) v(a_in_imag_14) v(a_in_imag_15) v(a_out_ready)
+.endc
+.print tran v(aout_in_ready)
+.end
