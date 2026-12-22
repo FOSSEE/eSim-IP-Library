@@ -1,0 +1,21 @@
+* eSim NgVeri pin-level demonstration: uartrx311
+V_clk a_clk 0 PULSE(0 1 0 1ps 1ps 5ns 10ns)
+V_rst_n a_rst_n 0 PWL(0ns 0 20.099ns 0 20.1ns 1 2200ns 1)
+V_rx a_rx 0 PWL(0ns 1 99.999ns 1 100ns 0 260ns 0 419.999ns 0 420ns 1 580ns 1 739.999ns 1 740ns 0 900ns 0 1059.999ns 0 1060ns 1 1219.999ns 1 1220ns 0 1379.999ns 0 1380ns 1 1540ns 1 2200ns 1)
+A_ADC [a_clk a_rst_n a_rx] [clk rst_n rx] adc_model
+.model adc_model adc_bridge (in_low=0.2 in_high=0.8 rise_delay=1ps fall_delay=1ps)
+A_DUT [clk] [rst_n] [rx] [data_out_7 data_out_6 data_out_5 data_out_4 data_out_3 data_out_2 data_out_1 data_out_0] [data_valid] [framing_error] [busy] uart_rx_model
+.model uart_rx_model uartrx311 (rise_delay=1ps fall_delay=1ps input_load=1e-12 instance_id=1)
+A_DAC [data_out_0 data_out_1 data_out_2 data_out_3 data_out_4 data_out_5 data_out_6 data_out_7 data_valid framing_error busy] [aout_data_out_0 aout_data_out_1 aout_data_out_2 aout_data_out_3 aout_data_out_4 aout_data_out_5 aout_data_out_6 aout_data_out_7 aout_data_valid aout_framing_error aout_busy] dac_model
+.model dac_model dac_bridge (out_low=0 out_high=1 out_undef=0.5 input_load=1e-12 t_rise=1ps t_fall=1ps)
+.control
+set noaskquit
+tran 2ns 1900ns
+eprint clk rst_n rx data_out_0 data_out_1 data_out_2 data_out_3 data_out_4 data_out_5 data_out_6 data_out_7 data_valid framing_error busy > uart_rx_case1_ngveri_events.txt
+wrdata uart_rx_case1_ngveri_waveforms.dat v(aout_data_out_0) v(aout_data_out_1) v(aout_data_out_2) v(aout_data_out_3) v(aout_data_out_4) v(aout_data_out_5) v(aout_data_out_6) v(aout_data_out_7) v(aout_data_valid) v(aout_framing_error) v(aout_busy)
+wrdata uart_rx_case1_ngveri_input_waveforms.dat v(a_clk) v(a_rst_n) v(a_rx)
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+.endc
+.print tran v(aout_data_out_0)
+.end

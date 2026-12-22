@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 424" width="1040" height="424" role="img" aria-labelledby="title desc">
+<title id="title">UART receiver</title><desc id="desc">NgVeri interface. 3 input bits and 11 output bits.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08796c"/></marker></defs>
+<rect width="1040" height="424" rx="16" fill="#f7fafc"/>
+<text x="36" y="48" fill="#13324a" font-family="sans-serif" font-size="27" text-anchor="start">UART receiver</text>
+<text x="1004" y="47" fill="#08796c" font-family="monospace" font-size="21" text-anchor="end">uartrx311</text>
+<rect x="327" y="89" width="386" height="299" rx="12" fill="#102f46"/>
+<text x="520" y="125" fill="#d7e9ef" font-family="sans-serif" font-size="19" text-anchor="middle">NgVeri interface</text>
+<text x="250" y="118" fill="#08796c" font-family="sans-serif" font-size="15" text-anchor="end">INPUTS  /  3 bits</text>
+<text x="250" y="159" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">clk</text>
+<path d="M263 153 L326 153" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="197" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rst_n</text>
+<path d="M263 191 L326 191" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="250" y="235" fill="#13324a" font-family="monospace" font-size="17" text-anchor="end">rx</text>
+<path d="M263 229 L326 229" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="118" fill="#08796c" font-family="sans-serif" font-size="15" text-anchor="start">OUTPUTS  /  11 bits</text>
+<text x="790" y="159" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">data_out[7:0]</text>
+<path d="M713 153 L777 153" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="197" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">data_valid</text>
+<path d="M713 191 L777 191" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="235" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">framing_error</text>
+<path d="M713 229 L777 229" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="790" y="273" fill="#13324a" font-family="monospace" font-size="17" text-anchor="start">busy</text>
+<path d="M713 267 L777 267" stroke="#08796c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="374" y="161" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="192" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">Synchronizer</text>
+<path d="M520 211v27" stroke="#95dacc" stroke-width="2"/><path d="M514 230l6 9 6-9" fill="#95dacc"/>
+<rect x="374" y="240" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="271" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">8-N-1 sampling</text>
+<path d="M520 290v27" stroke="#95dacc" stroke-width="2"/><path d="M514 309l6 9 6-9" fill="#95dacc"/>
+<rect x="374" y="319" width="292" height="50" rx="7" fill="#daf6ec"/>
+<text x="520" y="350" fill="#13324a" font-family="sans-serif" font-size="19" text-anchor="middle">Stop-bit check</text>
+</svg>
