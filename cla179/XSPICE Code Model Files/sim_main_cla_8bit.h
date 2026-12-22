@@ -1,0 +1,11 @@
+int foo_cla_8bit(int,int);
+        int cla_8bit_temp_A[8];
+        int cla_8bit_port_A;
+        int cla_8bit_temp_B[8];
+        int cla_8bit_port_B;
+        int cla_8bit_temp_Cin[1];
+        int cla_8bit_port_Cin;
+        int cla_8bit_temp_SUM[8];
+        int cla_8bit_port_SUM;
+        int cla_8bit_temp_Cout[1];
+        int cla_8bit_port_Cout;

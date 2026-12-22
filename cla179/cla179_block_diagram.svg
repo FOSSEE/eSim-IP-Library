@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="272" viewBox="0 0 760 272">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1e3a5f"/>
+  </marker>
+</defs>
+<rect width="760" height="272" fill="#f8fafc" rx="12"/>
+<text x="380.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">8-bit Carry Lookahead Adder (CLA) — cla179</text>
+<rect x="230" y="56" width="300" height="176" rx="10" fill="#e0f2fe" stroke="#1e3a5f" stroke-width="2.5"/>
+<text x="380.0" y="94" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#0c4a6e">cla_8bit</text>
+<text x="380.0" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">(17 in / 9 out)</text>
+<text x="380.0" y="146.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#1e293b">Two 4-bit CLA Groups</text>
+<text x="380.0" y="166.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#1e293b">PG / GG Lookahead Logic</text>
+<line x1="70" y1="100.0" x2="226" y2="100.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="150" y="92.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">A[7:0]</text>
+<line x1="70" y1="144.0" x2="226" y2="144.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="150" y="136.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">B[7:0]</text>
+<line x1="70" y1="188.0" x2="226" y2="188.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="150" y="180.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">Cin</text>
+<line x1="530" y1="114.7" x2="690" y2="114.7" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="610" y="106.7" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">SUM[7:0]</text>
+<line x1="530" y1="173.3" x2="690" y2="173.3" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="610" y="165.3" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">Cout</text>
+<text x="380.0" y="256" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Combinational Digital IP | Verilog HDL + eSim (NgVeri / NgSpice)</text>
+</svg>
