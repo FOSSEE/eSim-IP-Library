@@ -1,0 +1,62 @@
+
+**** Results Data ****
+
+Time or Step
+rdata31
+rdata30
+rdata29
+rdata28
+rdata27
+rdata26
+rdata25
+rdata24
+rdata23
+rdata22
+rdata21
+rdata20
+rdata19
+rdata18
+rdata17
+rdata16
+rdata15
+rdata14
+rdata13
+rdata12
+rdata11
+rdata10
+rdata9
+rdata8
+rdata7
+rdata6
+rdata5
+rdata4
+rdata3
+rdata2
+rdata1
+rdata0
+
+
+0.000000000e+00    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s
+8.030000000e-07    0s    Us    0s    Us    0s    Us    Us    0s    0s    Us    Us    Us    Us    0s    0s    0s    0s    0s    0s    Us    0s    0s    Us    0s    0s    0s    Us    Us    0s    Us    0s    0s
+8.034200000e-07    0s    1s    0s    1s    0s    1s    1s    0s    0s    1s    1s    1s    1s    0s    0s    0s    0s    0s    0s    1s    0s    0s    1s    0s    0s    0s    1s    1s    0s    1s    0s    0s
+8.058960000e-07    0s    Us    0s    Us    0s    Us    Us    0s    0s    Us    Us    Us    Us    0s    0s    0s    0s    0s    0s    Us    0s    0s    Us    0s    0s    0s    Us    Us    0s    Us    0s    0s
+8.061300000e-07    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s
+3.403000000e-06    Us    Us    0s    0s    Us    0s    Us    0s    Us    Us    Us    Us    Us    Us    Us    0s    Us    Us    Us    Us    0s    0s    0s    0s    0s    0s    0s    0s    Us    Us    0s    Us
+3.403420000e-06    1s    1s    0s    0s    1s    0s    1s    0s    1s    1s    1s    1s    1s    1s    1s    0s    1s    1s    1s    1s    0s    0s    0s    0s    0s    0s    0s    0s    1s    1s    0s    1s
+3.405896000e-06    Us    Us    0s    0s    Us    0s    Us    0s    Us    Us    Us    Us    Us    Us    Us    0s    Us    Us    Us    Us    0s    0s    0s    0s    0s    0s    0s    0s    Us    Us    0s    Us
+3.406130000e-06    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s    0s
+
+
+
+**** Messages ****
+
+
+**** Statistics ****
+
+Operating point analog/event alternations:  1
+Operating point load calls:                 34
+Operating point event passes:               2
+Transient analysis load calls:              154646
+Transient analysis timestep backups:        0
+
+
