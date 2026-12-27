@@ -1,0 +1,114 @@
+* posit16_alu_ip2 (esim netlist via kicad-cli kicadxml)
+
+* u1 clk0 rst_n0 start0 op2 op1 op0 a0 a14 a0 a0 a11 a10 a0 a0 a0 a0 a0 a0 a0 a0 a0 a0 b0 b14 b13 b12 b11 b0 b0 b0 b0 b0 b0 b0 b0 b0 b0 b0 net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 net__u1_y9 net__u1_y8 net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 net__u1_cmp_gt0 net__u1_cmp_eq0 net__u1_cmp_lt0 net__u1_zero_out0 net__u1_nar_out0 net__u1_done0 dsp_posit16_unit
+* u2 net__u2_in1 net__u2_in2 net__u2_in3 clk0 rst_n0 start0 adc_bridge_3
+* u3 net__u3_in1 net__u3_in2 net__u3_in3 op2 op1 op0 adc_bridge_3
+* u4 net__u4_in1 net__u4_in2 a11 a10 adc_bridge_2
+* u6 net__u6_in1 net__u6_in2 net__u6_in3 net__u6_in4 b14 b13 b12 b11 adc_bridge_4
+* u9 net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 net__u1_y9 net__u1_y8 y15 y14 y13 y12 y11 y10 y9 y8 dac_bridge_8
+* u10 net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 y7 y6 y5 y4 y3 y2 y1 y0 dac_bridge_8
+* u11 net__u1_cmp_gt0 net__u1_cmp_eq0 net__u1_cmp_lt0 net__u1_zero_out0 net__u1_nar_out0 net__u1_done0 cmp_gt0 cmp_eq0 cmp_lt0 zero_out0 nar_out0 done0 dac_bridge_6
+* u12 y15 plot_v1
+* u13 y14 plot_v1
+* u14 y13 plot_v1
+* u15 y12 plot_v1
+* u16 y11 plot_v1
+* u17 y9 plot_v1
+* u18 y10 plot_v1
+* u19 y8 plot_v1
+* u20 y7 plot_v1
+* u21 y6 plot_v1
+* u22 y5 plot_v1
+* u23 y4 plot_v1
+* u24 y3 plot_v1
+* u25 y2 plot_v1
+* u26 y1 plot_v1
+* u27 y0 plot_v1
+* u28 cmp_gt0 plot_v1
+* u29 cmp_eq0 plot_v1
+* u30 cmp_lt0 plot_v1
+* u31 zero_out0 plot_v1
+* u32 nar_out0 plot_v1
+* u33 done0 plot_v1
+* u34 clk0 plot_v1
+* u35 rst_n0 plot_v1
+* u36 start0 plot_v1
+v1 a14 0 1.8
+v2 a0 0 0
+v3 b0 0 0
+va10 net__u4_in2 0 pwl(0 0 1829.9n 0 1830n 5 2129.9n 5 2130n 0 2429.9n 0 2430n 5 2729.9n 5 2730n 0 4000n 0)
+va11 net__u4_in1 0 pwl(0 0 2729.9n 0 2730n 5 4000n 5)
+vb11 net__u6_in4 0 pwl(0 0 329.9n 0 330n 5 929.9n 5 930n 0 1529.9n 0 1530n 5 1829.9n 5 1830n 0 2129.9n 0 2130n 5 2429.9n 5 2430n 0 4000n 0)
+vb12 net__u6_in3 0 pwl(0 0 329.9n 0 330n 5 929.9n 5 930n 0 1529.9n 0 1530n 5 1829.9n 5 1830n 0 4000n 0)
+vb13 net__u6_in2 0 pwl(0 0 329.9n 0 330n 5 929.9n 5 930n 0 1529.9n 0 1530n 5 1829.9n 5 1830n 0 4000n 0)
+vb14 net__u6_in1 0 pwl(0 5 329.9n 5 330n 0 929.9n 0 930n 5 1529.9n 5 1530n 0 1829.9n 0 1830n 5 4000n 5)
+vclk net__u2_in1 0 pulse(0 5 0 0.1n 0.1n 4.9n 10n)
+vop0 net__u3_in3 0 pwl(0 0 629.9n 0 630n 5 1229.9n 5 1230n 0 2129.9n 0 2130n 5 2729.9n 5 2730n 0 4000n 0)
+vop1 net__u3_in2 0 pwl(0 0 1229.9n 0 1230n 5 2729.9n 5 2730n 0 4000n 0)
+vop2 net__u3_in1 0 pwl(0 0 2729.9n 0 2730n 5 4000n 5)
+vrst_n net__u2_in2 0 pwl(0 0 39.9n 0 40n 5 4000n 5)
+vstart net__u2_in3 0 pwl(0 0 49.9n 0 50n 5 59.9n 5 60n 0 349.9n 0 350n 5 359.9n 5 360n 0 649.9n 0 650n 5 659.9n 5 660n 0 949.9n 0 950n 5 959.9n 5 960n 0 1249.9n 0 1250n 5 1259.9n 5 1260n 0 1549.9n 0 1550n 5 1559.9n 5 1560n 0 1849.9n 0 1850n 5 1859.9n 5 1860n 0 2149.9n 0 2150n 5 2159.9n 5 2160n 0 2449.9n 0 2450n 5 2459.9n 5 2460n 0 2749.9n 0 2750n 5 2759.9n 5 2760n 0 4000n 0)
+a1 [clk0 ] [rst_n0 ] [start0 ] [op2 op1 op0 ] [a0 a14 a0 a0 a11 a10 a0 a0 a0 a0 a0 a0 a0 a0 a0 a0 ] [b0 b14 b13 b12 b11 b0 b0 b0 b0 b0 b0 b0 b0 b0 b0 b0 ] [net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 net__u1_y9 net__u1_y8 net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 ] [net__u1_cmp_gt0 ] [net__u1_cmp_eq0 ] [net__u1_cmp_lt0 ] [net__u1_zero_out0 ] [net__u1_nar_out0 ] [net__u1_done0 ] u1
+a2 [net__u2_in1 net__u2_in2 net__u2_in3 ] [clk0 rst_n0 start0 ] u2
+a3 [net__u3_in1 net__u3_in2 net__u3_in3 ] [op2 op1 op0 ] u3
+a4 [net__u4_in1 net__u4_in2 ] [a11 a10 ] u4
+a5 [net__u6_in1 net__u6_in2 net__u6_in3 net__u6_in4 ] [b14 b13 b12 b11 ] u6
+a6 [net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 net__u1_y9 net__u1_y8 ] [y15 y14 y13 y12 y11 y10 y9 y8 ] u9
+a7 [net__u1_y7 net__u1_y6 net__u1_y5 net__u1_y4 net__u1_y3 net__u1_y2 net__u1_y1 net__u1_y0 ] [y7 y6 y5 y4 y3 y2 y1 y0 ] u10
+a8 [net__u1_cmp_gt0 net__u1_cmp_eq0 net__u1_cmp_lt0 net__u1_zero_out0 net__u1_nar_out0 net__u1_done0 ] [cmp_gt0 cmp_eq0 cmp_lt0 zero_out0 nar_out0 done0 ] u11
+* Schematic Name:                             dsp_posit16_unit, Ngspice Name: dsp_posit16_unit
+.model u1 dsp_posit16_unit(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u9 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u10 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_6, Ngspice Name: dac_bridge
+.model u11 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.5e-09 4000e-09 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+eprint clk0 rst_n0 start0 > plot_data_event.txt
+if $?batchmode = 0
+  plot v(y15)
+  plot v(y14)
+  plot v(y13)
+  plot v(y12)
+  plot v(y11)
+  plot v(y9)
+  plot v(y10)
+  plot v(y8)
+  plot v(y7)
+  plot v(y6)
+  plot v(y5)
+  plot v(y4)
+  plot v(y3)
+  plot v(y2)
+  plot v(y1)
+  plot v(y0)
+  plot v(cmp_gt0)
+  plot v(cmp_eq0)
+  plot v(cmp_lt0)
+  plot v(zero_out0)
+  plot v(nar_out0)
+  plot v(done0)
+  plot v(clk0)
+  plot v(rst_n0)
+  plot v(start0)
+end
+.endc
+.end
