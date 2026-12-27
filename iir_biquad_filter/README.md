@@ -295,11 +295,8 @@ sample_out11    __________|‾‾‾|________
 
 ## 8. Contact Information
 
-- **Author:** _<your name>_
-- **Email:** _<your email>_
-- **Course / Project:** _<course or project name>_
-- **Revision:** 1.0
-- **Date:** _<date>_
+- **Author:** Samiran Rabha
+- **Email:** rsamiran717@gmail.com
 
 ---
 
