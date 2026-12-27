@@ -1,0 +1,96 @@
+* softmax_ip8 (esim netlist via kicad-cli kicadxml)
+
+* u1 clk rst_n net__u1_mode0 net__u1_in_we0 net__u1_x_in15 net__u1_x_in14 net__u1_x_in13 net__u1_x_in12 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_y_out15 net__u1_y_out14 net__u1_y_out13 net__u1_y_out12 net__u1_y_out11 net__u1_y_out10 net__u1_y_out9 net__u1_y_out8 net__u1_y_out7 net__u1_y_out6 net__u1_y_out5 net__u1_y_out4 net__u1_y_out3 net__u1_y_out2 net__u1_y_out1 net__u1_y_out0 net__u1_out_valid0 net__u1_busy0 net__u1_done0 softmax_gelu_unit
+* u2 net__u2_in1 net__u2_in2 clk rst_n adc_bridge_2
+* u3 net__u3_in1 net__u3_in2 net__u1_mode0 net__u1_in_we0 adc_bridge_2
+* u4 net__u4_in1 net__u4_in2 net__u4_in3 net__u4_in4 net__u1_x_in15 net__u1_x_in14 net__u1_x_in13 net__u1_x_in12 adc_bridge_4
+* u5 net__u1_y_out15 net__u1_y_out14 net__u1_y_out13 net__u1_y_out12 net__u1_y_out11 net__u1_y_out10 net__u1_y_out9 net__u1_y_out8 y_out15 y_out14 y_out13 y_out12 y_out11 y_out10 y_out9 y_out8 dac_bridge_8
+* u6 net__u1_y_out7 net__u1_y_out6 net__u1_y_out5 net__u1_y_out4 net__u1_y_out3 net__u1_y_out2 net__u1_y_out1 net__u1_y_out0 y_out7 y_out6 y_out5 y_out4 y_out3 y_out2 y_out1 y_out0 dac_bridge_8
+* u7 net__u1_out_valid0 net__u1_busy0 net__u1_done0 out_valid busy done dac_bridge_3
+* u9 y_out15 plot_v1
+* u10 y_out14 plot_v1
+* u11 y_out13 plot_v1
+* u12 y_out12 plot_v1
+* u13 y_out11 plot_v1
+* u14 y_out10 plot_v1
+* u15 y_out9 plot_v1
+* u16 y_out8 plot_v1
+* u17 y_out7 plot_v1
+* u18 y_out6 plot_v1
+* u19 y_out5 plot_v1
+* u20 y_out4 plot_v1
+* u21 y_out3 plot_v1
+* u22 y_out2 plot_v1
+* u23 y_out1 plot_v1
+* u24 y_out0 plot_v1
+* u25 out_valid plot_v1
+* u26 busy plot_v1
+* u27 done plot_v1
+* u28 clk plot_v1
+* u29 rst_n plot_v1
+v1 0 net__u1_x_in0 1
+vclk net__u2_in1 0 pulse(0 3.3 0 0.5n 0.5n 4n 10n)
+vin_we net__u3_in2 0 pwl(0 0  49n 0  50n 3.3  87n 3.3  88n 0)
+vmod net__u3_in1 0 pwl(0 0  0 3.3)
+vrst net__u2_in2 0 pwl(0 0  19n 0  20n 3.3)
+vx12 net__u4_in4 0 pwl(0 0  49n 0  50n 0  59.9n 0  60n 3.3  69.9n 3.3  70n 0  79.9n 0  80n 3.3  89.9n 3.3  90n 0)
+vx13 net__u4_in3 0 pwl(0 0  49n 0  50n 3.3  59.9n 3.3  60n 0  69.9n 0  70n 0  79.9n 0  80n 3.3  89.9n 3.3  90n 0)
+vx14 net__u4_in2 0 pwl(0 0  49n 0  50n 0  59.9n 0  60n 0  69.9n 0  70n 0  79.9n 0  80n 3.3  89.9n 3.3  90n 0)
+vx15 net__u4_in1 0 pwl(0 0  49n 0  50n 0  59.9n 0  60n 0  69.9n 0  70n 0  79.9n 0  80n 3.3  89.9n 3.3  90n 0)
+a1 [clk ] [rst_n ] [net__u1_mode0 ] [net__u1_in_we0 ] [net__u1_x_in15 net__u1_x_in14 net__u1_x_in13 net__u1_x_in12 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 net__u1_x_in0 ] [net__u1_y_out15 net__u1_y_out14 net__u1_y_out13 net__u1_y_out12 net__u1_y_out11 net__u1_y_out10 net__u1_y_out9 net__u1_y_out8 net__u1_y_out7 net__u1_y_out6 net__u1_y_out5 net__u1_y_out4 net__u1_y_out3 net__u1_y_out2 net__u1_y_out1 net__u1_y_out0 ] [net__u1_out_valid0 ] [net__u1_busy0 ] [net__u1_done0 ] u1
+a2 [net__u2_in1 net__u2_in2 ] [clk rst_n ] u2
+a3 [net__u3_in1 net__u3_in2 ] [net__u1_mode0 net__u1_in_we0 ] u3
+a4 [net__u4_in1 net__u4_in2 net__u4_in3 net__u4_in4 ] [net__u1_x_in15 net__u1_x_in14 net__u1_x_in13 net__u1_x_in12 ] u4
+a5 [net__u1_y_out15 net__u1_y_out14 net__u1_y_out13 net__u1_y_out12 net__u1_y_out11 net__u1_y_out10 net__u1_y_out9 net__u1_y_out8 ] [y_out15 y_out14 y_out13 y_out12 y_out11 y_out10 y_out9 y_out8 ] u5
+a6 [net__u1_y_out7 net__u1_y_out6 net__u1_y_out5 net__u1_y_out4 net__u1_y_out3 net__u1_y_out2 net__u1_y_out1 net__u1_y_out0 ] [y_out7 y_out6 y_out5 y_out4 y_out3 y_out2 y_out1 y_out0 ] u6
+a7 [net__u1_out_valid0 net__u1_busy0 net__u1_done0 ] [out_valid busy done ] u7
+* Schematic Name:                             softmax_gelu_unit, Ngspice Name: softmax_gelu_unit
+.model u1 softmax_gelu_unit(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_3, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 1e-09 250e-09 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+eprint clk rst_n > plot_data_event.txt
+if $?batchmode = 0
+  plot v(y_out15)
+  plot v(y_out14)
+  plot v(y_out13)
+  plot v(y_out12)
+  plot v(y_out11)
+  plot v(y_out10)
+  plot v(y_out9)
+  plot v(y_out8)
+  plot v(y_out7)
+  plot v(y_out6)
+  plot v(y_out5)
+  plot v(y_out4)
+  plot v(y_out3)
+  plot v(y_out2)
+  plot v(y_out1)
+  plot v(y_out0)
+  plot v(out_valid)
+  plot v(busy)
+  plot v(done)
+  plot v(clk)
+  plot v(rst_n)
+end
+.endc
+.end
