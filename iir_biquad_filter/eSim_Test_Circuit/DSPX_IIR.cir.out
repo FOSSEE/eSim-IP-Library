@@ -1,0 +1,140 @@
+* dspx_iir (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_in1 net__u1_in2 net__u1_in3 net__u1_in4 net__u1_in5 net__u1_in6 net__u1_in7 net__u1_in8 sample_out15 sample_out14 sample_out13 sample_out12 sample_out11 sample_out10 sample_out9 sample_out8 dac_bridge_8
+* u2 net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u2_in5 net__u2_in6 net__u2_in7 net__u2_in8 sample_out7 sample_out6 sample_out5 sample_out4 sample_out3 sample_out2 sample_out1 sample_out0 dac_bridge_8
+* u3 net__u22_sample_out_valid0 sample_valid dac_bridge_1
+* u4 sample_valid plot_v1
+* u5 sample_out15 plot_v1
+* u6 sample_out14 plot_v1
+* u7 sample_out13 plot_v1
+* u8 sample_out12 plot_v1
+* u9 sample_out11 plot_v1
+* u10 sample_out10 plot_v1
+* u11 sample_out9 plot_v1
+* u12 sample_out8 plot_v1
+* u13 sample_out7 plot_v1
+* u14 sample_out6 plot_v1
+* u15 sample_out5 plot_v1
+* u16 sample_out4 plot_v1
+* u17 sample_out3 plot_v1
+* u18 sample_out2 plot_v1
+* u19 sample_out1 plot_v1
+* u20 sample_out0 plot_v1
+* u21 net__u21_in1 net__u21_in2 rst_n clk0 adc_bridge_2
+* u22 clk0 rst_n net__u22_coeff_wr_en0 net__u22_coeff_wr_addr2 net__u22_coeff_wr_addr1 net__u22_coeff_wr_addr0 coeff15 coeff14 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 net__u22_sample_valid0 coeff0 net__u22_sample_in14 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 net__u22_sample_out_valid0 net__u1_in1 net__u1_in2 net__u1_in3 net__u1_in4 net__u1_in5 net__u1_in6 net__u1_in7 net__u1_in8 net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u2_in5 net__u2_in6 net__u2_in7 net__u2_in8 dsp_iir_biquad
+* u23 net__u23_in1 net__u22_coeff_wr_en0 adc_bridge_1
+* u24 net__u24_in1 net__u24_in2 net__u24_in3 net__u22_coeff_wr_addr2 net__u22_coeff_wr_addr1 net__u22_coeff_wr_addr0 adc_bridge_3
+* u25 net__u25_in1 net__u25_in2 coeff15 coeff14 adc_bridge_2
+* u26 net__u26_in1 net__u22_sample_in14 adc_bridge_1
+* u27 0 coeff0 adc_bridge_1
+* u28 coeff0 net__u22_sample_valid0 d_inverter
+* u29 clk0 plot_v1
+* u30 rst_n plot_v1
+* u31 coeff15 plot_v1
+* u32 coeff14 plot_v1
+* u33 coeff0 plot_v1
+* u34 coeff0 plot_v1
+* u35 coeff0 plot_v1
+* u36 coeff0 plot_v1
+* u37 coeff0 plot_v1
+* u38 coeff0 plot_v1
+* u39 coeff0 plot_v1
+* u40 coeff0 plot_v1
+* u41 coeff0 plot_v1
+* u42 coeff0 plot_v1
+* u43 coeff0 plot_v1
+* u44 coeff0 plot_v1
+* u45 coeff0 plot_v1
+* u46 coeff0 plot_v1
+vclk0 net__u21_in2 0 pulse(0 1.8 0 0.1n 0.1n 5n 10n)
+vcoeff_wr_addr0 net__u24_in3 0 pwl(0 0 29.9n 0 30.1n 1.8 39.9n 1.8 40.1n 0 49.9n 0 50.1n 1.8 59.9n 1.8 60.1n 0 2000n 0)
+vcoeff_wr_addr1 net__u24_in2 0 pwl(0 0 39.9n 0 40.1n 1.8 59.9n 1.8 60.1n 0 2000n 0)
+vcoeff_wr_addr2 net__u24_in1 0 pwl(0 0 59.9n 0 60.1n 1.8 69.9n 1.8 70.1n 0 2000n 0)
+vcoeff_wr_data14 net__u25_in2 0 pwl(0 0 20.1n 1.8 29.9n 1.8 30.1n 0 49.9n 0 50.1n 1.8 59.9n 1.8 60.1n 0 2000n 0)
+vcoeff_wr_data15 net__u25_in1 0 pwl(0 0 49.9n 0 50.1n 1.8 59.9n 1.8 60.1n 0 2000n 0)
+vcoeff_wr_en0 net__u23_in1 0 pwl(0 0 20.1n 1.8 69.9n 1.8 70.1n 0 2000n 0)
+vrst_n1 net__u21_in1 0 pwl(0 0 19.9n 0 20.1n 1.8 2000n 1.8)
+vsample_in14 net__u26_in1 0 pwl(0 0 189.9n 0 190.1n 1.8 199.9n 1.8 200.1n 0 2000n 0)
+a1 [net__u1_in1 net__u1_in2 net__u1_in3 net__u1_in4 net__u1_in5 net__u1_in6 net__u1_in7 net__u1_in8 ] [sample_out15 sample_out14 sample_out13 sample_out12 sample_out11 sample_out10 sample_out9 sample_out8 ] u1
+a2 [net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u2_in5 net__u2_in6 net__u2_in7 net__u2_in8 ] [sample_out7 sample_out6 sample_out5 sample_out4 sample_out3 sample_out2 sample_out1 sample_out0 ] u2
+a3 [net__u22_sample_out_valid0 ] [sample_valid ] u3
+a4 [net__u21_in1 net__u21_in2 ] [rst_n clk0 ] u21
+a5 [clk0 ] [rst_n ] [net__u22_coeff_wr_en0 ] [net__u22_coeff_wr_addr2 net__u22_coeff_wr_addr1 net__u22_coeff_wr_addr0 ] [coeff15 coeff14 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 ] [net__u22_sample_valid0 ] [coeff0 net__u22_sample_in14 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 coeff0 ] [net__u22_sample_out_valid0 ] [net__u1_in1 net__u1_in2 net__u1_in3 net__u1_in4 net__u1_in5 net__u1_in6 net__u1_in7 net__u1_in8 net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u2_in5 net__u2_in6 net__u2_in7 net__u2_in8 ] u22
+a6 [net__u23_in1 ] [net__u22_coeff_wr_en0 ] u23
+a7 [net__u24_in1 net__u24_in2 net__u24_in3 ] [net__u22_coeff_wr_addr2 net__u22_coeff_wr_addr1 net__u22_coeff_wr_addr0 ] u24
+a8 [net__u25_in1 net__u25_in2 ] [coeff15 coeff14 ] u25
+a9 [net__u26_in1 ] [net__u22_sample_in14 ] u26
+a10 [0 ] [coeff0 ] u27
+a11 coeff0 net__u22_sample_valid0 u28
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u1 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u2 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u21 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dsp_iir_biquad, Ngspice Name: dsp_iir_biquad
+.model u22 dsp_iir_biquad(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u23 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u24 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u25 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u26 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u27 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             d_inverter, Ngspice Name: d_inverter
+.model u28 d_inverter(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 ) 
+.tran 0.5e-09 2000e-09 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+eprint clk0 rst_n coeff15 coeff14 coeff0 > plot_data_event.txt
+if $?batchmode = 0
+  plot v(sample_valid)
+  plot v(sample_out15)
+  plot v(sample_out14)
+  plot v(sample_out13)
+  plot v(sample_out12)
+  plot v(sample_out11)
+  plot v(sample_out10)
+  plot v(sample_out9)
+  plot v(sample_out8)
+  plot v(sample_out7)
+  plot v(sample_out6)
+  plot v(sample_out5)
+  plot v(sample_out4)
+  plot v(sample_out3)
+  plot v(sample_out2)
+  plot v(sample_out1)
+  plot v(sample_out0)
+  plot v(clk0)
+  plot v(rst_n)
+  plot v(coeff15)
+  plot v(coeff14)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+  plot v(coeff0)
+end
+.endc
+.end
