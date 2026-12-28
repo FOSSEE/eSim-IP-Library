@@ -1,0 +1,8 @@
+* TOA_Unit_IP (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 clk rst_n enable clear_status tx_trig rx_mag11 rx_mag10 rx_mag9 rx_mag8 rx_mag7 rx_mag6 rx_mag5 rx_mag4 rx_mag3 rx_mag2 rx_mag1 rx_mag0 thresh_cfg11 thresh_cfg10 thresh_cfg9 thresh_cfg8 thresh_cfg7 thresh_cfg6 thresh_cfg5 thresh_cfg4 thresh_cfg3 thresh_cfg2 thresh_cfg1 thresh_cfg0 min_toa_cfg15 min_toa_cfg14 min_toa_cfg13 min_toa_cfg12 min_toa_cfg11 min_toa_cfg10 min_toa_cfg9 min_toa_cfg8 min_toa_cfg7 min_toa_cfg6 min_toa_cfg5 min_toa_cfg4 min_toa_cfg3 min_toa_cfg2 min_toa_cfg1 min_toa_cfg0 max_toa_cfg15 max_toa_cfg14 max_toa_cfg13 max_toa_cfg12 max_toa_cfg11 max_toa_cfg10 max_toa_cfg9 max_toa_cfg8 max_toa_cfg7 max_toa_cfg6 max_toa_cfg5 max_toa_cfg4 max_toa_cfg3 max_toa_cfg2 max_toa_cfg1 max_toa_cfg0 toa_counts15 toa_counts14 toa_counts13 toa_counts12 toa_counts11 toa_counts10 toa_counts9 toa_counts8 toa_counts7 toa_counts6 toa_counts5 toa_counts4 toa_counts3 toa_counts2 toa_counts1 toa_counts0 peak_mag_latch11 peak_mag_latch10 peak_mag_latch9 peak_mag_latch8 peak_mag_latch7 peak_mag_latch6 peak_mag_latch5 peak_mag_latch4 peak_mag_latch3 peak_mag_latch2 peak_mag_latch1 peak_mag_latch0 toa_valid timeout_err armed toa_unit
+v1 unconnected__v1___pad1 unconnected__v1___pad2 pulse
+v2 unconnected__v2___pad1 unconnected__v2___pad2 DC
+v3 unconnected__v3___pad1 unconnected__v3___pad2 pulse
+v4 unconnected__v4___pad1 unconnected__v4___pad2 pulse
+.end
