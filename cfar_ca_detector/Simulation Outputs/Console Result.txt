@@ -1,0 +1,26 @@
+Icarus Verilog found. Tools ready.
+Loaded design: cfar_detector.v
+
+─── Check Syntax · 21:53:47 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 21:53:51 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile cfar_ca_detector.vcd opened for output.
+PASS: Strong Target | Detection=1 | Noise=  80 | Threshold= 160
+PASS: Weak Target | Detection=0 | Noise=  80 | Threshold= 160
+PASS: Noise Only | Detection=0 | Noise= 160 | Threshold= 320
+PASS: Threshold Equality | Detection=0 | Noise= 160 | Threshold= 320
+PASS: Above Threshold | Detection=1 | Noise= 160 | Threshold= 320
+PASS: Enable Disabled
+PASS: Reset Operation
+--------------------------------
+CFAR CA DETECTOR TEST SUMMARY
+TOTAL PASS: 7
+TOTAL FAIL: 0
+--------------------------------
+tb_design.v:191: $finish called at 77000 (1ps)
+Read waveform from cfar_ca_detector.vcd.
+Waveform ready — 34 signal(s), 24 sample(s).
