@@ -1,0 +1,33 @@
+Icarus Verilog found. Tools ready.
+Loaded design: alpha_beta.v
+
+─── Check Syntax · 22:55:10 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 22:55:12 ────────────────────────────────────────
+note: no $dumpvars in the testbench — capturing all signals.
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile sim_out.vcd opened for output.
+----------------------------------------
+ ALPHA-BETA TARGET TRACKER TESTBENCH
+----------------------------------------
+TEST 1 PASS: Reset
+TIME=36000 | MEAS=100 | POSITION=100 | VELOCITY=0 | VALID=1
+TEST 2 PASS: Initialization
+TIME=46000 | MEAS=110 | POSITION=105 | VELOCITY=2 | VALID=1
+TEST 3 PASS: Increasing position
+TIME=56000 | MEAS=120 | POSITION=113 | VELOCITY=5 | VALID=1
+TEST 4 PASS: Continuous tracking
+TIME=66000 | MEAS=130 | POSITION=124 | VELOCITY=8 | VALID=1
+TEST 5 PASS: Further tracking
+TEST 6 PASS: Invalid measurement handling
+TIME=106000 | MEAS=200 | POSITION=200 | VELOCITY=0 | VALID=1
+TIME=116000 | MEAS=190 | POSITION=195 | VELOCITY=-3 | VALID=1
+TEST 7 PASS: Decreasing position
+----------------------------------------
+ALL TESTS PASSED SUCCESSFULLY
+----------------------------------------
+tb_design.v:185: $finish called at 120000 (1ps)
+Waveform ready — 17 signal(s), 29 sample(s).
