@@ -1,0 +1,77 @@
+Icarus Verilog found. Tools ready.
+Loaded design: speck_cipher.v
+
+─── Check Syntax · 22:22:19 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 22:22:23 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile speck32_64.vcd opened for output.
+--------------------------------------
+ SPECK32/64 LIGHTWEIGHT CIPHER TEST 
+--------------------------------------
+
+TEST 1: Standard Encryption
+Plaintext  : 6574694c
+Key        : 1918111009080100
+Ciphertext : d64bbf18
+Expected   : A86842F2
+TEST 1: FAIL
+
+TEST 2: Busy Signal
+TEST 2: PASS - Busy LOW after completion
+
+TEST 3: Second Encryption
+Plaintext  : 12345678
+Key        : 0f0e0d0c0b0a0908
+Ciphertext : f8fd1e59
+TEST 3: PASS
+
+--------------------------------------
+ SPECK32/64 TESTING COMPLETED 
+--------------------------------------
+tb_design.v:145: $finish called at 506000 (1ps)
+Read waveform from speck32_64.vcd.
+Waveform ready — 24 signal(s), 104 sample(s).
+
+─── Check Syntax · 22:45:39 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 22:45:52 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile speck32_64.vcd opened for output.
+--------------------------------------
+ SPECK32/64 LIGHTWEIGHT CIPHER TEST 
+--------------------------------------
+
+TEST 1: Standard Reference Vector
+Plaintext  : 6574694c
+Key        : 1918111009080100
+Ciphertext : a86842f2
+Expected   : A86842F2
+TEST 1: PASS
+
+TEST 2: Busy Signal
+TEST 2: PASS
+
+TEST 3: Second Encryption
+Plaintext  : 12345678
+Key        : 0f0e0d0c0b0a0908
+Ciphertext : 4ecb279a
+TEST 3: PASS
+
+--------------------------------------
+          FINAL TEST REPORT
+--------------------------------------
+Total Tests : 3
+Passed      : 3
+Failed      : 0
+RESULT: ALL TESTS PASSED
+--------------------------------------
+tb_design.v:171: $finish called at 506000 (1ps)
+Read waveform from speck32_64.vcd.
+Waveform ready — 26 signal(s), 106 sample(s).
