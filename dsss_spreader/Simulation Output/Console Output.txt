@@ -1,0 +1,33 @@
+Icarus Verilog found. Tools ready.
+Loaded design: dsss_spreader.v
+
+─── Check Syntax · 00:26:41 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 00:26:43 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile dsss_spreader.vcd opened for output.
+PASS: Bit=1 Chip=0 Output=0
+PASS: Bit=1 Chip=1 Output=0
+PASS: Bit=1 Chip=2 Output=0
+PASS: Bit=1 Chip=3 Output=1
+PASS: Bit=1 Chip=4 Output=0
+PASS: Bit=1 Chip=5 Output=1
+PASS: Bit=1 Chip=6 Output=1
+PASS: Bit=0 Chip=0 Output=1
+PASS: Bit=0 Chip=1 Output=1
+PASS: Bit=0 Chip=2 Output=1
+PASS: Bit=0 Chip=3 Output=0
+PASS: Bit=0 Chip=4 Output=1
+PASS: Bit=0 Chip=5 Output=0
+PASS: Bit=0 Chip=6 Output=0
+--------------------------------
+Total Chips : 14
+Total Errors: 0
+PASS: DSSS SPREADER ALL TESTS PASSED
+--------------------------------
+tb_design.v:121: $finish called at 196000 (1ps)
+Read waveform from dsss_spreader.vcd.
+Waveform ready — 17 signal(s), 54 sample(s).
