@@ -1,0 +1,56 @@
+* eSim Mixed-Signal Project: 01_SAR_ADC (8-bit SAR ADC, Vref = 2.56V, 1 LSB = 10mV)
+.model adc_b adc_bridge(in_low=0.85 in_high=0.95 rise_delay=0.5n fall_delay=0.5n)
+.model dac_b dac_bridge(out_low=0.0 out_high=1.8 out_undef=0.9 input_load=1e-12 t_rise=0.5n t_fall=0.5n)
+.model u_sar d_cosim simulation="ivlng" lib_args=["libvvp", "ivlng"] sim_args=["sar_adc_ctrl"]
+
+Vclk   clk   0 PULSE(0 1.8 20n 1n 1n 49n 100n)
+Vrst   rst   0 PULSE(1.8 0 180n 1n 1n 20u 40u)
+Vstart start 0 PULSE(0 1.8 270n 1n 1n 100n 1.2u)
+
+Vin vin 0 PWL(
++ 0      0.37
++ 1.35u  0.37
++ 1.45u  1.28
++ 2.55u  1.28
++ 2.65u  2.05
++ 3.75u  2.05
++ 3.85u  0.85
++ 4.95u  0.85
++ 5.05u  2.42
++ 6.5u   2.42 )
+
+S_sh vin vsh sample_en 0 sw_sh
+.model sw_sh sw(vt=0.9 vh=0.05 ron=10 roff=1e9)
+C_sh vsh 0 5p
+
+B_dac vdac 0 V = 0.01 * (128*V(dc7)+64*V(dc6)+32*V(dc5)+16*V(dc4)+8*V(dc3)+4*V(dc2)+2*V(dc1)+V(dc0)) / 1.8
+B_dout v_dout 0 V = 0.01 * (128*V(do7)+64*V(do6)+32*V(do5)+16*V(do4)+8*V(do3)+4*V(do2)+2*V(do1)+V(do0)) / 1.8
+* +0.5 LSB (5mV) mid-tread threshold so hold droop does not bias downward by 1 LSB
+B_comp comp 0 V = 0.9 * (1.0 + tanh(2000.0 * (V(vsh) + 0.005 - V(vdac))))
+
+a_adc [clk rst start comp] [d_clk d_rst d_start d_comp] adc_b
+a_dut [d_clk d_rst d_start d_comp]
++     [d_samp d_eoc d_dc7 d_dc6 d_dc5 d_dc4 d_dc3 d_dc2 d_dc1 d_dc0
++      d_do7 d_do6 d_do5 d_do4 d_do3 d_do2 d_do1 d_do0] null u_sar
+a_dac [d_samp d_eoc d_dc7 d_dc6 d_dc5 d_dc4 d_dc3 d_dc2 d_dc1 d_dc0
++      d_do7 d_do6 d_do5 d_do4 d_do3 d_do2 d_do1 d_do0]
++     [sample_en eoc dc7 dc6 dc5 dc4 dc3 dc2 dc1 dc0
++      do7 do6 do5 do4 do3 do2 do1 do0] dac_b
+
+.control
+set width=1000
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 5n 6.4u
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+write 01_SAR_ADC.raw
+wrdata sim_out.dat v(clk) v(rst) v(start) v(vin) v(vsh) v(vdac) v(comp) v(sample_en) v(eoc) v(v_dout)
+if $?batchmode = 0
+  plot v(clk) v(rst) v(start) v(vin) v(vsh) v(vdac) v(comp) v(sample_en) v(eoc) v(v_dout)
+end
+.endc
+.end
