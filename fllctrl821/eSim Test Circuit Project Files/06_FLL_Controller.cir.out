@@ -1,0 +1,63 @@
+* eSim Mixed-Signal Project: 06_FLL_Controller (Frequency-Locked Loop + Analog Tunable Osc)
+.model adc_b adc_bridge(in_low=0.85 in_high=0.95 rise_delay=0.5n fall_delay=0.5n)
+.model dac_b dac_bridge(out_low=0.0 out_high=1.8 out_undef=0.9 input_load=1e-12 t_rise=0.5n t_fall=0.5n)
+.model u_fll d_cosim simulation="ivlng" lib_args=["libvvp", "ivlng"] sim_args=["fll_controller"]
+
+Vsys clk_sys 0 PULSE(0 1.8 5n 0.5n 0.5n 9.5n 20n)
+Vrst rst     0 PULSE(1.8 0 40n 0.5n 0.5n 200u 400u)
+
+* Step target frequency mid-simulation:
+*   0..36us: target_cnt = 8  (2.00 MHz -> expects Vctrl=0.60V, ctrl=85)
+*  36..76us: target_cnt = 14 (3.50 MHz -> expects Vctrl=1.20V, ctrl=170)
+B_tgt tgt_v 0 V = (time < 36u) ? 8 : 14
+B_t4 t4 0 V = 0.9*(1+tanh(200*(floor(V(tgt_v)/16)-2*floor(V(tgt_v)/32)-0.5)))
+B_t3 t3 0 V = 0.9*(1+tanh(200*(floor(V(tgt_v)/8) -2*floor(V(tgt_v)/16)-0.5)))
+B_t2 t2 0 V = 0.9*(1+tanh(200*(floor(V(tgt_v)/4) -2*floor(V(tgt_v)/8) -0.5)))
+B_t1 t1 0 V = 0.9*(1+tanh(200*(floor(V(tgt_v)/2) -2*floor(V(tgt_v)/4) -0.5)))
+B_t0 t0 0 V = 0.9*(1+tanh(200*(V(tgt_v)          -2*floor(V(tgt_v)/2) -0.5)))
+
+B_ctrl ctrl_v 0 V = (128*V(c7)+64*V(c6)+32*V(c5)+16*V(c4)+8*V(c3)+4*V(c2)+2*V(c1)+V(c0)) / 1.8
+B_vraw vraw   0 V = 1.8 * V(ctrl_v) / 255.0
+R_ctrl vraw vctrl 200
+C_ctrl vctrl 0 1n
+
+B_fosc f_osc 0 V = 0.50e6 + 2.50e6 * V(vctrl)
+B_ftgt f_tgt 0 V = V(tgt_v) * 0.25e6
+B_iphi 0 phi I = 1e-6 * V(f_osc)
+C_phi  phi 0 1u IC=0
+B_osc  osc_in 0 V = 0.9 * (1.0 + tanh(20.0 * sin(2 * 3.14159265358979 * V(phi))))
+
+B_meas meas_v 0 V = (16*V(m4)+8*V(m3)+4*V(m2)+2*V(m1)+V(m0)) / 1.8
+B_err  err_v  0 V = (1.0 - 2.0*V(eneg)/1.8) * (16*V(e4)+8*V(e3)+4*V(e2)+2*V(e1)+V(e0)) / 1.8
+
+a_adc [clk_sys rst osc_in t4 t3 t2 t1 t0] [d_sys d_rst d_osc d_t4 d_t3 d_t2 d_t1 d_t0] adc_b
+a_dut [d_sys d_rst d_osc d_t4 d_t3 d_t2 d_t1 d_t0]
++     [d_gt d_m4 d_m3 d_m2 d_m1 d_m0
++      d_c7 d_c6 d_c5 d_c4 d_c3 d_c2 d_c1 d_c0
++      d_en d_e4 d_e3 d_e2 d_e1 d_e0 d_lk] null u_fll
+a_dac [d_gt d_m4 d_m3 d_m2 d_m1 d_m0
++      d_c7 d_c6 d_c5 d_c4 d_c3 d_c2 d_c1 d_c0
++      d_en d_e4 d_e3 d_e2 d_e1 d_e0 d_lk]
++     [gate_en m4 m3 m2 m1 m0
++      c7 c6 c5 c4 c3 c2 c1 c0
++      eneg e4 e3 e2 e1 e0 locked] dac_b
+
+* IMPORTANT: UIC ensures C_phi starts strictly at phi=0!
+
+.control
+set width=1000
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 10n 76u uic
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+write 06_FLL_Controller.raw
+wrdata sim_out.dat v(gate_en) v(tgt_v) v(meas_v) v(f_tgt) v(f_osc) v(ctrl_v) v(vctrl) v(err_v) v(locked)
+if $?batchmode = 0
+  plot v(gate_en) v(tgt_v) v(meas_v) v(f_tgt) v(f_osc) v(ctrl_v) v(vctrl) v(err_v) v(locked)
+end
+.endc
+.end
