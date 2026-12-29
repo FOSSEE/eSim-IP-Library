@@ -1,0 +1,58 @@
+* eSim Mixed-Signal Project: 04_SH_Controller (Sample-and-Hold Switch + RC + RTL FSM)
+* Real RC track/hold: Ron=50 Ohm, Ch=50pF, Rleak=1.5MOhm (demonstrates slight droop)
+
+.model adc_b adc_bridge(in_low=0.85 in_high=0.95 rise_delay=0.5n fall_delay=0.5n)
+.model dac_b dac_bridge(out_low=0.0 out_high=1.8 out_undef=0.9 input_load=1e-12 t_rise=0.5n t_fall=0.5n)
+.model u_sh d_cosim simulation="ivlng" lib_args=["libvvp", "ivlng"] sim_args=["sh_controller"]
+
+* Clock (10 MHz) and Reset
+Vclk clk 0 PULSE(0 1.8 10n 1n 1n 49n 100n)
+Vrst rst 0 PULSE(1.8 0 120n 1n 1n 20u 40u)
+
+* Programmable Acquisition Select: acq_sel = 2'b01 (8 clk cycles = 800ns track)
+Vacq1 acq1 0 DC 0.0
+Vacq0 acq0 0 DC 1.8
+
+* Analog Input Sine (180 kHz, 0.2V..1.6V)
+Vin vin 0 SIN(0.9 0.7 180k)
+
+* Analog Transmission Switch + Hold Capacitor + Realistic Leakage + Unity Buffer
+S_trk vin vcap sw_track 0 sw_mod
+.model sw_mod sw(vt=0.9 vh=0.05 ron=50 roff=1e9)
+C_hold vcap 0 50p
+R_leak vcap 0 150k
+E_buf  vhold 0 vcap 0 1.0
+
+* Behavioral downstream ADC End-of-Conversion pulse generator (triggered by soc_adc)
+R_eoc soc_adc eoc_dly 1k
+C_eoc eoc_dly 0 1.2n
+B_eoc eoc 0 V = 0.9 * (1.0 + tanh(100.0 * (V(soc_adc) - 1.2))) * 0 + (time > 0 ? 0 : 0)
+* Cleaner delayed EOC using ideal transmission line (1.4us conversion time)
+T_soc soc_adc 0 eoc_t 0 Z0=50 TD=1.4u
+R_term eoc_t 0 50
+B_eoc_drv eoc_sig 0 V = 0.9 * (1.0 + tanh(100.0 * (V(eoc_t) - 0.45)))
+
+* Mixed-Signal Bridges <-> Verilog RTL S&H Controller
+a_adc [clk rst eoc_sig acq1 acq0] [d_clk d_rst d_eoc d_a1 d_a0] adc_b
+a_dut [d_clk d_rst d_eoc d_a1 d_a0] [d_swt d_swh d_soc d_st2 d_st1 d_st0] null u_sh
+a_dac [d_swt d_swh d_soc d_st2 d_st1 d_st0] [sw_track sw_hold soc_adc st2 st1 st0] dac_b
+
+B_state state_v 0 V = (4*V(st2) + 2*V(st1) + V(st0)) / 1.8
+
+.control
+set width=1000
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 2n 8.0u
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+write 04_SH_Controller.raw
+wrdata sim_out.dat v(clk) v(vin) v(vhold) v(sw_track) v(sw_hold) v(soc_adc) v(eoc_sig) v(state_v)
+if $?batchmode = 0
+  plot v(clk) v(vin) v(vhold) v(sw_track) v(sw_hold) v(soc_adc) v(eoc_sig) v(state_v)
+end
+.endc
+.end
