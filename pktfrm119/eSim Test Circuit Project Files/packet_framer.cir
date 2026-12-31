@@ -1,0 +1,28 @@
+* packet_framer (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_enable0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_framed_data7 net__u1_framed_data6 net__u1_framed_data5 net__u1_framed_data4 net__u1_framed_data3 net__u1_framed_data2 net__u1_framed_data1 net__u1_framed_data0 net__u1_valid0 packet_framer
+u2 in1 in2 in3 in4 in5 in6 in7 in8 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 adc_bridge_8
+u3 clk rst enable net__u1_clk0 net__u1_rst0 net__u1_enable0 adc_bridge_3
+u4 net__u1_framed_data7 net__u1_framed_data6 net__u1_framed_data5 net__u1_framed_data4 net__u1_framed_data3 net__u1_framed_data2 net__u1_framed_data1 net__u1_framed_data0 out1 out2 out3 out4 out5 out6 out7 out8 dac_bridge_8
+u5 net__u1_valid0 valid dac_bridge_1
+u6 out1 plot_v1
+u7 out2 plot_v1
+u8 out3 plot_v1
+u9 out4 plot_v1
+u10 out5 plot_v1
+u11 out6 plot_v1
+u12 out7 plot_v1
+u13 out8 plot_v1
+u14 valid plot_v1
+v1 clk 0 pulse
+v2 rst 0 pulse
+v3 enable 0 pulse
+v4 in1 0 DC
+v5 in2 0 DC
+v6 in3 0 DC
+v7 in4 0 DC
+v8 in5 0 DC
+v9 in6 0 DC
+v10 in7 0 DC
+v11 in8 0 DC
+.end

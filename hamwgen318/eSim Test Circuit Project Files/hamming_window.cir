@@ -1,0 +1,29 @@
+* hamming_window (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_start0 net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 net__u1_valid0 net__u1_done0 hamming_window_generator
+u2 clk rst start net__u1_clk0 net__u1_rst0 net__u1_start0 adc_bridge_3
+u3 net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 o1 o2 o3 o4 o5 o6 o7 o8 dac_bridge_8
+u4 net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 o9 o10 o11 o12 o13 o14 o15 o16 dac_bridge_8
+u5 net__u1_valid0 net__u1_done0 valid done dac_bridge_2
+u6 o1 plot_v1
+u7 o2 plot_v1
+u8 o3 plot_v1
+u9 o4 plot_v1
+u10 o5 plot_v1
+u11 o6 plot_v1
+u12 o7 plot_v1
+u13 o8 plot_v1
+u14 o10 plot_v1
+u15 o11 plot_v1
+u16 o12 plot_v1
+u17 o13 plot_v1
+u18 o14 plot_v1
+u19 o15 plot_v1
+u20 o16 plot_v1
+u21 o9 plot_v1
+u22 valid plot_v1
+u23 done plot_v1
+v1 clk 0 pulse
+v2 rst 0 pulse
+v3 start 0 pulse
+.end

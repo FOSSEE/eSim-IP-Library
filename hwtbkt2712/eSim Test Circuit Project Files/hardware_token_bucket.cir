@@ -1,0 +1,49 @@
+* hardware_token_bucket (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_packet_req0 net__u1_packet_cost7 net__u1_packet_cost6 net__u1_packet_cost5 net__u1_packet_cost4 net__u1_packet_cost3 net__u1_packet_cost2 net__u1_packet_cost1 net__u1_packet_cost0 net__u1_bucket_capacity7 net__u1_bucket_capacity6 net__u1_bucket_capacity5 net__u1_bucket_capacity4 net__u1_bucket_capacity3 net__u1_bucket_capacity2 net__u1_bucket_capacity1 net__u1_bucket_capacity0 net__u1_refill_interval7 net__u1_refill_interval6 net__u1_refill_interval5 net__u1_refill_interval4 net__u1_refill_interval3 net__u1_refill_interval2 net__u1_refill_interval1 net__u1_refill_interval0 net__u1_packet_accept0 net__u1_packet_reject0 net__u1_token_count7 net__u1_token_count6 net__u1_token_count5 net__u1_token_count4 net__u1_token_count3 net__u1_token_count2 net__u1_token_count1 net__u1_token_count0 net__u1_bucket_full0 net__u1_bucket_empty0 hardware_token_bucket
+u2 clk rst pck_request pack_cost7 pack_cost6 pack_cost5 pack_cost4 pack_cost3 net__u1_clk0 net__u1_rst0 net__u1_packet_req0 net__u1_packet_cost7 net__u1_packet_cost6 net__u1_packet_cost5 net__u1_packet_cost4 net__u1_packet_cost3 adc_bridge_8
+u3 pack_cost2 pack_cost1 pack_cost0 buck_cap7 buck_cap6 buck_cap5 buck_cap4 buck_cap3 net__u1_packet_cost2 net__u1_packet_cost1 net__u1_packet_cost0 net__u1_bucket_capacity7 net__u1_bucket_capacity6 net__u1_bucket_capacity5 net__u1_bucket_capacity4 net__u1_bucket_capacity3 adc_bridge_8
+u4 buck_cap2 buck_cap1 buck_cap0 refill_interval7 refill_interval6 refill_interval5 refill_interval4 refill_interval3 net__u1_bucket_capacity2 net__u1_bucket_capacity1 net__u1_bucket_capacity0 net__u1_refill_interval7 net__u1_refill_interval6 net__u1_refill_interval5 net__u1_refill_interval4 net__u1_refill_interval3 adc_bridge_8
+u5 refill_interval2 refill_interval1 refill_interval0 net__u1_refill_interval2 net__u1_refill_interval1 net__u1_refill_interval0 adc_bridge_3
+u6 net__u1_packet_accept0 net__u1_packet_reject0 net__u1_token_count7 net__u1_token_count6 net__u1_token_count5 net__u1_token_count4 net__u1_token_count3 net__u1_token_count2 accept reject count_7 count_6 count_5 count_4 count_3 count_2 dac_bridge_8
+u7 net__u1_token_count1 net__u1_token_count0 net__u1_bucket_full0 net__u1_bucket_empty0 count_1 count_0 full empty dac_bridge_4
+u8 accept plot_v1
+u9 reject plot_v1
+u10 count_7 plot_v1
+u11 count_6 plot_v1
+u12 count_5 plot_v1
+u13 count_4 plot_v1
+u14 count_3 plot_v1
+u15 count_2 plot_v1
+u16 count_1 plot_v1
+u17 count_0 plot_v1
+u18 full plot_v1
+u19 empty plot_v1
+v1 clk 0 pulse
+v2 rst 0 pulse
+v3 pck_request 0 pulse
+v4 pack_cost7 0 DC
+v5 pack_cost6 0 DC
+v6 pack_cost5 0 DC
+v7 pack_cost4 0 DC
+v8 pack_cost3 0 DC
+v9 pack_cost2 0 DC
+v10 pack_cost1 0 DC
+v11 pack_cost0 0 DC
+v12 buck_cap7 0 DC
+v13 buck_cap6 0 DC
+v14 buck_cap5 0 DC
+v15 buck_cap4 0 DC
+v16 buck_cap3 0 DC
+v17 buck_cap2 0 DC
+v18 buck_cap1 0 DC
+v19 buck_cap0 0 DC
+v20 refill_interval7 0 DC
+v21 refill_interval6 0 DC
+v22 refill_interval5 0 DC
+v23 refill_interval4 0 DC
+v24 refill_interval3 0 DC
+v25 refill_interval2 0 DC
+v26 refill_interval1 0 DC
+v27 refill_interval0 0 DC
+.end

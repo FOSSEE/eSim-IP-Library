@@ -1,0 +1,75 @@
+* hamming_window (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_start0 net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 net__u1_valid0 net__u1_done0 hamming_window_generator
+* u2 clk rst start net__u1_clk0 net__u1_rst0 net__u1_start0 adc_bridge_3
+* u3 net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 o1 o2 o3 o4 o5 o6 o7 o8 dac_bridge_8
+* u4 net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 o9 o10 o11 o12 o13 o14 o15 o16 dac_bridge_8
+* u5 net__u1_valid0 net__u1_done0 valid done dac_bridge_2
+* u6 o1 plot_v1
+* u7 o2 plot_v1
+* u8 o3 plot_v1
+* u9 o4 plot_v1
+* u10 o5 plot_v1
+* u11 o6 plot_v1
+* u12 o7 plot_v1
+* u13 o8 plot_v1
+* u14 o10 plot_v1
+* u15 o11 plot_v1
+* u16 o12 plot_v1
+* u17 o13 plot_v1
+* u18 o14 plot_v1
+* u19 o15 plot_v1
+* u20 o16 plot_v1
+* u21 o9 plot_v1
+* u22 valid plot_v1
+* u23 done plot_v1
+v1 clk 0 pulse(0 5 0 1n 1n 4n 10n)
+v2 rst 0 pulse(0 5 0 1n 1n 20n 500n)
+v3 start 0 pulse(0 5 25n 1n 1n 90n 140n)
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_start0 ] [net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 ] [net__u1_valid0 ] [net__u1_done0 ] u1
+a2 [clk rst start ] [net__u1_clk0 net__u1_rst0 net__u1_start0 ] u2
+a3 [net__u1_coeff_out15 net__u1_coeff_out14 net__u1_coeff_out13 net__u1_coeff_out12 net__u1_coeff_out11 net__u1_coeff_out10 net__u1_coeff_out9 net__u1_coeff_out8 ] [o1 o2 o3 o4 o5 o6 o7 o8 ] u3
+a4 [net__u1_coeff_out7 net__u1_coeff_out6 net__u1_coeff_out5 net__u1_coeff_out4 net__u1_coeff_out3 net__u1_coeff_out2 net__u1_coeff_out1 net__u1_coeff_out0 ] [o9 o10 o11 o12 o13 o14 o15 o16 ] u4
+a5 [net__u1_valid0 net__u1_done0 ] [valid done ] u5
+* Schematic Name:                             hamming_window_generator, Ngspice Name: hamming_window_generator
+.model u1 hamming_window_generator(rise_delay=1.0e-11 fall_delay=1.0e-11 input_load=1.0e-12 instance_id=1 )
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-11 fall_delay=1.0e-11 )
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-11 t_fall=1.0e-11 )
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-11 t_fall=1.0e-11 )
+* Schematic Name:                             dac_bridge_2, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-11 t_fall=1.0e-11 )
+.tran 0.2e-09 300e-09 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(o1)
+  plot v(o2)
+  plot v(o3)
+  plot v(o4)
+  plot v(o5)
+  plot v(o6)
+  plot v(o7)
+  plot v(o8)
+  plot v(o10)
+  plot v(o11)
+  plot v(o12)
+  plot v(o13)
+  plot v(o14)
+  plot v(o15)
+  plot v(o16)
+  plot v(o9)
+  plot v(valid)
+  plot v(done)
+end
+.endc
+.end

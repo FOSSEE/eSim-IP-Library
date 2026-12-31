@@ -1,0 +1,44 @@
+* pulse_width_project_real (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst0 net__u1_pulse_in0 net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 pulse_width_measure
+* u2 out_7 plot_v1
+* u3 out_6 plot_v1
+* u4 out_5 plot_v1
+* u5 out_4 plot_v1
+* u6 out_3 plot_v1
+* u7 out_2 plot_v1
+* u8 out_1 plot_v1
+* u9 out_0 plot_v1
+* u10 clk rst pulse_in net__u1_clk0 net__u1_rst0 net__u1_pulse_in0 adc_bridge_3
+* u11 net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 out_7 out_6 out_5 out_4 out_3 out_2 out_1 out_0 dac_bridge_8
+v1 clk 0 pulse(0 5 0 0.1n 0.1n 9.9n 20n)
+v2 rst 0 pulse(5 0 25n 1n 1n 100u 200u)
+v3 pulse_in 0 pwl(0 0 65n 0 66n 5 125n 5 126n 0 205n 0 206n 5 365n 5 366n 0)
+a1 [net__u1_clk0 ] [net__u1_rst0 ] [net__u1_pulse_in0 ] [net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 ] u1
+a2 [clk rst pulse_in ] [net__u1_clk0 net__u1_rst0 net__u1_pulse_in0 ] u10
+a3 [net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 ] [out_7 out_6 out_5 out_4 out_3 out_2 out_1 out_0 ] u11
+.model u1 pulse_width_measure(rise_delay=10e-12 fall_delay=10e-12 input_load=1.0e-12 instance_id=1 )
+.model u10 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=10e-12 fall_delay=10e-12 )
+.model u11 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=10e-12 t_fall=10e-12 )
+.tran 0.5e-09 500e-09 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+if $?batchmode = 0
+  plot v(out_7)
+  plot v(out_6)
+  plot v(out_5)
+  plot v(out_4)
+  plot v(out_3)
+  plot v(out_2)
+  plot v(out_1)
+  plot v(out_0)
+end
+.endc
+.end

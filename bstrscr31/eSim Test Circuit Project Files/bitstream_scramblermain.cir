@@ -1,0 +1,13 @@
+* bitstream_scramblermain (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_data_in0 net__u1_data_out0 scrambler
+u2 clk reset data_in net__u1_clk0 net__u1_rst0 net__u1_data_in0 adc_bridge_3
+u3 net__u1_data_out0 scrambled_output dac_bridge_1
+u4 scrambled_output plot_v1
+u5 clk plot_v1
+u6 reset plot_v1
+u7 data_in plot_v1
+v1 reset 0 pulse
+v2 clk 0 pulse
+v3 data_in 0 DC
+.end

@@ -1,0 +1,17 @@
+* pulse_width_project_Real (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_pulse_in0 net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 pulse_width_measure
+u2 out_7 plot_v1
+u3 out_6 plot_v1
+u4 out_5 plot_v1
+u5 out_4 plot_v1
+u6 out_3 plot_v1
+u7 out_2 plot_v1
+u8 out_1 plot_v1
+u9 out_0 plot_v1
+u10 clk rst pulse_in net__u1_clk0 net__u1_rst0 net__u1_pulse_in0 adc_bridge_3
+u11 net__u1_width_out7 net__u1_width_out6 net__u1_width_out5 net__u1_width_out4 net__u1_width_out3 net__u1_width_out2 net__u1_width_out1 net__u1_width_out0 out_7 out_6 out_5 out_4 out_3 out_2 out_1 out_0 dac_bridge_8
+v1 clk 0 pulse
+v2 rst 0 pulse
+v3 pulse_in 0 pwl
+.end
