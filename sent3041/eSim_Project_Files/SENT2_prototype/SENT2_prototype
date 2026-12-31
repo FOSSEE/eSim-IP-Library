@@ -1,0 +1,20 @@
+*
+
+.subckt SENT2_prototype
+
+
+U5 __U5
+U6 __U6
+U3 __U3
+U8 __U8
+U7 __U7
+U10 __U10
+U11 __U11
+U13 __U13
+U2 __U2
+U1 __U1
+V2 Net-_U1-IN1_ GND PULSE( 0 5 0 0.0000001 0.0000001 0.0000005 0.000001 ) 
+V3 Net-_U6-IN1_ GND DC 5 
+V1 Net-_U2-IN1_ GND PULSE( 0 5 0 100n 100n 2u 1 ) 
+
+.ends

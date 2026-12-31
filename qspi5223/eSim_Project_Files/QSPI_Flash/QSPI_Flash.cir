@@ -1,0 +1,18 @@
+* QSPI_Flash (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst_n0 net__u1_start0 net__u1_operation2 net__u1_operation1 net__u1_operation0 in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d in_0d in_1d in_0d in_0d in_1d in_0d in_1d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d in_0d in_1d in_0d in_1d in_1d in_0d in_1d in_0d in_1d in_1d in_1d in_0d in_1d in_0d net__u1_tx_ready0 net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 net__u1_rx_data0 net__u1_rx_valid0 net__u1_busy0 net__u1_done0 net__u1_error0 net__u1_flash_cs_n0 net__u1_flash_sclk0 net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 net__u1_flash_io_oe0 qspi_flash_controller
+u2 clk0 rst_n0 start0 operation2 operation1 operation0 net__u1_clk0 net__u1_rst_n0 net__u1_start0 net__u1_operation2 net__u1_operation1 net__u1_operation0 adc_bridge_6
+u3 in_0 in_1 in_0d in_1d adc_bridge_2
+u4 net__u1_tx_ready0 net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 tx_ready0 rx_data7 rx_data6 rx_data5 rx_data4 rx_data3 rx_data2 rx_data1 dac_bridge_8
+u5 net__u1_flash_sclk0 net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 flash_sclk0 flash_io_out3 flash_io_out2 flash_io_out1 flash_io_out0 flash_io_oe3 flash_io_oe2 flash_io_oe1 dac_bridge_8
+u6 net__u1_rx_data0 net__u1_rx_valid0 net__u1_busy0 net__u1_done0 net__u1_error0 net__u1_flash_cs_n0 rx_data0 rx_valid0 busy0 done0 error0 flash_cs_n0 dac_bridge_6
+u7 net__u1_flash_io_oe0 flash_io_oe0 dac_bridge_1
+v1 clk0 0 pulse
+v2 rst_n0 0 pwl
+v3 start0 0 pwl
+v4 operation2 0 pwl
+v5 operation1 0 pwl
+v6 operation0 0 pwl
+v7 in_0 0 pwl
+v8 in_1 0 pwl
+.end

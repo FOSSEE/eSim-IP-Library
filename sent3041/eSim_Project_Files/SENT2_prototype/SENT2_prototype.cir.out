@@ -1,0 +1,57 @@
+* sent2_prototype (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_in1 clk adc_bridge_1
+* u2 net__u2_in1 reset adc_bridge_1
+* u3 0 net__u3_out1 adc_bridge_1
+* u5 clk reset net__u10_in6 net__u5_sensor_data_out23 net__u5_sensor_data_out22 net__u5_sensor_data_out21 net__u5_sensor_data_out20 net__u5_sensor_data_out19 net__u5_sensor_data_out18 net__u5_sensor_data_out17 net__u5_sensor_data_out16 net__u5_sensor_data_out15 net__u5_sensor_data_out14 net__u5_sensor_data_out13 net__u5_sensor_data_out12 net__u5_sensor_data_out11 net__u5_sensor_data_out10 net__u5_sensor_data_out9 net__u5_sensor_data_out8 net__u5_sensor_data_out7 net__u5_sensor_data_out6 net__u5_sensor_data_out5 net__u5_sensor_data_out4 net__u5_sensor_data_out3 net__u5_sensor_data_out2 net__u5_sensor_data_out1 net__u5_sensor_data_out0 unconnected__u5_test_case1_pad28 unconnected__u5_test_case0_pad29 unconnected__u5_sequence_done0_pad30 sent2_sequence_generator
+* u6 net__u6_in1 net__u6_out1 adc_bridge_1
+* u7 clk reset net__u3_out1 net__u3_out1 net__u6_out1 net__u6_out1 net__u5_sensor_data_out23 net__u5_sensor_data_out22 net__u5_sensor_data_out21 net__u5_sensor_data_out20 net__u5_sensor_data_out19 net__u5_sensor_data_out18 net__u5_sensor_data_out17 net__u5_sensor_data_out16 net__u5_sensor_data_out15 net__u5_sensor_data_out14 net__u5_sensor_data_out13 net__u5_sensor_data_out12 net__u5_sensor_data_out11 net__u5_sensor_data_out10 net__u5_sensor_data_out9 net__u5_sensor_data_out8 net__u5_sensor_data_out7 net__u5_sensor_data_out6 net__u5_sensor_data_out5 net__u5_sensor_data_out4 net__u5_sensor_data_out3 net__u5_sensor_data_out2 net__u5_sensor_data_out1 net__u5_sensor_data_out0 net__u7_sent_line0 unconnected__u7_decoded_status3_pad32 unconnected__u7_decoded_status2_pad33 unconnected__u7_decoded_status1_pad34 unconnected__u7_decoded_status0_pad35 unconnected__u7_decoded_data23_pad36 unconnected__u7_decoded_data22_pad37 unconnected__u7_decoded_data21_pad38 unconnected__u7_decoded_data20_pad39 unconnected__u7_decoded_data19_pad40 unconnected__u7_decoded_data18_pad41 unconnected__u7_decoded_data17_pad42 unconnected__u7_decoded_data16_pad43 unconnected__u7_decoded_data15_pad44 unconnected__u7_decoded_data14_pad45 unconnected__u7_decoded_data13_pad46 unconnected__u7_decoded_data12_pad47 unconnected__u7_decoded_data11_pad48 unconnected__u7_decoded_data10_pad49 unconnected__u7_decoded_data9_pad50 unconnected__u7_decoded_data8_pad51 unconnected__u7_decoded_data7_pad52 unconnected__u7_decoded_data6_pad53 unconnected__u7_decoded_data5_pad54 net__u13_in1 net__u13_in2 net__u13_in3 net__u13_in4 net__u13_in5 net__u13_in6 net__u13_in7 net__u13_in8 net__u10_in1 net__u10_in2 net__u10_in3 net__u10_in4 net__u10_in5 net__u10_in6 net__u10_in7 net__u10_in8 net__u11_in1 sent2_top
+* u8 net__u7_sent_line0 sent_out dac_bridge_1
+* u10 net__u10_in1 net__u10_in2 net__u10_in3 net__u10_in4 net__u10_in5 net__u10_in6 net__u10_in7 net__u10_in8 transmitted_crc0 received_crc3 received_crc2 received_crc1 received_crc0 data_valid crc_ok timing_error dac_bridge_8
+* u11 net__u11_in1 sync_ok dac_bridge_1
+* u13 net__u13_in1 net__u13_in2 net__u13_in3 net__u13_in4 net__u13_in5 net__u13_in6 net__u13_in7 net__u13_in8 decoded_data04 decoded_data03 decoded_data02 decoded_data01 decoded_data00 transmitted_crc3 transmitted_crc2 transmitted_crc1 dac_bridge_8
+v1 net__u1_in1 0 pulse(0 5 0 100n 100n 500n 1u)
+v2 net__u2_in1 0 pulse(0 5 0 100n 100n 2u 1)
+v3 0 net__u6_in1 5
+a1 [net__u1_in1 ] [clk ] u1
+a2 [net__u2_in1 ] [reset ] u2
+a3 [0 ] [net__u3_out1 ] u3
+a4 [clk ] [reset ] [net__u10_in6 ] [net__u5_sensor_data_out23 net__u5_sensor_data_out22 net__u5_sensor_data_out21 net__u5_sensor_data_out20 net__u5_sensor_data_out19 net__u5_sensor_data_out18 net__u5_sensor_data_out17 net__u5_sensor_data_out16 net__u5_sensor_data_out15 net__u5_sensor_data_out14 net__u5_sensor_data_out13 net__u5_sensor_data_out12 net__u5_sensor_data_out11 net__u5_sensor_data_out10 net__u5_sensor_data_out9 net__u5_sensor_data_out8 net__u5_sensor_data_out7 net__u5_sensor_data_out6 net__u5_sensor_data_out5 net__u5_sensor_data_out4 net__u5_sensor_data_out3 net__u5_sensor_data_out2 net__u5_sensor_data_out1 net__u5_sensor_data_out0 ] [unconnected__u5_test_case1_pad28 unconnected__u5_test_case0_pad29 ] [unconnected__u5_sequence_done0_pad30 ] u5
+a5 [net__u6_in1 ] [net__u6_out1 ] u6
+a6 [clk ] [reset ] [net__u3_out1 net__u3_out1 net__u6_out1 net__u6_out1 ] [net__u5_sensor_data_out23 net__u5_sensor_data_out22 net__u5_sensor_data_out21 net__u5_sensor_data_out20 net__u5_sensor_data_out19 net__u5_sensor_data_out18 net__u5_sensor_data_out17 net__u5_sensor_data_out16 net__u5_sensor_data_out15 net__u5_sensor_data_out14 net__u5_sensor_data_out13 net__u5_sensor_data_out12 net__u5_sensor_data_out11 net__u5_sensor_data_out10 net__u5_sensor_data_out9 net__u5_sensor_data_out8 net__u5_sensor_data_out7 net__u5_sensor_data_out6 net__u5_sensor_data_out5 net__u5_sensor_data_out4 net__u5_sensor_data_out3 net__u5_sensor_data_out2 net__u5_sensor_data_out1 net__u5_sensor_data_out0 ] [net__u7_sent_line0 ] [unconnected__u7_decoded_status3_pad32 unconnected__u7_decoded_status2_pad33 unconnected__u7_decoded_status1_pad34 unconnected__u7_decoded_status0_pad35 ] [unconnected__u7_decoded_data23_pad36 unconnected__u7_decoded_data22_pad37 unconnected__u7_decoded_data21_pad38 unconnected__u7_decoded_data20_pad39 unconnected__u7_decoded_data19_pad40 unconnected__u7_decoded_data18_pad41 unconnected__u7_decoded_data17_pad42 unconnected__u7_decoded_data16_pad43 unconnected__u7_decoded_data15_pad44 unconnected__u7_decoded_data14_pad45 unconnected__u7_decoded_data13_pad46 unconnected__u7_decoded_data12_pad47 unconnected__u7_decoded_data11_pad48 unconnected__u7_decoded_data10_pad49 unconnected__u7_decoded_data9_pad50 unconnected__u7_decoded_data8_pad51 unconnected__u7_decoded_data7_pad52 unconnected__u7_decoded_data6_pad53 unconnected__u7_decoded_data5_pad54 net__u13_in1 net__u13_in2 net__u13_in3 net__u13_in4 net__u13_in5 ] [net__u13_in6 net__u13_in7 net__u13_in8 net__u10_in1 ] [net__u10_in2 net__u10_in3 net__u10_in4 net__u10_in5 ] [net__u10_in6 ] [net__u10_in7 ] [net__u10_in8 ] [net__u11_in1 ] u7
+a7 [net__u7_sent_line0 ] [sent_out ] u8
+a8 [net__u10_in1 net__u10_in2 net__u10_in3 net__u10_in4 net__u10_in5 net__u10_in6 net__u10_in7 net__u10_in8 ] [transmitted_crc0 received_crc3 received_crc2 received_crc1 received_crc0 data_valid crc_ok timing_error ] u10
+a9 [net__u11_in1 ] [sync_ok ] u11
+a10 [net__u13_in1 net__u13_in2 net__u13_in3 net__u13_in4 net__u13_in5 net__u13_in6 net__u13_in7 net__u13_in8 ] [decoded_data04 decoded_data03 decoded_data02 decoded_data01 decoded_data00 transmitted_crc3 transmitted_crc2 transmitted_crc1 ] u13
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u1 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             sent2_sequence_generator, Ngspice Name: sent2_sequence_generator
+.model u5 sent2_sequence_generator(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u6 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             sent2_top, Ngspice Name: sent2_top
+.model u7 sent2_top(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u10 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u11 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u13 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.0000001e-00 0.01e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end

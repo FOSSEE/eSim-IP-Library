@@ -1,0 +1,33 @@
+* burst (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_reset_n0 net__u1_pulse_in0 net__u1_busy0 net__u1_burst_done0 net__u1_burst_detected0 net__u1_burst_pulse_count7 net__u1_burst_pulse_count6 net__u1_burst_pulse_count5 net__u1_burst_pulse_count4 net__u1_burst_pulse_count3 net__u1_burst_pulse_count2 net__u1_burst_pulse_count1 net__u1_burst_pulse_count0 net__u1_burst_overflow0 burst_detector
+* u2 clk0 reset_n0 pulse_in0 net__u1_clk0 net__u1_reset_n0 net__u1_pulse_in0 adc_bridge_3
+* u3 net__u1_busy0 net__u1_burst_done0 net__u1_burst_detected0 net__u1_burst_overflow0 busy0 burst_done0 burst_detected0 burst_overflow0 dac_bridge_4
+* u4 net__u1_burst_pulse_count7 net__u1_burst_pulse_count6 net__u1_burst_pulse_count5 net__u1_burst_pulse_count4 net__u1_burst_pulse_count3 net__u1_burst_pulse_count2 net__u1_burst_pulse_count1 net__u1_burst_pulse_count0 burst_pulse_count7 burst_pulse_count6 burst_pulse_count5 burst_pulse_count4 burst_pulse_count3 burst_pulse_count2 burst_pulse_count1 burst_pulse_count0 dac_bridge_8
+v1 clk0 0 pulse(0 5 0 10n 10n 0.48u 1u)
+v2 reset_n0 0 pulse(0 5 2.5u 10n 10n 10m 20m)
+v3 pulse_in0 0 pwl(0 0 5.49u 0 5.5u 5 6.49u 5 6.5u 0 7.49u 0 7.5u 5 8.49u 5 8.5u 0 9.49u 0 9.5u 5 10.49u 5 10.5u 0 11.49u 0 11.5u 5 12.49u 5 12.5u 0 13.49u 0 13.5u 5 14.49u 5 14.5u 0 15.49u 0 15.5u 5 16.49u 5 16.5u 0 17.49u 0 17.5u 5 18.49u 5 18.5u 0 19.49u 0 19.5u 5 20.49u 5 20.5u 0 21.49u 0 21.5u 5 22.49u 5 22.5u 0 23.49u 0 23.5u 5 24.49u 5 24.5u 0 25.49u 0 25.5u 5 26.49u 5 26.5u 0 27.49u 0 27.5u 5 28.49u 5 28.5u 0 29.49u 0 29.5u 5 30.49u 5 30.5u 0 31.49u 0 31.5u 5 32.49u 5 32.5u 0 33.49u 0 33.5u 5 34.49u 5 34.5u 0 47.49u 0 47.5u 5 48.49u 5 48.5u 0 49.49u 0 49.5u 5 50.49u 5 50.5u 0 51.49u 0 51.5u 5 52.49u 5 52.5u 0 53.49u 0 53.5u 5 54.49u 5 54.5u 0 55.49u 0 55.5u 5 56.49u 5 56.5u 0 57.49u 0 57.5u 5 58.49u 5 58.5u 0 59.49u 0 59.5u 5 60.49u 5 60.5u 0 61.49u 0 61.5u 5 62.49u 5 62.5u 0 63.49u 0 63.5u 5 64.49u 5 64.5u 0 65.49u 0 65.5u 5 66.49u 5 66.5u 0 79.49u 0 79.5u 5 80.49u 5 80.5u 0 81.49u 0 81.5u 5 82.49u 5 82.5u 0 83.49u 0 83.5u 5 84.49u 5 84.5u 0 85.49u 0 85.5u 5 86.49u 5 86.5u 0 87.49u 0 87.5u 5 88.49u 5 88.5u 0 101.49u 0 101.5u 5 102.49u 5 102.5u 0 103.49u 0 103.5u 5 104.49u 5 104.5u 0 120u 0)
+a1 [net__u1_clk0 ] [net__u1_reset_n0 ] [net__u1_pulse_in0 ] [net__u1_busy0 ] [net__u1_burst_done0 ] [net__u1_burst_detected0 ] [net__u1_burst_pulse_count7 net__u1_burst_pulse_count6 net__u1_burst_pulse_count5 net__u1_burst_pulse_count4 net__u1_burst_pulse_count3 net__u1_burst_pulse_count2 net__u1_burst_pulse_count1 net__u1_burst_pulse_count0 ] [net__u1_burst_overflow0 ] u1
+a2 [clk0 reset_n0 pulse_in0 ] [net__u1_clk0 net__u1_reset_n0 net__u1_pulse_in0 ] u2
+a3 [net__u1_busy0 net__u1_burst_done0 net__u1_burst_detected0 net__u1_burst_overflow0 ] [busy0 burst_done0 burst_detected0 burst_overflow0 ] u3
+a4 [net__u1_burst_pulse_count7 net__u1_burst_pulse_count6 net__u1_burst_pulse_count5 net__u1_burst_pulse_count4 net__u1_burst_pulse_count3 net__u1_burst_pulse_count2 net__u1_burst_pulse_count1 net__u1_burst_pulse_count0 ] [burst_pulse_count7 burst_pulse_count6 burst_pulse_count5 burst_pulse_count4 burst_pulse_count3 burst_pulse_count2 burst_pulse_count1 burst_pulse_count0 ] u4
+* Schematic Name:                             burst_detector, Ngspice Name: burst_detector
+.model u1 burst_detector(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_4, Ngspice Name: dac_bridge
+.model u3 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.000000001e-00 0.00012e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end

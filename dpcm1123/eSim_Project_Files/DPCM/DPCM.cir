@@ -1,0 +1,15 @@
+* DPCM (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_sample_valid0 net__u1_sample_in7 net__u1_sample_in6 net__u1_sample_in5 net__u1_sample_in4 net__u1_sample_in3 net__u1_sample_in2 net__u1_sample_in1 net__u1_sample_in0 net__u1_code_out3 net__u1_code_out2 net__u1_code_out1 net__u1_code_out0 net__u1_code_valid0 net__u1_recon_out7 net__u1_recon_out6 net__u1_recon_out5 net__u1_recon_out4 net__u1_recon_out3 net__u1_recon_out2 net__u1_recon_out1 net__u1_recon_out0 unconnected__u1_recon_vld0_pad25 dpcm_encoder
+u2 net__u1_clk0 net__u1_rst0 net__u1_code_valid0 net__u1_code_out3 net__u1_code_out2 net__u1_code_out1 net__u1_code_out0 net__u2_recon_out7 net__u2_recon_out6 net__u2_recon_out5 net__u2_recon_out4 net__u2_recon_out3 net__u2_recon_out2 net__u2_recon_out1 net__u2_recon_out0 net__u2_recon_vld0 dpcm_decoder
+u3 clk rst0 sample_valid0 net__u1_clk0 net__u1_rst0 net__u1_sample_valid0 adc_bridge_3
+u4 sample_in7 sample_in6 0 0 0 0 0 0 net__u1_sample_in7 net__u1_sample_in6 net__u1_sample_in5 net__u1_sample_in4 net__u1_sample_in3 net__u1_sample_in2 net__u1_sample_in1 net__u1_sample_in0 adc_bridge_8
+u5 net__u1_recon_out7 net__u1_recon_out6 net__u1_recon_out5 net__u1_recon_out4 net__u1_recon_out3 net__u1_recon_out2 net__u1_recon_out1 net__u1_recon_out0 tx7 tx6 tx5 tx4 tx3 tx2 tx1 tx0 dac_bridge_8
+u6 net__u2_recon_out7 net__u2_recon_out6 net__u2_recon_out5 net__u2_recon_out4 net__u2_recon_out3 net__u2_recon_out2 net__u2_recon_out1 net__u2_recon_out0 rx7 rx6 rx5 rx4 rx3 rx2 rx1 rx0 dac_bridge_8
+u7 net__u2_recon_vld0 recons_vld dac_bridge_1
+v1 clk 0 pulse
+v2 rst0 0 pulse
+v3 sample_valid0 0 pulse
+v4 sample_in7 0 DC
+v5 sample_in6 0 pulse
+.end

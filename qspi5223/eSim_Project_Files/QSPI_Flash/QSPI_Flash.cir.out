@@ -1,0 +1,50 @@
+* qspi_flash (esim netlist via kicad-cli kicadxml)
+
+* u1 net__u1_clk0 net__u1_rst_n0 net__u1_start0 net__u1_operation2 net__u1_operation1 net__u1_operation0 in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d in_0d in_1d in_0d in_0d in_1d in_0d in_1d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d in_0d in_1d in_0d in_1d in_1d in_0d in_1d in_0d in_1d in_1d in_1d in_0d in_1d in_0d net__u1_tx_ready0 net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 net__u1_rx_data0 net__u1_rx_valid0 net__u1_busy0 net__u1_done0 net__u1_error0 net__u1_flash_cs_n0 net__u1_flash_sclk0 net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 net__u1_flash_io_oe0 qspi_flash_controller
+* u2 clk0 rst_n0 start0 operation2 operation1 operation0 net__u1_clk0 net__u1_rst_n0 net__u1_start0 net__u1_operation2 net__u1_operation1 net__u1_operation0 adc_bridge_6
+* u3 in_0 in_1 in_0d in_1d adc_bridge_2
+* u4 net__u1_tx_ready0 net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 tx_ready0 rx_data7 rx_data6 rx_data5 rx_data4 rx_data3 rx_data2 rx_data1 dac_bridge_8
+* u5 net__u1_flash_sclk0 net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 flash_sclk0 flash_io_out3 flash_io_out2 flash_io_out1 flash_io_out0 flash_io_oe3 flash_io_oe2 flash_io_oe1 dac_bridge_8
+* u6 net__u1_rx_data0 net__u1_rx_valid0 net__u1_busy0 net__u1_done0 net__u1_error0 net__u1_flash_cs_n0 rx_data0 rx_valid0 busy0 done0 error0 flash_cs_n0 dac_bridge_6
+* u7 net__u1_flash_io_oe0 flash_io_oe0 dac_bridge_1
+v1 clk0 0 pulse(0 5 5u 10n 10n 5u 10u)
+v2 rst_n0 0 pwl(0 0 12u 0 12.01u 5 4m 5)
+v3 start0 0 pwl(0 0 22u 0 22.01u 5 32u 5 32.01u 0 452u 0 452.01u 5 462u 5 462.01u 0 1952u 0 1952.01u 5 1962u 5 1962.01u 0 4m 0)
+v4 operation2 0 pwl(0 0 430u 0 430.01u 5 1920u 5 1920.01u 0 4m 0)
+v5 operation1 0 pwl(0 0 1920u 0 1920.01u 5 4m 5)
+v6 operation0 0 pwl(0 0 430u 0 430.01u 5 4m 5)
+v7 in_0 0 pwl(0 0 4m 0)
+v8 in_1 0 pwl(0 5 4m 5)
+a1 [net__u1_clk0 ] [net__u1_rst_n0 ] [net__u1_start0 ] [net__u1_operation2 net__u1_operation1 net__u1_operation0 ] [in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d in_0d in_1d in_0d in_0d in_1d in_0d in_1d ] [in_0d in_0d in_0d in_0d in_0d in_0d in_0d in_1d ] [in_0d in_1d in_0d in_1d in_1d in_0d in_1d in_0d ] [in_1d ] [in_1d ] [in_1d in_0d in_1d in_0d ] [net__u1_tx_ready0 ] [net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 net__u1_rx_data0 ] [net__u1_rx_valid0 ] [net__u1_busy0 ] [net__u1_done0 ] [net__u1_error0 ] [net__u1_flash_cs_n0 ] [net__u1_flash_sclk0 ] [net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 ] [net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 net__u1_flash_io_oe0 ] u1
+a2 [clk0 rst_n0 start0 operation2 operation1 operation0 ] [net__u1_clk0 net__u1_rst_n0 net__u1_start0 net__u1_operation2 net__u1_operation1 net__u1_operation0 ] u2
+a3 [in_0 in_1 ] [in_0d in_1d ] u3
+a4 [net__u1_tx_ready0 net__u1_rx_data7 net__u1_rx_data6 net__u1_rx_data5 net__u1_rx_data4 net__u1_rx_data3 net__u1_rx_data2 net__u1_rx_data1 ] [tx_ready0 rx_data7 rx_data6 rx_data5 rx_data4 rx_data3 rx_data2 rx_data1 ] u4
+a5 [net__u1_flash_sclk0 net__u1_flash_io_out3 net__u1_flash_io_out2 net__u1_flash_io_out1 net__u1_flash_io_out0 net__u1_flash_io_oe3 net__u1_flash_io_oe2 net__u1_flash_io_oe1 ] [flash_sclk0 flash_io_out3 flash_io_out2 flash_io_out1 flash_io_out0 flash_io_oe3 flash_io_oe2 flash_io_oe1 ] u5
+a6 [net__u1_rx_data0 net__u1_rx_valid0 net__u1_busy0 net__u1_done0 net__u1_error0 net__u1_flash_cs_n0 ] [rx_data0 rx_valid0 busy0 done0 error0 flash_cs_n0 ] u6
+a7 [net__u1_flash_io_oe0 ] [flash_io_oe0 ] u7
+* Schematic Name:                             qspi_flash_controller, Ngspice Name: qspi_flash_controller
+.model u1 qspi_flash_controller(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_6, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_6, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.000001e-00 0.004e-00 0e-00
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+.endc
+.end

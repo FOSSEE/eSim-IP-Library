@@ -1,0 +1,14 @@
+* Delta (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_dm_bit0 net__u1_dm_valid0 net__u1_rx_level7 net__u1_rx_level6 net__u1_rx_level5 net__u1_rx_level4 net__u1_rx_level3 net__u1_rx_level2 net__u1_rx_level1 net__u1_rx_level0 delta_decoder
+u2 net__u1_clk0 net__u1_rst0 net__u2_sample_code7 net__u2_sample_code6 net__u2_sample_code5 net__u2_sample_code4 net__u2_sample_code3 net__u2_sample_code2 net__u2_sample_code1 net__u2_sample_code0 net__u1_dm_bit0 net__u1_dm_valid0 net__u2_tx_level7 net__u2_tx_level6 net__u2_tx_level5 net__u2_tx_level4 net__u2_tx_level3 net__u2_tx_level2 net__u2_tx_level1 net__u2_tx_level0 delta_encoder
+u3 clk_in rst_in net__u1_clk0 net__u1_rst0 adc_bridge_2
+u4 net__u4_in1 net__u4_in2 0 0 0 0 0 0 net__u2_sample_code7 net__u2_sample_code6 net__u2_sample_code5 net__u2_sample_code4 net__u2_sample_code3 net__u2_sample_code2 net__u2_sample_code1 net__u2_sample_code0 adc_bridge_8
+u5 net__u1_dm_bit0 net__u1_dm_valid0 dm_bit0 dm_valid0 dac_bridge_2
+u6 net__u2_tx_level7 net__u2_tx_level6 net__u2_tx_level5 net__u2_tx_level4 net__u2_tx_level3 net__u2_tx_level2 net__u2_tx_level1 net__u2_tx_level0 tx_level7 tx_level6 tx_level5 tx_level4 tx_level3 tx_level2 tx_level1 tx_level0 dac_bridge_8
+u7 net__u1_rx_level7 net__u1_rx_level6 net__u1_rx_level5 net__u1_rx_level4 net__u1_rx_level3 net__u1_rx_level2 net__u1_rx_level1 net__u1_rx_level0 rx_level7 rx_level6 rx_level5 rx_level4 rx_level3 rx_level2 rx_level1 rx_level0 dac_bridge_8
+v1 clk_in 0 pulse
+v2 rst_in 0 pulse
+v3 net__u4_in1 0 pulse
+v4 net__u4_in2 0 DC
+.end

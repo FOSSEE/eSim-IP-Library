@@ -1,0 +1,10 @@
+* JTAG_TAP (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_tck0 net__u1_tms0 net__u1_tdi0 net__u1_trst_n0 net__u1_tdo0 net__u1_tdo_en0 jtag_chain_top
+u2 tck_in tms_in tdi_in trst_n_in net__u1_tck0 net__u1_tms0 net__u1_tdi0 net__u1_trst_n0 adc_bridge_4
+u3 net__u1_tdo0 net__u1_tdo_en0 tdo_out tdo_en_out dac_bridge_2
+v1 tms_in 0 pwl
+v2 tdi_in 0 pwl
+v3 trst_n_in 0 pwl
+v4 tck_in 0 pulse
+.end
