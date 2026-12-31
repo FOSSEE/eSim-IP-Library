@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Bench")(type "KiCad")(uri "${KIPRJMOD}/Bench.kicad_sym")(options "")(descr "NgVeri bench symbols")))

@@ -1,0 +1,9 @@
+{
+  "inputs": "zero key and plaintext: key=00000000000000000000000000000000; plaintext=00000000000000000000000000000000",
+  "expected": "ciphertext=66E94BD4EF8A2C3B884CFA59CA342B2E; done=1",
+  "observed": "ciphertext=66E94BD4EF8A2C3B884CFA59CA342B2E; done=1",
+  "title": "AES-128 case 2 (zero key and plaintext): expected ciphertext 66E94BD4EF8A2C3B884CFA59CA342B2E",
+  "ip": "aes128",
+  "case": 2,
+  "status": "PASS"
+}

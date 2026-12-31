@@ -1,0 +1,9 @@
+{
+  "inputs": "stereo I2S samples: left=0x1234, right=0xABCD (MSB first)",
+  "expected": "left_sample=0x1234, right_sample=0xABCD; both valid pulses",
+  "observed": "left_sample=0x1234, right_sample=0xABCD; left_valid=1, right_valid=1",
+  "title": "I2S case 2: left 0x1234, right 0xABCD",
+  "ip": "i2s_receiver",
+  "case": 2,
+  "status": "PASS"
+}

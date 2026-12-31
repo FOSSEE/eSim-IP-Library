@@ -1,0 +1,9 @@
+{
+  "inputs": "ASCII '123456789'",
+  "expected": "CRC-16/CCITT-FALSE = 0x29B1; done=1; match=1",
+  "observed": "CRC=0x29B1; done=1; match=1",
+  "title": "CRC case 1: message '123456789'; expected CRC 0x29B1",
+  "ip": "crc16_ccitt",
+  "case": 1,
+  "status": "PASS"
+}

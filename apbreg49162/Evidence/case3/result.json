@@ -1,0 +1,9 @@
+{
+  "inputs": "APB full-word write 0xDEADBEEF at address 0x0C, then read",
+  "expected": "reg3=PRDATA=0xDEADBEEF; PREADY=1; PSLVERR=0",
+  "observed": "reg3=PRDATA=0xDEADBEEF; PREADY=1; PSLVERR=0",
+  "title": "APB case 3: write/read reg3=0xDEADBEEF at 0x0C",
+  "ip": "apb_register_bank",
+  "case": 3,
+  "status": "PASS"
+}

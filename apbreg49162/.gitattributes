@@ -1,0 +1,3 @@
+*.sh text eol=lf
+# eSim plot tables retain tab terminators and blank records at EOF.
+Evidence/**/plot_data_*.txt -text whitespace=-trailing-space

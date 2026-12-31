@@ -1,0 +1,47 @@
+* eSim NgVeri pin-level demonstration: crc2919
+V_clk a_clk 0 PULSE(0 1 0 1ps 1ps 5ns 10ns)
+V_rst_n a_rst_n 0 PWL(0ns 0 20.099ns 0 20.1ns 1 340.1ns 1)
+V_start a_start 0 PWL(0ns 0 40.099ns 0 40.1ns 1 50.099ns 1 50.1ns 0 340.1ns 0)
+V_data_valid a_data_valid 0 PWL(0ns 0 60.099ns 0 60.1ns 1 70.099ns 1 70.1ns 0 80.099ns 0 80.1ns 1 90.099ns 1 90.1ns 0 100.099ns 0 100.1ns 1 110.099ns 1 110.1ns 0 120.099ns 0 120.1ns 1 130.099ns 1 130.1ns 0 140.099ns 0 140.1ns 1 150.099ns 1 150.1ns 0 160.099ns 0 160.1ns 1 170.099ns 1 170.1ns 0 180.099ns 0 180.1ns 1 190.099ns 1 190.1ns 0 200.099ns 0 200.1ns 1 210.099ns 1 210.1ns 0 220.099ns 0 220.1ns 1 230.099ns 1 230.1ns 0 340.1ns 0)
+V_data_in_0 a_data_in_0 0 PWL(0ns 0 60.099ns 0 60.1ns 1 80.099ns 1 80.1ns 0 100.099ns 0 100.1ns 1 120.099ns 1 120.1ns 0 140.099ns 0 140.1ns 1 160.099ns 1 160.1ns 0 180.099ns 0 180.1ns 1 200.099ns 1 200.1ns 0 220.099ns 0 220.1ns 1 340.099ns 1 340.1ns 0)
+V_data_in_1 a_data_in_1 0 PWL(0ns 0 60.1ns 0 80.099ns 0 80.1ns 1 100.1ns 1 120.099ns 1 120.1ns 0 140.1ns 0 160.099ns 0 160.1ns 1 180.1ns 1 200.099ns 1 200.1ns 0 220.1ns 0 340.1ns 0)
+V_data_in_2 a_data_in_2 0 PWL(0ns 0 60.1ns 0 80.1ns 0 100.1ns 0 120.099ns 0 120.1ns 1 140.1ns 1 160.1ns 1 180.1ns 1 200.099ns 1 200.1ns 0 220.1ns 0 340.1ns 0)
+V_data_in_3 a_data_in_3 0 PWL(0ns 0 60.1ns 0 80.1ns 0 100.1ns 0 120.1ns 0 140.1ns 0 160.1ns 0 180.1ns 0 200.099ns 0 200.1ns 1 220.1ns 1 340.099ns 1 340.1ns 0)
+V_data_in_4 a_data_in_4 0 PWL(0ns 0 60.099ns 0 60.1ns 1 80.1ns 1 100.1ns 1 120.1ns 1 140.1ns 1 160.1ns 1 180.1ns 1 200.1ns 1 220.1ns 1 340.099ns 1 340.1ns 0)
+V_data_in_5 a_data_in_5 0 PWL(0ns 0 60.099ns 0 60.1ns 1 80.1ns 1 100.1ns 1 120.1ns 1 140.1ns 1 160.1ns 1 180.1ns 1 200.1ns 1 220.1ns 1 340.099ns 1 340.1ns 0)
+V_data_in_6 a_data_in_6 0 PWL(0ns 0 60.1ns 0 80.1ns 0 100.1ns 0 120.1ns 0 140.1ns 0 160.1ns 0 180.1ns 0 200.1ns 0 220.1ns 0 340.1ns 0)
+V_data_in_7 a_data_in_7 0 PWL(0ns 0 60.1ns 0 80.1ns 0 100.1ns 0 120.1ns 0 140.1ns 0 160.1ns 0 180.1ns 0 200.1ns 0 220.1ns 0 340.1ns 0)
+V_check a_check 0 PWL(0ns 0 240.099ns 0 240.1ns 1 250.099ns 1 250.1ns 0 340.1ns 0)
+V_expected_crc_0 a_expected_crc_0 0 1
+V_expected_crc_1 a_expected_crc_1 0 0
+V_expected_crc_2 a_expected_crc_2 0 0
+V_expected_crc_3 a_expected_crc_3 0 0
+V_expected_crc_4 a_expected_crc_4 0 1
+V_expected_crc_5 a_expected_crc_5 0 1
+V_expected_crc_6 a_expected_crc_6 0 0
+V_expected_crc_7 a_expected_crc_7 0 1
+V_expected_crc_8 a_expected_crc_8 0 1
+V_expected_crc_9 a_expected_crc_9 0 0
+V_expected_crc_10 a_expected_crc_10 0 0
+V_expected_crc_11 a_expected_crc_11 0 1
+V_expected_crc_12 a_expected_crc_12 0 0
+V_expected_crc_13 a_expected_crc_13 0 1
+V_expected_crc_14 a_expected_crc_14 0 0
+V_expected_crc_15 a_expected_crc_15 0 0
+A_ADC [a_clk a_rst_n a_start a_data_valid a_data_in_0 a_data_in_1 a_data_in_2 a_data_in_3 a_data_in_4 a_data_in_5 a_data_in_6 a_data_in_7 a_check a_expected_crc_0 a_expected_crc_1 a_expected_crc_2 a_expected_crc_3 a_expected_crc_4 a_expected_crc_5 a_expected_crc_6 a_expected_crc_7 a_expected_crc_8 a_expected_crc_9 a_expected_crc_10 a_expected_crc_11 a_expected_crc_12 a_expected_crc_13 a_expected_crc_14 a_expected_crc_15] [clk rst_n start data_valid data_in_0 data_in_1 data_in_2 data_in_3 data_in_4 data_in_5 data_in_6 data_in_7 check expected_crc_0 expected_crc_1 expected_crc_2 expected_crc_3 expected_crc_4 expected_crc_5 expected_crc_6 expected_crc_7 expected_crc_8 expected_crc_9 expected_crc_10 expected_crc_11 expected_crc_12 expected_crc_13 expected_crc_14 expected_crc_15] adc_model
+.model adc_model adc_bridge (in_low=0.2 in_high=0.8 rise_delay=1ps fall_delay=1ps)
+A_DUT [clk] [rst_n] [start] [data_valid] [data_in_7 data_in_6 data_in_5 data_in_4 data_in_3 data_in_2 data_in_1 data_in_0] [check] [expected_crc_15 expected_crc_14 expected_crc_13 expected_crc_12 expected_crc_11 expected_crc_10 expected_crc_9 expected_crc_8 expected_crc_7 expected_crc_6 expected_crc_5 expected_crc_4 expected_crc_3 expected_crc_2 expected_crc_1 expected_crc_0] [crc_15 crc_14 crc_13 crc_12 crc_11 crc_10 crc_9 crc_8 crc_7 crc_6 crc_5 crc_4 crc_3 crc_2 crc_1 crc_0] [busy] [done] [match] crc16_ccitt_model
+.model crc16_ccitt_model crc2919 (rise_delay=1ps fall_delay=1ps input_load=1e-12 instance_id=1)
+A_DAC [crc_0 crc_1 crc_2 crc_3 crc_4 crc_5 crc_6 crc_7 crc_8 crc_9 crc_10 crc_11 crc_12 crc_13 crc_14 crc_15 busy done match] [aout_crc_0 aout_crc_1 aout_crc_2 aout_crc_3 aout_crc_4 aout_crc_5 aout_crc_6 aout_crc_7 aout_crc_8 aout_crc_9 aout_crc_10 aout_crc_11 aout_crc_12 aout_crc_13 aout_crc_14 aout_crc_15 aout_busy aout_done aout_match] dac_model
+.model dac_model dac_bridge (out_low=0 out_high=1 out_undef=0.5 input_load=1e-12 t_rise=1ps t_fall=1ps)
+.control
+set noaskquit
+tran 1ns 340.1ns
+eprint clk rst_n start data_valid data_in_0 data_in_1 data_in_2 data_in_3 data_in_4 data_in_5 data_in_6 data_in_7 check expected_crc_0 expected_crc_1 expected_crc_2 expected_crc_3 expected_crc_4 expected_crc_5 expected_crc_6 expected_crc_7 expected_crc_8 expected_crc_9 expected_crc_10 expected_crc_11 expected_crc_12 expected_crc_13 expected_crc_14 expected_crc_15 crc_0 crc_1 crc_2 crc_3 crc_4 crc_5 crc_6 crc_7 crc_8 crc_9 crc_10 crc_11 crc_12 crc_13 crc_14 crc_15 busy done match > crc16_ccitt_case1_ngveri_events.txt
+wrdata crc16_ccitt_case1_ngveri_waveforms.dat v(aout_crc_0) v(aout_crc_1) v(aout_crc_2) v(aout_crc_3) v(aout_crc_4) v(aout_crc_5) v(aout_crc_6) v(aout_crc_7) v(aout_crc_8) v(aout_crc_9) v(aout_crc_10) v(aout_crc_11) v(aout_crc_12) v(aout_crc_13) v(aout_crc_14) v(aout_crc_15) v(aout_busy) v(aout_done) v(aout_match)
+wrdata crc16_ccitt_case1_ngveri_input_waveforms.dat v(a_clk) v(a_rst_n) v(a_start) v(a_data_valid) v(a_data_in_0) v(a_data_in_1) v(a_data_in_2) v(a_data_in_3) v(a_data_in_4) v(a_data_in_5) v(a_data_in_6) v(a_data_in_7) v(a_check) v(a_expected_crc_0) v(a_expected_crc_1) v(a_expected_crc_2) v(a_expected_crc_3) v(a_expected_crc_4) v(a_expected_crc_5) v(a_expected_crc_6) v(a_expected_crc_7) v(a_expected_crc_8) v(a_expected_crc_9) v(a_expected_crc_10) v(a_expected_crc_11) v(a_expected_crc_12) v(a_expected_crc_13) v(a_expected_crc_14) v(a_expected_crc_15)
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+.endc
+.print tran v(aout_crc_0)
+.end

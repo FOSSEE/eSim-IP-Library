@@ -1,0 +1,9 @@
+{
+  "inputs": "ASCII 'OpenAI123'",
+  "expected": "CRC-16/CCITT-FALSE = 0xCB75; done=1; match=1",
+  "observed": "CRC=0xCB75; done=1; match=1",
+  "title": "CRC case 3: message 'OpenAI123'; expected CRC 0xCB75",
+  "ip": "crc16_ccitt",
+  "case": 3,
+  "status": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "inputs": "APB full-word write 0x12345678 at address 0x00, then read",
+  "expected": "reg0=PRDATA=0x12345678; PREADY=1; PSLVERR=0",
+  "observed": "reg0=PRDATA=0x12345678; PREADY=1; PSLVERR=0",
+  "title": "APB case 1: write/read reg0=0x12345678 at 0x00",
+  "ip": "apb_register_bank",
+  "case": 1,
+  "status": "PASS"
+}

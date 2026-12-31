@@ -1,0 +1,82 @@
+* eSim NgVeri two-node CAN standard-frame loopback
+V_a_clk a_a_clk 0 PULSE(0 1 0 1ps 1ps 5ns 10ns)
+V_a_rst_n a_a_rst_n 0 PWL(0ns 0 20.099ns 0 20.1ns 1 4000ns 1)
+V_a_bit_tick a_a_bit_tick 0 PULSE(0 1 0 1ps 1ps 5ns 20ns)
+V_a_tx_valid a_a_tx_valid 0 PWL(0ns 0 40.099ns 0 40.1ns 1 50.099ns 1 50.1ns 0 4000ns 0)
+V_a_tx_id_0 a_a_tx_id_0 0 0
+V_a_tx_id_1 a_a_tx_id_1 0 1
+V_a_tx_id_2 a_a_tx_id_2 0 0
+V_a_tx_id_3 a_a_tx_id_3 0 1
+V_a_tx_id_4 a_a_tx_id_4 0 0
+V_a_tx_id_5 a_a_tx_id_5 0 1
+V_a_tx_id_6 a_a_tx_id_6 0 0
+V_a_tx_id_7 a_a_tx_id_7 0 1
+V_a_tx_id_8 a_a_tx_id_8 0 0
+V_a_tx_id_9 a_a_tx_id_9 0 0
+V_a_tx_id_10 a_a_tx_id_10 0 1
+V_a_tx_data_0 a_a_tx_data_0 0 0
+V_a_tx_data_1 a_a_tx_data_1 0 0
+V_a_tx_data_2 a_a_tx_data_2 0 1
+V_a_tx_data_3 a_a_tx_data_3 0 1
+V_a_tx_data_4 a_a_tx_data_4 0 1
+V_a_tx_data_5 a_a_tx_data_5 0 1
+V_a_tx_data_6 a_a_tx_data_6 0 0
+V_a_tx_data_7 a_a_tx_data_7 0 0
+V_a_tx_data_8 a_a_tx_data_8 0 1
+V_a_tx_data_9 a_a_tx_data_9 0 1
+V_a_tx_data_10 a_a_tx_data_10 0 0
+V_a_tx_data_11 a_a_tx_data_11 0 0
+V_a_tx_data_12 a_a_tx_data_12 0 0
+V_a_tx_data_13 a_a_tx_data_13 0 0
+V_a_tx_data_14 a_a_tx_data_14 0 1
+V_a_tx_data_15 a_a_tx_data_15 0 1
+V_b_clk a_b_clk 0 PULSE(0 1 0 1ps 1ps 5ns 10ns)
+V_b_rst_n a_b_rst_n 0 PWL(0ns 0 20.099ns 0 20.1ns 1 4000ns 1)
+V_b_bit_tick a_b_bit_tick 0 PULSE(0 1 0 1ps 1ps 5ns 20ns)
+V_b_tx_valid a_b_tx_valid 0 0
+V_b_tx_id_0 a_b_tx_id_0 0 0
+V_b_tx_id_1 a_b_tx_id_1 0 0
+V_b_tx_id_2 a_b_tx_id_2 0 0
+V_b_tx_id_3 a_b_tx_id_3 0 0
+V_b_tx_id_4 a_b_tx_id_4 0 0
+V_b_tx_id_5 a_b_tx_id_5 0 0
+V_b_tx_id_6 a_b_tx_id_6 0 0
+V_b_tx_id_7 a_b_tx_id_7 0 0
+V_b_tx_id_8 a_b_tx_id_8 0 0
+V_b_tx_id_9 a_b_tx_id_9 0 0
+V_b_tx_id_10 a_b_tx_id_10 0 0
+V_b_tx_data_0 a_b_tx_data_0 0 0
+V_b_tx_data_1 a_b_tx_data_1 0 0
+V_b_tx_data_2 a_b_tx_data_2 0 0
+V_b_tx_data_3 a_b_tx_data_3 0 0
+V_b_tx_data_4 a_b_tx_data_4 0 0
+V_b_tx_data_5 a_b_tx_data_5 0 0
+V_b_tx_data_6 a_b_tx_data_6 0 0
+V_b_tx_data_7 a_b_tx_data_7 0 0
+V_b_tx_data_8 a_b_tx_data_8 0 0
+V_b_tx_data_9 a_b_tx_data_9 0 0
+V_b_tx_data_10 a_b_tx_data_10 0 0
+V_b_tx_data_11 a_b_tx_data_11 0 0
+V_b_tx_data_12 a_b_tx_data_12 0 0
+V_b_tx_data_13 a_b_tx_data_13 0 0
+V_b_tx_data_14 a_b_tx_data_14 0 0
+V_b_tx_data_15 a_b_tx_data_15 0 0
+A_ADC [a_a_clk a_a_rst_n a_a_bit_tick a_a_tx_valid a_a_tx_id_0 a_a_tx_id_1 a_a_tx_id_2 a_a_tx_id_3 a_a_tx_id_4 a_a_tx_id_5 a_a_tx_id_6 a_a_tx_id_7 a_a_tx_id_8 a_a_tx_id_9 a_a_tx_id_10 a_a_tx_data_0 a_a_tx_data_1 a_a_tx_data_2 a_a_tx_data_3 a_a_tx_data_4 a_a_tx_data_5 a_a_tx_data_6 a_a_tx_data_7 a_a_tx_data_8 a_a_tx_data_9 a_a_tx_data_10 a_a_tx_data_11 a_a_tx_data_12 a_a_tx_data_13 a_a_tx_data_14 a_a_tx_data_15 a_b_clk a_b_rst_n a_b_bit_tick a_b_tx_valid a_b_tx_id_0 a_b_tx_id_1 a_b_tx_id_2 a_b_tx_id_3 a_b_tx_id_4 a_b_tx_id_5 a_b_tx_id_6 a_b_tx_id_7 a_b_tx_id_8 a_b_tx_id_9 a_b_tx_id_10 a_b_tx_data_0 a_b_tx_data_1 a_b_tx_data_2 a_b_tx_data_3 a_b_tx_data_4 a_b_tx_data_5 a_b_tx_data_6 a_b_tx_data_7 a_b_tx_data_8 a_b_tx_data_9 a_b_tx_data_10 a_b_tx_data_11 a_b_tx_data_12 a_b_tx_data_13 a_b_tx_data_14 a_b_tx_data_15] [a_clk a_rst_n a_bit_tick a_tx_valid a_tx_id_0 a_tx_id_1 a_tx_id_2 a_tx_id_3 a_tx_id_4 a_tx_id_5 a_tx_id_6 a_tx_id_7 a_tx_id_8 a_tx_id_9 a_tx_id_10 a_tx_data_0 a_tx_data_1 a_tx_data_2 a_tx_data_3 a_tx_data_4 a_tx_data_5 a_tx_data_6 a_tx_data_7 a_tx_data_8 a_tx_data_9 a_tx_data_10 a_tx_data_11 a_tx_data_12 a_tx_data_13 a_tx_data_14 a_tx_data_15 b_clk b_rst_n b_bit_tick b_tx_valid b_tx_id_0 b_tx_id_1 b_tx_id_2 b_tx_id_3 b_tx_id_4 b_tx_id_5 b_tx_id_6 b_tx_id_7 b_tx_id_8 b_tx_id_9 b_tx_id_10 b_tx_data_0 b_tx_data_1 b_tx_data_2 b_tx_data_3 b_tx_data_4 b_tx_data_5 b_tx_data_6 b_tx_data_7 b_tx_data_8 b_tx_data_9 b_tx_data_10 b_tx_data_11 b_tx_data_12 b_tx_data_13 b_tx_data_14 b_tx_data_15] adc_model
+.model adc_model adc_bridge (in_low=0.2 in_high=0.8 rise_delay=1ps fall_delay=1ps)
+A_DUT_A [a_clk] [a_rst_n] [a_bit_tick] [a_tx_valid] [a_tx_id_10 a_tx_id_9 a_tx_id_8 a_tx_id_7 a_tx_id_6 a_tx_id_5 a_tx_id_4 a_tx_id_3 a_tx_id_2 a_tx_id_1 a_tx_id_0] [a_tx_data_15 a_tx_data_14 a_tx_data_13 a_tx_data_12 a_tx_data_11 a_tx_data_10 a_tx_data_9 a_tx_data_8 a_tx_data_7 a_tx_data_6 a_tx_data_5 a_tx_data_4 a_tx_data_3 a_tx_data_2 a_tx_data_1 a_tx_data_0] [can_bus] [a_tx_ready] [a_can_tx] [a_tx_done] [a_tx_ack_error] [a_tx_arbitration_lost] [a_tx_error] [a_rx_valid] [a_rx_id_10 a_rx_id_9 a_rx_id_8 a_rx_id_7 a_rx_id_6 a_rx_id_5 a_rx_id_4 a_rx_id_3 a_rx_id_2 a_rx_id_1 a_rx_id_0] [a_rx_dlc_3 a_rx_dlc_2 a_rx_dlc_1 a_rx_dlc_0] [a_rx_data_15 a_rx_data_14 a_rx_data_13 a_rx_data_12 a_rx_data_11 a_rx_data_10 a_rx_data_9 a_rx_data_8 a_rx_data_7 a_rx_data_6 a_rx_data_5 a_rx_data_4 a_rx_data_3 a_rx_data_2 a_rx_data_1 a_rx_data_0] [a_rx_error] [a_tx_busy] canA_model
+.model canA_model canctrl3240 (rise_delay=1ps fall_delay=1ps input_load=1e-12 instance_id=1)
+A_DUT_B [b_clk] [b_rst_n] [b_bit_tick] [b_tx_valid] [b_tx_id_10 b_tx_id_9 b_tx_id_8 b_tx_id_7 b_tx_id_6 b_tx_id_5 b_tx_id_4 b_tx_id_3 b_tx_id_2 b_tx_id_1 b_tx_id_0] [b_tx_data_15 b_tx_data_14 b_tx_data_13 b_tx_data_12 b_tx_data_11 b_tx_data_10 b_tx_data_9 b_tx_data_8 b_tx_data_7 b_tx_data_6 b_tx_data_5 b_tx_data_4 b_tx_data_3 b_tx_data_2 b_tx_data_1 b_tx_data_0] [can_bus] [b_tx_ready] [b_can_tx] [b_tx_done] [b_tx_ack_error] [b_tx_arbitration_lost] [b_tx_error] [b_rx_valid] [b_rx_id_10 b_rx_id_9 b_rx_id_8 b_rx_id_7 b_rx_id_6 b_rx_id_5 b_rx_id_4 b_rx_id_3 b_rx_id_2 b_rx_id_1 b_rx_id_0] [b_rx_dlc_3 b_rx_dlc_2 b_rx_dlc_1 b_rx_dlc_0] [b_rx_data_15 b_rx_data_14 b_rx_data_13 b_rx_data_12 b_rx_data_11 b_rx_data_10 b_rx_data_9 b_rx_data_8 b_rx_data_7 b_rx_data_6 b_rx_data_5 b_rx_data_4 b_rx_data_3 b_rx_data_2 b_rx_data_1 b_rx_data_0] [b_rx_error] [b_tx_busy] canB_model
+.model canB_model canctrl3240 (rise_delay=1ps fall_delay=1ps input_load=1e-12 instance_id=2)
+A_BUS [a_can_tx b_can_tx] can_bus bus_model
+.model bus_model d_and (rise_delay=1ps fall_delay=1ps input_load=1e-12)
+A_DAC [a_tx_done a_tx_ack_error a_tx_arbitration_lost a_tx_error b_rx_valid b_rx_id_0 b_rx_id_1 b_rx_id_2 b_rx_id_3 b_rx_id_4 b_rx_id_5 b_rx_id_6 b_rx_id_7 b_rx_id_8 b_rx_id_9 b_rx_id_10 b_rx_dlc_0 b_rx_dlc_1 b_rx_dlc_2 b_rx_dlc_3 b_rx_data_0 b_rx_data_1 b_rx_data_2 b_rx_data_3 b_rx_data_4 b_rx_data_5 b_rx_data_6 b_rx_data_7 b_rx_data_8 b_rx_data_9 b_rx_data_10 b_rx_data_11 b_rx_data_12 b_rx_data_13 b_rx_data_14 b_rx_data_15 b_rx_error a_can_tx b_can_tx can_bus] [aout_a_tx_done aout_a_tx_ack_error aout_a_tx_arbitration_lost aout_a_tx_error aout_b_rx_valid aout_b_rx_id_0 aout_b_rx_id_1 aout_b_rx_id_2 aout_b_rx_id_3 aout_b_rx_id_4 aout_b_rx_id_5 aout_b_rx_id_6 aout_b_rx_id_7 aout_b_rx_id_8 aout_b_rx_id_9 aout_b_rx_id_10 aout_b_rx_dlc_0 aout_b_rx_dlc_1 aout_b_rx_dlc_2 aout_b_rx_dlc_3 aout_b_rx_data_0 aout_b_rx_data_1 aout_b_rx_data_2 aout_b_rx_data_3 aout_b_rx_data_4 aout_b_rx_data_5 aout_b_rx_data_6 aout_b_rx_data_7 aout_b_rx_data_8 aout_b_rx_data_9 aout_b_rx_data_10 aout_b_rx_data_11 aout_b_rx_data_12 aout_b_rx_data_13 aout_b_rx_data_14 aout_b_rx_data_15 aout_b_rx_error aout_a_can_tx aout_b_can_tx aout_can_bus] dac_model
+.model dac_model dac_bridge (out_low=0 out_high=1 out_undef=0.5 input_load=1e-12 t_rise=1ps t_fall=1ps)
+.control
+set noaskquit
+tran 1ns 3000ns
+eprint can_bus a_tx_done a_tx_ack_error a_tx_arbitration_lost a_tx_error b_rx_valid b_rx_error > can2_controller_case3_ngveri_events.txt
+wrdata can2_controller_case3_ngveri_waveforms.dat v(aout_a_tx_done) v(aout_a_tx_ack_error) v(aout_a_tx_arbitration_lost) v(aout_a_tx_error) v(aout_b_rx_valid) v(aout_b_rx_id_0) v(aout_b_rx_id_1) v(aout_b_rx_id_2) v(aout_b_rx_id_3) v(aout_b_rx_id_4) v(aout_b_rx_id_5) v(aout_b_rx_id_6) v(aout_b_rx_id_7) v(aout_b_rx_id_8) v(aout_b_rx_id_9) v(aout_b_rx_id_10) v(aout_b_rx_dlc_0) v(aout_b_rx_dlc_1) v(aout_b_rx_dlc_2) v(aout_b_rx_dlc_3) v(aout_b_rx_data_0) v(aout_b_rx_data_1) v(aout_b_rx_data_2) v(aout_b_rx_data_3) v(aout_b_rx_data_4) v(aout_b_rx_data_5) v(aout_b_rx_data_6) v(aout_b_rx_data_7) v(aout_b_rx_data_8) v(aout_b_rx_data_9) v(aout_b_rx_data_10) v(aout_b_rx_data_11) v(aout_b_rx_data_12) v(aout_b_rx_data_13) v(aout_b_rx_data_14) v(aout_b_rx_data_15) v(aout_b_rx_error) v(aout_a_can_tx) v(aout_b_can_tx) v(aout_can_bus)
+wrdata can2_controller_case3_ngveri_input_waveforms.dat v(a_a_clk) v(a_a_rst_n) v(a_a_bit_tick) v(a_a_tx_valid) v(a_a_tx_id_0) v(a_a_tx_id_1) v(a_a_tx_id_2) v(a_a_tx_id_3) v(a_a_tx_id_4) v(a_a_tx_id_5) v(a_a_tx_id_6) v(a_a_tx_id_7) v(a_a_tx_id_8) v(a_a_tx_id_9) v(a_a_tx_id_10) v(a_a_tx_data_0) v(a_a_tx_data_1) v(a_a_tx_data_2) v(a_a_tx_data_3) v(a_a_tx_data_4) v(a_a_tx_data_5) v(a_a_tx_data_6) v(a_a_tx_data_7) v(a_a_tx_data_8) v(a_a_tx_data_9) v(a_a_tx_data_10) v(a_a_tx_data_11) v(a_a_tx_data_12) v(a_a_tx_data_13) v(a_a_tx_data_14) v(a_a_tx_data_15) v(a_b_clk) v(a_b_rst_n) v(a_b_bit_tick) v(a_b_tx_valid) v(a_b_tx_id_0) v(a_b_tx_id_1) v(a_b_tx_id_2) v(a_b_tx_id_3) v(a_b_tx_id_4) v(a_b_tx_id_5) v(a_b_tx_id_6) v(a_b_tx_id_7) v(a_b_tx_id_8) v(a_b_tx_id_9) v(a_b_tx_id_10) v(a_b_tx_data_0) v(a_b_tx_data_1) v(a_b_tx_data_2) v(a_b_tx_data_3) v(a_b_tx_data_4) v(a_b_tx_data_5) v(a_b_tx_data_6) v(a_b_tx_data_7) v(a_b_tx_data_8) v(a_b_tx_data_9) v(a_b_tx_data_10) v(a_b_tx_data_11) v(a_b_tx_data_12) v(a_b_tx_data_13) v(a_b_tx_data_14) v(a_b_tx_data_15) v(aout_can_bus)
+.endc
+.print tran v(aout_a_tx_done)
+.end
