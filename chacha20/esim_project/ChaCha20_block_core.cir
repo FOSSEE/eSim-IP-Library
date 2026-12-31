@@ -1,0 +1,58 @@
+* ChaCha20_block_core (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero zero net__u1_start0 zero zero zero zero net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u1_rd_data7 net__u1_rd_data6 net__u1_rd_data5 net__u1_rd_data4 net__u1_rd_data3 net__u1_rd_data2 net__u1_rd_data1 net__u1_rd_data0 net__u1_busy0 net__u1_done0 chacha20_core
+u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+u3 net__u3_in1 net__u1_rst0 adc_bridge_1
+u4 net__u4_in1 net__u1_start0 adc_bridge_1
+u5 0 zero adc_bridge_1
+u6 net__u1_rd_data6 net__u6_out1 dac_bridge_1
+u7 net__u1_rd_data5 net__u7_out1 dac_bridge_1
+u8 net__u1_rd_data4 net__u8_out1 dac_bridge_1
+u9 net__u1_rd_data3 net__u9_out1 dac_bridge_1
+u10 net__u1_rd_data2 net__u10_out1 dac_bridge_1
+u11 net__u1_rd_data1 net__u11_out1 dac_bridge_1
+u12 net__u1_rd_data7 net__u12_out1 dac_bridge_1
+u13 net__u1_rd_data0 net__u13_out1 dac_bridge_1
+u14 net__u1_busy0 net__u14_out1 dac_bridge_1
+u15 net__u1_done0 net__u15_out1 dac_bridge_1
+u16 net__u12_out1 plot_v1
+u17 net__u6_out1 plot_v1
+u18 net__u7_out1 plot_v1
+u19 net__u8_out1 plot_v1
+u20 net__u9_out1 plot_v1
+u21 net__u14_out1 plot_v1
+u22 net__u10_out1 plot_v1
+u23 net__u15_out1 plot_v1
+u24 net__u11_out1 plot_v1
+u25 net__u13_out1 plot_v1
+u26 net__u1_rd_data31 net__u1_rd_data30 net__u1_rd_data29 net__u1_rd_data28 net__u1_rd_data27 net__u1_rd_data26 net__u1_rd_data25 net__u1_rd_data24 net__u26_out1 net__u26_out2 net__u26_out3 net__u26_out4 net__u26_out5 net__u26_out6 net__u26_out7 net__u26_out8 dac_bridge_8
+u27 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u27_out1 net__u27_out2 net__u27_out3 net__u27_out4 net__u27_out5 net__u27_out6 net__u27_out7 net__u27_out8 dac_bridge_8
+u28 net__u29_out1 plot_v1
+u29 net__u1_rd_data23 net__u1_rd_data22 net__u1_rd_data21 net__u1_rd_data20 net__u1_rd_data19 net__u1_rd_data18 net__u1_rd_data17 net__u1_rd_data16 net__u29_out1 net__u29_out2 net__u29_out3 net__u29_out4 net__u29_out5 net__u29_out6 net__u29_out7 net__u29_out8 dac_bridge_8
+u30 net__u29_out2 plot_v1
+u31 net__u29_out3 plot_v1
+u32 net__u29_out4 plot_v1
+u33 net__u29_out5 plot_v1
+u34 net__u29_out6 plot_v1
+u35 net__u29_out7 plot_v1
+u36 net__u26_out1 plot_v1
+u37 net__u26_out2 plot_v1
+u38 net__u26_out3 plot_v1
+u39 net__u26_out4 plot_v1
+u40 net__u26_out5 plot_v1
+u41 net__u26_out6 plot_v1
+u42 net__u26_out7 plot_v1
+u43 net__u29_out8 plot_v1
+u44 net__u27_out1 plot_v1
+u45 net__u27_out2 plot_v1
+u46 net__u27_out3 plot_v1
+u47 net__u27_out4 plot_v1
+u48 net__u26_out8 plot_v1
+u49 net__u27_out5 plot_v1
+u50 net__u27_out6 plot_v1
+u51 net__u27_out7 plot_v1
+u52 net__u27_out8 plot_v1
+v1 net__u3_in1 0 pulse
+v2 net__u2_in1 0 pulse
+v3 net__u4_in1 0 pulse
+.end

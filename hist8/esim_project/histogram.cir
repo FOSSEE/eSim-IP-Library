@@ -1,0 +1,34 @@
+* histogram (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst_n0 net__u1_clear0 net__u1_data_valid0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 net__u1_rd_addr2 net__u1_rd_addr1 net__u1_rd_addr0 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u1_rd_data7 net__u1_rd_data6 net__u1_rd_data5 net__u1_rd_data4 net__u1_rd_data3 net__u1_rd_data2 net__u1_rd_data1 net__u1_rd_data0 histogram_top
+u2 net__u2_in1 net__u2_in2 0 net__u2_in4 net__u1_clk0 net__u1_rst_n0 net__u1_clear0 net__u1_data_valid0 adc_bridge_4
+u3 net__u3_in1 net__u3_in2 net__u3_in3 0 0 0 0 0 net__u1_data_in7 net__u1_data_in6 net__u1_data_in5 net__u1_data_in4 net__u1_data_in3 net__u1_data_in2 net__u1_data_in1 net__u1_data_in0 adc_bridge_8
+u4 net__u4_in1 net__u4_in2 net__u4_in3 net__u1_rd_addr2 net__u1_rd_addr1 net__u1_rd_addr0 adc_bridge_3
+u5 net__u1_rd_data15 net__u1_rd_data14 net__u1_rd_data13 net__u1_rd_data12 net__u1_rd_data11 net__u1_rd_data10 net__u1_rd_data9 net__u1_rd_data8 net__u5_out1 net__u5_out2 net__u5_out3 net__u5_out4 net__u5_out5 net__u5_out6 net__u5_out7 net__u5_out8 dac_bridge_8
+u6 net__u1_rd_data7 net__u1_rd_data6 net__u1_rd_data5 net__u1_rd_data4 net__u1_rd_data3 net__u1_rd_data2 net__u1_rd_data1 net__u1_rd_data0 net__u6_out1 net__u6_out2 net__u6_out3 net__u6_out4 net__u6_out5 net__u6_out6 net__u6_out7 net__u6_out8 dac_bridge_8
+u7 net__u5_out1 plot_v1
+u8 net__u5_out2 plot_v1
+u9 net__u5_out3 plot_v1
+u10 net__u5_out4 plot_v1
+u11 net__u5_out5 plot_v1
+u12 net__u5_out6 plot_v1
+u13 net__u5_out7 plot_v1
+u14 net__u5_out8 plot_v1
+u15 net__u6_out1 plot_v1
+u16 net__u6_out2 plot_v1
+u17 net__u6_out3 plot_v1
+u18 net__u6_out4 plot_v1
+u19 net__u6_out5 plot_v1
+u20 net__u6_out6 plot_v1
+u21 net__u6_out7 plot_v1
+u22 net__u6_out8 plot_v1
+v1 net__u2_in1 0 pulse
+v2 net__u2_in2 0 pulse
+v3 net__u2_in4 0 5V
+v4 net__u4_in1 0 pulse
+v5 net__u4_in2 0 pulse
+v6 net__u4_in3 0 pulse
+v7 net__u3_in3 0 pulse
+v8 net__u3_in2 0 pulse
+v9 net__u3_in1 0 pulse
+.end

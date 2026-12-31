@@ -1,0 +1,58 @@
+* IRNEC_Protocol_Controller (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_start0 net__u1_repeat_req0 zero zero zero zero zero zero zero zero zero one zero zero zero one zero one net__u1_ir_out0 net__u1_tx_busy0 net__u1_tx_done0 net__u1_rx_addr7 net__u1_rx_addr6 net__u1_rx_addr5 net__u1_rx_addr4 net__u1_rx_addr3 net__u1_rx_addr2 net__u1_rx_addr1 net__u1_rx_addr0 net__u1_rx_cmd7 net__u1_rx_cmd6 net__u1_rx_cmd5 net__u1_rx_cmd4 net__u1_rx_cmd3 net__u1_rx_cmd2 net__u1_rx_cmd1 net__u1_rx_cmd0 net__u1_rx_cmd0 net__u1_rx_repeat0 net__u1_rx_error0 nec_ir_top
+u2 net__u2_in1 net__u1_clk0 adc_bridge_1
+u3 net__u3_in1 net__u1_rst0 adc_bridge_1
+u4 net__u4_in1 net__u1_start0 adc_bridge_1
+u5 0 net__u1_repeat_req0 adc_bridge_1
+u6 0 zero adc_bridge_1
+u7 net__u7_in1 one adc_bridge_1
+u8 net__u1_ir_out0 ir_out_a dac_bridge_1
+u9 ir_out_a plot_v1
+u10 net__u1_tx_busy0 tx_busy_a dac_bridge_1
+u11 tx_busy_a plot_v1
+u12 net__u1_tx_done0 tx_done_a dac_bridge_1
+u13 net__u1_rx_cmd0 rx_valid_a dac_bridge_1
+u14 tx_done_a plot_v1
+u15 net__u1_rx_repeat0 rx_return_a dac_bridge_1
+u16 net__u1_rx_error0 rx_error_a dac_bridge_1
+u17 rx_valid_a plot_v1
+u18 rx_return_a plot_v1
+u19 rx_error_a plot_v1
+u20 net__u1_rx_addr7 rx_addr_7_a dac_bridge_1
+u21 net__u1_rx_addr6 rx_addr_6_a dac_bridge_1
+u22 net__u1_rx_addr5 rx_addr_5_a dac_bridge_1
+u23 rx_addr_7_a plot_v1
+u24 rx_addr_6_a plot_v1
+u25 rx_addr_5_a plot_v1
+u26 net__u1_rx_addr4 rx_addr_4_a dac_bridge_1
+u27 net__u1_rx_addr3 rx_addr_3_a dac_bridge_1
+u28 net__u1_rx_addr2 rx_addr_2_a dac_bridge_1
+u29 rx_addr_4_a plot_v1
+u30 rx_addr_3_a plot_v1
+u31 rx_addr_2_a plot_v1
+u32 net__u1_rx_cmd6 rx_cmd_6_a dac_bridge_1
+u33 net__u1_rx_cmd5 rx_cmd_5_a dac_bridge_1
+u34 net__u1_rx_cmd4 rx_cmd_4_a dac_bridge_1
+u35 rx_cmd_5_a plot_v1
+u36 rx_cmd_4_a plot_v1
+u37 net__u1_rx_cmd3 rx_cmd_3_a dac_bridge_1
+u38 net__u1_rx_cmd2 rx_cmd_2_a dac_bridge_1
+u39 net__u1_rx_cmd1 rx_cmd_1_a dac_bridge_1
+u40 rx_cmd_2_a plot_v1
+u41 rx_cmd_1_a plot_v1
+u42 net__u1_rx_addr1 rx_addr_1_a dac_bridge_1
+u43 net__u1_rx_addr0 rx_addr_0_a dac_bridge_1
+u44 net__u1_rx_cmd7 rx_cmd_7_a dac_bridge_1
+u45 rx_addr_0_a plot_v1
+u46 rx_cmd_7_a plot_v1
+u47 rx_addr_1_a plot_v1
+u48 rx_cmd_6_a plot_v1
+u49 rx_cmd_3_a plot_v1
+u50 net__u1_rx_cmd0 rx_cmd_0_a dac_bridge_1
+u51 rx_cmd_0_a plot_v1
+v1 net__u2_in1 0 pulse
+v2 net__u3_in1 0 pulse
+v3 net__u4_in1 0 pulse
+v4 net__u7_in1 0 DC
+.end
