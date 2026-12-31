@@ -1,0 +1,84 @@
+* eSim Mixed-Signal Project: 08_Prog_PWM_Meas (Analog Front-End + Programmable PWM Measurement IP)
+* Clock = 50 MHz (20ns), Prescaler = /1, Window = [10..55] cycles (200ns..1100ns)
+
+.model adc_b adc_bridge(in_low=0.85 in_high=0.95 rise_delay=0.5n fall_delay=0.5n)
+.model dac_b dac_bridge(out_low=0.0 out_high=1.8 out_undef=0.9 input_load=1e-12 t_rise=0.5n t_fall=0.5n)
+.model u_pwm d_cosim simulation="ivlng" lib_args=["libvvp", "ivlng"] sim_args=["prog_pwm_meas"]
+
+Vclk clk 0 PULSE(0 1.8 5n 0.5n 0.5n 9.5n 20n)
+Vrst rst 0 PULSE(1.8 0 45n 0.5n 0.5n 20u 40u)
+
+* Polarity = active-high (0), Prescaler = /1 (00)
+Vpol pol_sel 0 DC 0.0
+Vp1  p1      0 DC 0.0
+Vp0  p0      0 DC 0.0
+
+* min_thresh = 10 (0000_1010 = 200ns)
+Vm7 mn7 0 DC 0.0
+Vm6 mn6 0 DC 0.0
+Vm5 mn5 0 DC 0.0
+Vm4 mn4 0 DC 0.0
+Vm3 mn3 0 DC 1.8
+Vm2 mn2 0 DC 0.0
+Vm1 mn1 0 DC 1.8
+Vm0 mn0 0 DC 0.0
+
+* max_thresh = 55 (0011_0111 = 1100ns)
+Vx7 mx7 0 DC 0.0
+Vx6 mx6 0 DC 0.0
+Vx5 mx5 0 DC 1.8
+Vx4 mx4 0 DC 1.8
+Vx3 mx3 0 DC 0.0
+Vx2 mx2 0 DC 1.8
+Vx1 mx1 0 DC 1.8
+Vx0 mx0 0 DC 1.8
+
+* Analog Input Pulse Train (with noise + 30ns glitch + narrow + valid + wide pulses)
+Vin vin_analog 0 PWL(
++ 0      0.0
++ 0.20u  0.0  0.21u  1.75  0.61u  1.75  0.62u  0.0
++ 0.90u  0.0  0.905u 1.65  0.935u 1.65  0.94u  0.0
++ 1.20u  0.0  1.21u  1.75  1.33u  1.75  1.34u  0.0
++ 1.65u  0.0  1.66u  1.75  2.56u  1.75  2.57u  0.0
++ 2.90u  0.0  2.91u  1.75  4.27u  1.75  4.28u  0.0
++ 4.65u  0.0  4.66u  1.75  5.30u  1.75  5.31u  0.0
++ 5.80u  0.0 )
+
+* Analog Comparator Front-End (threshold = 0.9V)
+B_cmp pwm_in 0 V = 0.9 * (1.0 + tanh(200.0 * (V(vin_analog) - 0.9)))
+
+a_adc [clk rst pwm_in pol_sel p1 p0
++      mn7 mn6 mn5 mn4 mn3 mn2 mn1 mn0
++      mx7 mx6 mx5 mx4 mx3 mx2 mx1 mx0]
++     [d_clk d_rst d_pwm d_pol d_p1 d_p0
++      d_mn7 d_mn6 d_mn5 d_mn4 d_mn3 d_mn2 d_mn1 d_mn0
++      d_mx7 d_mx6 d_mx5 d_mx4 d_mx3 d_mx2 d_mx1 d_mx0] adc_b
+a_dut [d_clk d_rst d_pwm d_pol d_p1 d_p0
++      d_mn7 d_mn6 d_mn5 d_mn4 d_mn3 d_mn2 d_mn1 d_mn0
++      d_mx7 d_mx6 d_mx5 d_mx4 d_mx3 d_mx2 d_mx1 d_mx0]
++     [d_pf d_ms d_w7 d_w6 d_w5 d_w4 d_w3 d_w2 d_w1 d_w0
++      d_mv d_gj d_ra] null u_pwm
+a_dac [d_pf d_ms d_w7 d_w6 d_w5 d_w4 d_w3 d_w2 d_w1 d_w0
++      d_mv d_gj d_ra]
++     [pwm_filt measuring w7 w6 w5 w4 w3 w2 w1 w0
++      meas_valid glitch_rej range_alarm] dac_b
+
+B_pw pw_v 0 V = (128*V(w7)+64*V(w6)+32*V(w5)+16*V(w4)+8*V(w3)+4*V(w2)+2*V(w1)+V(w0)) / 1.8
+
+.control
+set width=1000
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 2n 5.8u
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+write 08_Prog_PWM_Meas.raw
+wrdata sim_out.dat v(vin_analog) v(pwm_in) v(pwm_filt) v(measuring) v(pw_v) v(meas_valid) v(glitch_rej) v(range_alarm)
+if $?batchmode = 0
+  plot v(vin_analog) v(pwm_in) v(pwm_filt) v(measuring) v(pw_v) v(meas_valid) v(glitch_rej) v(range_alarm)
+end
+.endc
+.end
