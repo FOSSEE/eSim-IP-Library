@@ -1,0 +1,27 @@
+Icarus Verilog found. Tools ready.
+Loaded design: toa_unit.v
+
+─── Check Syntax · 22:25:21 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 22:25:24 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile tb_toa_unit.vcd opened for output.
+--- TC1: Normal Echo Arrival (Expected TOA ~ 45) ---
+T=535000 | TC1 Result: valid=1 err=0 armed=0 toa_counts=45 peak=600
+--- TC2: Early Clutter Blanked (Expected valid=0) ---
+T=805000 | TC2 Result: valid=0 err=0 armed=1 toa_counts=25 peak=900
+--- TC3: Below-Threshold Noise (Expected valid=0) ---
+T=1315000 | TC3 Result: valid=0 err=0 armed=1 toa_counts=49 peak=180
+--- TC4: Far Target Echo (Expected TOA ~ 120) ---
+T=2555000 | TC4 Result: valid=1 err=0 armed=0 toa_counts=120 peak=520
+--- TC5: Range Window Timeout (Expected timeout_err=1) ---
+T=3215000 | TC5 Result: valid=0 err=1 armed=0 toa_counts=60 peak=40
+--- TC6: Mid-Window Reset Check ---
+T=3445000 | TC6 After Reset: valid=0 err=0 armed=0 toa_counts=0 peak=0
+=== ALL TOA TEST CASES COMPLETED ===
+tb_design.v:145: $finish called at 3445000 (1ps)
+Read waveform from tb_toa_unit.vcd.
+Waveform ready — 25 signal(s), 690 sample(s).

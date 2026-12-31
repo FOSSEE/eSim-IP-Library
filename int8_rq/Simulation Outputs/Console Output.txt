@@ -1,0 +1,29 @@
+Icarus Verilog found. Tools ready.
+Loaded design: int8_rq_unit.v
+
+─── Check Syntax · 15:55:34 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 15:55:37 ────────────────────────────────────────
+note: no $dumpvars in the testbench — capturing all signals.
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile sim_out.vcd opened for output.
+Time=0 Input=          0 Scale=   1 Shift= 0 Output=   x Valid=x
+Time=5000 Input=          0 Scale=   1 Shift= 0 Output=   0 Valid=0
+Time=20000 Input=          0 Scale=   2 Shift= 1 Output=   0 Valid=0
+Time=25000 Input=          0 Scale=   2 Shift= 1 Output=   0 Valid=1
+Time=30000 Input=         50 Scale=   2 Shift= 1 Output=   0 Valid=1
+Time=35000 Input=         50 Scale=   2 Shift= 1 Output=  50 Valid=1
+Time=40000 Input=        -50 Scale=   2 Shift= 1 Output=  50 Valid=1
+Time=45000 Input=        -50 Scale=   2 Shift= 1 Output= -50 Valid=1
+Time=50000 Input=        200 Scale=   2 Shift= 0 Output= -50 Valid=1
+Time=55000 Input=        200 Scale=   2 Shift= 0 Output= 127 Valid=1
+Time=60000 Input=       -200 Scale=   2 Shift= 0 Output= 127 Valid=1
+Time=65000 Input=       -200 Scale=   2 Shift= 0 Output=-128 Valid=1
+Time=70000 Input=          7 Scale=   1 Shift= 1 Output=-128 Valid=1
+Time=75000 Input=          7 Scale=   1 Shift= 1 Output=   4 Valid=1
+Time=85000 Input=          7 Scale=   1 Shift= 1 Output=   4 Valid=0
+tb_design.v:81: $finish called at 110000 (1ps)
+Waveform ready — 15 signal(s), 23 sample(s).

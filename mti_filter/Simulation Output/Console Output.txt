@@ -1,0 +1,105 @@
+Icarus Verilog found. Tools ready.
+Loaded design: mti_filter.v
+
+─── Check Syntax · 20:13:31 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 20:13:36 ────────────────────────────────────────
+note: no $dumpvars in the testbench — capturing all signals.
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile sim_out.vcd opened for output.
+PASS: Input=100 Output=100 Expected=100
+PASS: Input=100 Output=0 Expected=0
+PASS: Input=120 Output=20 Expected=20
+PASS: Input=80 Output=-40 Expected=-40
+PASS: Input=80 Output=0 Expected=0
+PASS: Input=0 Output=-80 Expected=-80
+PASS: Input=-50 Output=-50 Expected=-50
+PASS: Input=-50 Output=0 Expected=0
+PASS: Input=50 Output=100 Expected=100
+PASS: Input=0 Output=-50 Expected=-50
+PASS: Filter disabled correctly
+PASS: Invalid input ignored
+--------------------------------
+MTI FILTER SIMULATION SUMMARY
+Total Passed = 12
+Total Failed = 0
+--------------------------------
+MTI FILTER TEST PASSED
+tb_design.v:180: $finish called at 136000 (1ps)
+Waveform ready — 14 signal(s), 40 sample(s).
+
+─── Check Syntax · 20:25:50 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 20:25:53 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile mti_filter.vcd opened for output.
+PASS: Input=100 Output=100 Expected=100
+PASS: Input=100 Output=0 Expected=0
+PASS: Input=120 Output=20 Expected=20
+PASS: Input=80 Output=-40 Expected=-40
+PASS: Input=80 Output=0 Expected=0
+PASS: Input=0 Output=-80 Expected=-80
+PASS: Input=-50 Output=-50 Expected=-50
+PASS: Input=-50 Output=0 Expected=0
+PASS: Input=50 Output=100 Expected=100
+PASS: Input=0 Output=-50 Expected=-50
+PASS: Input=-32768 Output=-32768 Expected=-32768
+PASS: Input=32767 Output=65535 Expected=65535
+PASS: Input=-32768 Output=-65535 Expected=-65535
+PASS: Asynchronous reset verification
+FAIL: Input=123 Output=32891 Expected=123
+PASS: Enable disabled and state held
+PASS: Invalid input ignored
+--------------------------------
+MTI FILTER SIMULATION SUMMARY
+Total Passed = 16
+Total Failed = 1
+--------------------------------
+MTI FILTER TEST FAILED
+tb_design.v:270: $finish called at 196000 (1ps)
+Read waveform from mti_filter.vcd.
+Waveform ready — 17 signal(s), 57 sample(s).
+
+─── Check Syntax · 23:20:15 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 23:20:23 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile mti_filter.vcd opened for output.
+PASS: Input=100 Output=100 Expected=100
+PASS: Input=100 Output=0 Expected=0
+PASS: Input=120 Output=20 Expected=20
+PASS: Input=80 Output=-40 Expected=-40
+PASS: Input=80 Output=0 Expected=0
+PASS: Input=0 Output=-80 Expected=-80
+PASS: Input=-50 Output=-50 Expected=-50
+PASS: Input=-50 Output=0 Expected=0
+PASS: Input=50 Output=100 Expected=100
+PASS: Input=0 Output=-50 Expected=-50
+PASS: Input=-32768 Output=-32768 Expected=-32768
+PASS: Input=32767 Output=65535 Expected=65535
+PASS: Input=-32768 Output=-65535 Expected=-65535
+PASS: Asynchronous reset verification
+PASS: Reset release and idle verification
+PASS: First sample after reset
+PASS: Enable disabled verification
+PASS: Invalid input verification
+
+================================
+MTI FILTER SIMULATION SUMMARY
+Total Tests = 17
+Passed = 17
+Failed = 0
+================================
+MTI FILTER TEST PASSED
+tb_design.v:343: $finish called at 216000 (1ps)
+Read waveform from mti_filter.vcd.
+Waveform ready — 17 signal(s), 61 sample(s).

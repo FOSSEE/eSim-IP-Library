@@ -1,0 +1,18 @@
+Icarus Verilog found. Tools ready.
+Loaded design: pwd_builder.v
+
+─── Check Syntax · 01:17:22 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 01:17:26 ────────────────────────────────────────
+note: no $dumpvars in the testbench — capturing all signals.
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile sim_out.vcd opened for output.
+TEST 1 PASSED
+TEST 2 PASSED
+TEST 3 PASSED
+ALL TESTS PASSED
+tb_design.v:140: $finish called at 60000 (1ps)
+Waveform ready — 15 signal(s), 13 sample(s).

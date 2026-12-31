@@ -1,0 +1,4 @@
+* MTI_Filter_IP (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 clk0 rst_n0 enable0 in_valid0 sample_in15 sample_in14 sample_in13 sample_in12 sample_in11 sample_in10 sample_in9 sample_in8 sample_in7 sample_in6 sample_in5 sample_in4 sample_in3 sample_in2 sample_in1 sample_in0 out_valid0 sample_out16 sample_out15 sample_out14 sample_out13 sample_out12 sample_out11 sample_out10 sample_out9 sample_out8 sample_out7 sample_out6 sample_out5 sample_out4 sample_out3 sample_out2 sample_out1 sample_out0 mti_filter
+.end

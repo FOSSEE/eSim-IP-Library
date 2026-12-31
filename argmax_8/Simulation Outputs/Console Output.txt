@@ -1,0 +1,18 @@
+Icarus Verilog found. Tools ready.
+Loaded design: argmax_ip.v
+
+─── Check Syntax · 15:54:36 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 15:54:41 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile argmax_8.vcd opened for output.
+Test 1: Max= 89 Index=3
+Test 2: Max= 99 Index=0
+Test 3: Max=250 Index=7
+Test 4: Max=100 Index=0
+tb_design.v:49: $finish called at 40 (1s)
+Read waveform from argmax_8.vcd.
+Waveform ready — 21 signal(s), 4 sample(s).

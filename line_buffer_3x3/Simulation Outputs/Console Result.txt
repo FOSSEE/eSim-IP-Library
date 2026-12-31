@@ -1,0 +1,112 @@
+Icarus Verilog found. Tools ready.
+Loaded design: line_buffer.v
+
+─── Check Syntax · 21:05:02 ────────────────────────────────────────
+Checking syntax...
+iverilog: C:\FOSSEE\eSim\library\bin\iverilog\bin\iverilog.exe
+Syntax OK (design and testbench).
+
+─── Simulate · 21:05:05 ────────────────────────────────────────
+Compiling 1 file(s) + testbench...
+VCD info: dumpfile line_buffer_3x3.vcd opened for output.
+--------------------------------
+ LINE BUFFER 3x3 TEST STARTED
+--------------------------------
+
+Window 1
+  0   1   2
+  8   9  10
+ 16  17  18
+
+Window 2
+  1   2   3
+  9  10  11
+ 17  18  19
+
+Window 3
+  2   3   4
+ 10  11  12
+ 18  19  20
+
+Window 4
+  3   4   5
+ 11  12  13
+ 19  20  21
+
+Window 5
+  4   5   6
+ 12  13  14
+ 20  21  22
+
+Window 6
+  5   6   7
+ 13  14  15
+ 21  22  23
+
+Window 7
+  8   9  10
+ 16  17  18
+ 24  25  26
+
+Window 8
+  9  10  11
+ 17  18  19
+ 25  26  27
+
+Window 9
+ 10  11  12
+ 18  19  20
+ 26  27  28
+
+Window 10
+ 11  12  13
+ 19  20  21
+ 27  28  29
+
+Window 11
+ 12  13  14
+ 20  21  22
+ 28  29  30
+
+Window 12
+ 13  14  15
+ 21  22  23
+ 29  30  31
+
+Window 13
+ 16  17  18
+ 24  25  26
+ 32  33  34
+
+Window 14
+ 17  18  19
+ 25  26  27
+ 33  34  35
+
+Window 15
+ 18  19  20
+ 26  27  28
+ 34  35  36
+
+Window 16
+ 19  20  21
+ 27  28  29
+ 35  36  37
+
+Window 17
+ 20  21  22
+ 28  29  30
+ 36  37  38
+
+Window 18
+ 21  22  23
+ 29  30  31
+ 37  38  39
+
+--------------------------------
+VALID WINDOWS = 18
+TEST PASSED
+--------------------------------
+tb_design.v:115: $finish called at 440000 (1ps)
+Read waveform from line_buffer_3x3.vcd.
+Waveform ready — 32 signal(s), 129 sample(s).
