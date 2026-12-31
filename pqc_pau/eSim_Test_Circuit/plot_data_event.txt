@@ -1,0 +1,46 @@
+
+**** Results Data ****
+
+Time or Step
+clk
+rst_n
+
+
+0.000000000e+00    0s    0s
+1.032000000e-09    Us    0s
+1.064000000e-09    1s    0s
+1.100300000e-09    1s    Us
+1.100700000e-09    1s    1s
+6.170000000e-09    Us    1s
+6.200000000e-09    0s    1s
+1.103000000e-08    Us    1s
+1.107000000e-08    1s    1s
+1.617000000e-08    Us    1s
+1.620000000e-08    0s    1s
+2.103000000e-08    Us    1s
+2.107000000e-08    1s    1s
+2.617000000e-08    Us    1s
+2.620000000e-08    0s    1s
+3.103000000e-08    Us    1s
+3.107000000e-08    1s    1s
+3.617000000e-08    Us    1s
+3.620000000e-08    0s    1s
+4.103000000e-08    Us    1s
+4.107000000e-08    1s    1s
+4.617000000e-08    Us    1s
+4.620000000e-08    0s    1s
+
+
+
+**** Messages ****
+
+
+**** Statistics ****
+
+Operating point analog/event alternations:  2
+Operating point load calls:                 66
+Operating point event passes:               4
+Transient analysis load calls:              3898
+Transient analysis timestep backups:        0
+
+

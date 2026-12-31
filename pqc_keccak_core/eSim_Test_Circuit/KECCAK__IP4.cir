@@ -1,0 +1,109 @@
+* KECCAK__IP4 (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 vclk vrst_n mode1 mode0 sq_words15 sq_words14 sq_words13 sq_words12 sq_words11 sq_words10 sq_words9 sq_words8 sq_words7 sq_words6 sq_words5 sq_words4 sq_words3 sq_words2 sq_words1 sq_words0 vstart in_valid0 in_byte7 in_byte6 in_byte5 in_byte4 in_byte3 in_byte2 in_byte1 in_byte0 in_last0 out_ready0 net__u1_in_ready0 net__u1_out_valid0 net__u1_out_word63 net__u1_out_word62 net__u1_out_word61 net__u1_out_word60 net__u1_out_word59 net__u1_out_word58 net__u1_out_word57 net__u1_out_word56 net__u1_out_word55 net__u1_out_word54 net__u1_out_word53 net__u1_out_word52 net__u1_out_word51 net__u1_out_word50 net__u1_out_word49 net__u1_out_word48 net__u1_out_word47 net__u1_out_word46 net__u1_out_word45 net__u1_out_word44 net__u1_out_word43 net__u1_out_word42 net__u1_out_word41 net__u1_out_word40 net__u1_out_word39 net__u1_out_word38 net__u1_out_word37 net__u1_out_word36 net__u1_out_word35 net__u1_out_word34 net__u1_out_word33 net__u1_out_word32 net__u1_out_word31 net__u1_out_word30 net__u1_out_word29 net__u1_out_word28 net__u1_out_word27 net__u1_out_word26 net__u1_out_word25 net__u1_out_word24 net__u1_out_word23 net__u1_out_word22 net__u1_out_word21 net__u1_out_word20 net__u1_out_word19 net__u1_out_word18 net__u1_out_word17 net__u1_out_word16 net__u1_out_word15 net__u1_out_word14 net__u1_out_word13 net__u1_out_word12 net__u1_out_word11 net__u1_out_word10 net__u1_out_word9 net__u1_out_word8 net__u1_out_word7 net__u1_out_word6 net__u1_out_word5 net__u1_out_word4 net__u1_out_word3 net__u1_out_word2 net__u1_out_word1 net__u1_out_word0 net__u1_busy0 net__u1_done0 keccak_top
+u2 net__u2_in1 vclk adc_bridge_1
+u3 net__u3_in1 vrst_n adc_bridge_1
+u4 net__u4_in1 vstart adc_bridge_1
+u5 vclk plot_v1
+u6 vrst_n plot_v1
+u7 vstart plot_v1
+u8 net__u1_in_ready0 net__u1_out_valid0 net__u1_out_word63 net__u1_out_word62 net__u1_out_word61 net__u1_out_word60 net__u1_out_word59 net__u1_out_word58 in_ready0 out_valid0 out_word63 out_word62 out_word61 out_word60 out_word59 out_word58 dac_bridge_8
+u9 net__u1_out_word57 net__u1_out_word56 net__u1_out_word55 net__u1_out_word54 net__u1_out_word53 net__u1_out_word52 net__u1_out_word51 net__u1_out_word50 out_word57 out_word56 out_word55 out_word54 out_word53 out_word52 out_word51 out_word50 dac_bridge_8
+u10 net__u1_out_word49 net__u1_out_word48 net__u1_out_word47 net__u1_out_word46 net__u1_out_word45 net__u1_out_word44 net__u1_out_word43 net__u1_out_word42 out_word49 out_word48 out_word47 out_word46 out_word45 out_word44 out_word43 out_word42 dac_bridge_8
+u11 net__u1_out_word41 net__u1_out_word40 net__u1_out_word39 net__u1_out_word38 net__u1_out_word37 net__u1_out_word36 net__u1_out_word35 net__u1_out_word34 out_word41 out_word40 out_word39 out_word38 out_word37 out_word36 out_word35 out_word34 dac_bridge_8
+u12 net__u1_out_word33 net__u1_out_word32 net__u1_out_word31 net__u1_out_word30 net__u1_out_word29 net__u1_out_word28 net__u1_out_word27 net__u1_out_word26 out_word33 out_word32 out_word31 out_word30 out_word29 out_word28 out_word27 out_word26 dac_bridge_8
+u13 net__u1_out_word25 net__u1_out_word24 net__u1_out_word23 net__u1_out_word22 net__u1_out_word21 net__u1_out_word20 net__u1_out_word19 net__u1_out_word18 out_word25 out_word24 out_word23 out_word22 out_word21 out_word20 out_word19 out_word18 dac_bridge_8
+u14 net__u1_out_word17 net__u1_out_word16 net__u1_out_word15 net__u1_out_word14 net__u1_out_word13 net__u1_out_word12 net__u1_out_word11 net__u1_out_word10 out_word17 out_word16 out_word15 out_word14 out_word13 out_word12 out_word11 out_word10 dac_bridge_8
+u15 net__u1_out_word9 net__u1_out_word8 net__u1_out_word7 net__u1_out_word6 net__u1_out_word5 net__u1_out_word4 net__u1_out_word3 net__u1_out_word2 out_word9 out_word8 out_word7 out_word6 out_word5 out_word4 out_word3 out_word2 dac_bridge_8
+u16 net__u1_out_word1 net__u1_out_word0 net__u1_busy0 net__u1_done0 out_word1 out_word0 busy0 done0 dac_bridge_4
+u17 in_ready0 plot_v1
+u18 out_valid0 plot_v1
+u19 out_word63 plot_v1
+u20 out_word62 plot_v1
+u21 out_word61 plot_v1
+u22 out_word60 plot_v1
+u23 out_word59 plot_v1
+u24 out_word58 plot_v1
+u25 out_word57 plot_v1
+u26 out_word56 plot_v1
+u27 out_word55 plot_v1
+u28 out_word54 plot_v1
+u29 out_word53 plot_v1
+u30 out_word52 plot_v1
+u31 out_word51 plot_v1
+u32 out_word50 plot_v1
+u33 out_word49 plot_v1
+u34 out_word48 plot_v1
+u35 out_word47 plot_v1
+u36 out_word46 plot_v1
+u37 out_word45 plot_v1
+u38 out_word44 plot_v1
+u39 out_word43 plot_v1
+u40 out_word42 plot_v1
+u41 out_word41 plot_v1
+u42 out_word40 plot_v1
+u43 out_word39 plot_v1
+u44 out_word38 plot_v1
+u45 out_word37 plot_v1
+u46 out_word36 plot_v1
+u47 out_word35 plot_v1
+u48 out_word34 plot_v1
+u49 out_word33 plot_v1
+u50 out_word32 plot_v1
+u51 out_word31 plot_v1
+u52 out_word30 plot_v1
+u53 out_word29 plot_v1
+u54 out_word28 plot_v1
+u55 out_word27 plot_v1
+u56 out_word26 plot_v1
+u57 out_word25 plot_v1
+u58 out_word24 plot_v1
+u59 out_word23 plot_v1
+u60 out_word22 plot_v1
+u61 out_word21 plot_v1
+u62 out_word20 plot_v1
+u63 out_word19 plot_v1
+u64 out_word18 plot_v1
+u65 out_word17 plot_v1
+u66 out_word16 plot_v1
+u67 out_word15 plot_v1
+u68 out_word14 plot_v1
+u69 out_word13 plot_v1
+u70 out_word12 plot_v1
+u71 out_word11 plot_v1
+u72 out_word10 plot_v1
+u73 out_word9 plot_v1
+u74 out_word8 plot_v1
+u75 out_word7 plot_v1
+u76 out_word6 plot_v1
+u77 out_word5 plot_v1
+u78 out_word4 plot_v1
+u79 out_word3 plot_v1
+u80 out_word2 plot_v1
+u81 out_word1 plot_v1
+u82 out_word0 plot_v1
+u83 busy0 plot_v1
+u84 done0 plot_v1
+u85 net__u85_in1 net__u85_in1 mode1 mode0 adc_bridge_2
+u86 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 sq_words15 sq_words14 sq_words13 sq_words12 sq_words11 sq_words10 sq_words9 sq_words8 adc_bridge_8
+u87 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 net__u86_in1 sq_words7 sq_words6 sq_words5 sq_words4 sq_words3 sq_words2 sq_words1 sq_words0 adc_bridge_8
+u88 net__u88_in1 out_ready0 adc_bridge_1
+u89 net__u89_in1 in_valid0 adc_bridge_1
+u90 net__u90_in1 net__u90_in1 net__u90_in1 net__u90_in1 in_byte2 in_byte3 in_byte4 in_byte7 adc_bridge_4
+u91 net__u91_in1 net__u91_in1 in_byte5 in_byte6 adc_bridge_2
+u92 net__u92_in1 in_byte1 adc_bridge_1
+u93 net__u93_in1 in_byte0 adc_bridge_1
+u94 net__u94_in1 in_last0 adc_bridge_1
+v0 net__u90_in1 0 PWL(0 0)
+v1 net__u85_in1 0 0
+v2 net__u86_in1 0 0
+v3 net__u88_in1 0 5
+v4 net__u94_in1 0 pwl(0 0 84.5n 0 85n 5 94.5n 5 95n 0)
+v5 net__u91_in1 0 PWL(0 5)
+v6 net__u92_in1 0 PWL(0 0 74.5n 0 75n 5 94.5n 5 95n 0)
+v7 net__u93_in1 0 PWL(0 0 64.5n 0 65n 5 74.5n 5 75n 0 84.5n 0 85n 5 94.5n 5 95n 0)
+vclk1 net__u2_in1 0 PULSE(0 5.0 0 0.5n 0.5n 5.0n 10.0n)
+vin_valid1 net__u89_in1 0 PWL(0 0 64.5n 0 65n 5 94.5n 5 95n 0)
+vrst_n1 net__u3_in1 0 PWL(0 0 44.5n 0 45n 5)
+vstart1 net__u4_in1 0 PWL(0 0 54.5n 0 55n 5 64.5n 5 65n 0)
+.end

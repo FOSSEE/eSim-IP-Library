@@ -1,0 +1,39 @@
+* KYBER_NTTIP3 (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 vclk vrst_n vstart net__u1_mode1 net__u1_mode0 net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 net__u1_din3 net__u1_din2 net__u1_din1 net__u1_din0 net__u1_din_valid0 net__u1_din_valid0 net__u1_din_ready0 net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 net__u1_dout_valid0 net__u1_done0 kyber_ntt_top
+u2 0 0 net__u1_mode1 net__u1_mode0 adc_bridge_2
+u3 0 0 0 0 0 0 0 0 net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 adc_bridge_8
+u4 0 0 0 net__u1_din3 net__u1_din2 net__u1_din1 adc_bridge_3
+u5 net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 dout11 dout10 dout9 dout8 dout7 dout6 dout5 dout4 dac_bridge_8
+u6 net__u1_din_ready0 din_ready dac_bridge_1
+u7 net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 dout3 dout2 dout1 dout0 dac_bridge_4
+u8 net__u1_dout_valid0 net__u1_done0 dout_valid done dac_bridge_2
+u9 din_ready plot_v1
+u10 dout11 plot_v1
+u11 dout10 plot_v1
+u12 dout9 plot_v1
+u13 dout8 plot_v1
+u14 dout7 plot_v1
+u15 dout6 plot_v1
+u16 dout5 plot_v1
+u17 dout4 plot_v1
+u18 dout3 plot_v1
+u19 dout2 plot_v1
+u20 dout1 plot_v1
+u21 dout0 plot_v1
+u22 dout_valid plot_v1
+u23 done plot_v1
+u24 net__u24_in1 net__u1_din_valid0 adc_bridge_1
+u25 net__u25_in1 vclk adc_bridge_1
+u26 net__u26_in1 net__u1_din0 adc_bridge_1
+u27 vclk plot_v1
+u28 vrst_n plot_v1
+u29 vstart plot_v1
+u30 net__u30_in1 vrst_n adc_bridge_1
+u31 net__u31_in1 vstart adc_bridge_1
+v1 net__u26_in1 0 5
+v2 net__u24_in1 0 5
+vclk1 net__u25_in1 0 PULSE(0 5 0 1n 1n 9n 20n)
+vrst_n1 net__u30_in1 0 PULSE(0 5 100n 10n 10n 100u 200u)
+vstart1 net__u31_in1 0 PULSE(0 5 300n 1n 1n 20n 1m)
+.end

@@ -1,0 +1,110 @@
+* kyber_nttip3 (esim netlist via kicad-cli kicadxml)
+
+* u1 vclk vrst_n vstart net__u1_mode1 net__u1_mode0 net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 net__u1_din3 net__u1_din2 net__u1_din1 net__u1_din0 net__u1_din_valid0 net__u1_din_valid0 net__u1_din_ready0 net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 net__u1_dout_valid0 net__u1_done0 kyber_ntt_top
+* u2 0 0 net__u1_mode1 net__u1_mode0 adc_bridge_2
+* u3 0 0 0 0 0 0 0 0 net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 adc_bridge_8
+* u4 0 0 0 net__u1_din3 net__u1_din2 net__u1_din1 adc_bridge_3
+* u5 net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 dout11 dout10 dout9 dout8 dout7 dout6 dout5 dout4 dac_bridge_8
+* u6 net__u1_din_ready0 din_ready dac_bridge_1
+* u7 net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 dout3 dout2 dout1 dout0 dac_bridge_4
+* u8 net__u1_dout_valid0 net__u1_done0 dout_valid done dac_bridge_2
+* u9 din_ready plot_v1
+* u10 dout11 plot_v1
+* u11 dout10 plot_v1
+* u12 dout9 plot_v1
+* u13 dout8 plot_v1
+* u14 dout7 plot_v1
+* u15 dout6 plot_v1
+* u16 dout5 plot_v1
+* u17 dout4 plot_v1
+* u18 dout3 plot_v1
+* u19 dout2 plot_v1
+* u20 dout1 plot_v1
+* u21 dout0 plot_v1
+* u22 dout_valid plot_v1
+* u23 done plot_v1
+* u24 net__u24_in1 net__u1_din_valid0 adc_bridge_1
+* u25 net__u25_in1 vclk adc_bridge_1
+* u26 net__u26_in1 net__u1_din0 adc_bridge_1
+* u27 vclk plot_v1
+* u28 vrst_n plot_v1
+* u29 vstart plot_v1
+* u30 net__u30_in1 vrst_n adc_bridge_1
+* u31 net__u31_in1 vstart adc_bridge_1
+v1 net__u26_in1 0 5
+v2 net__u24_in1 0 5
+vclk1 net__u25_in1 0 pulse(0 5 0 1n 1n 9n 20n)
+vrst_n1 net__u30_in1 0 pulse(0 5 100n 10n 10n 100u 200u)
+vstart1 net__u31_in1 0 pulse(0 5 300n 1n 1n 20n 1m)
+a1 [vclk ] [vrst_n ] [vstart ] [net__u1_mode1 net__u1_mode0 ] [net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 net__u1_din3 net__u1_din2 net__u1_din1 net__u1_din0 ] [net__u1_din_valid0 ] [net__u1_din_valid0 ] [net__u1_din_ready0 ] [net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 ] [net__u1_dout_valid0 ] [net__u1_done0 ] u1
+a2 [0 0 ] [net__u1_mode1 net__u1_mode0 ] u2
+a3 [0 0 0 0 0 0 0 0 ] [net__u1_din11 net__u1_din10 net__u1_din9 net__u1_din8 net__u1_din7 net__u1_din6 net__u1_din5 net__u1_din4 ] u3
+a4 [0 0 0 ] [net__u1_din3 net__u1_din2 net__u1_din1 ] u4
+a5 [net__u1_dout11 net__u1_dout10 net__u1_dout9 net__u1_dout8 net__u1_dout7 net__u1_dout6 net__u1_dout5 net__u1_dout4 ] [dout11 dout10 dout9 dout8 dout7 dout6 dout5 dout4 ] u5
+a6 [net__u1_din_ready0 ] [din_ready ] u6
+a7 [net__u1_dout3 net__u1_dout2 net__u1_dout1 net__u1_dout0 ] [dout3 dout2 dout1 dout0 ] u7
+a8 [net__u1_dout_valid0 net__u1_done0 ] [dout_valid done ] u8
+a9 [net__u24_in1 ] [net__u1_din_valid0 ] u24
+a10 [net__u25_in1 ] [vclk ] u25
+a11 [net__u26_in1 ] [net__u1_din0 ] u26
+a12 [net__u30_in1 ] [vrst_n ] u30
+a13 [net__u31_in1 ] [vstart ] u31
+* Schematic Name:                             kyber_ntt_top, Ngspice Name: kyber_ntt_top
+.model u1 kyber_ntt_top(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u4 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_1, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_4, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_2, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u24 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u25 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u26 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u30 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u31 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+.tran 1e-09 50e-06 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+eprint vclk vrst_n vstart > plot_data_event.txt
+if $?batchmode = 0
+  plot v(din_ready)
+  plot v(dout11)
+  plot v(dout10)
+  plot v(dout9)
+  plot v(dout8)
+  plot v(dout7)
+  plot v(dout6)
+  plot v(dout5)
+  plot v(dout4)
+  plot v(dout3)
+  plot v(dout2)
+  plot v(dout1)
+  plot v(dout0)
+  plot v(dout_valid)
+  plot v(done)
+  plot v(vclk)
+  plot v(vrst_n)
+  plot v(vstart)
+end
+.endc
+.end

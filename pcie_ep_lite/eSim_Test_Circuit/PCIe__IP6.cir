@@ -1,0 +1,65 @@
+* PCIe__IP6 (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 clk rst_n cs0 we0 re0 addr2 addr1 addr0 net__u1_wdata31 net__u1_wdata30 net__u1_wdata10 net__u1_wdata10 net__u1_wdata27 net__u1_wdata10 net__u1_wdata25 net__u1_wdata10 net__u1_wdata23 net__u1_wdata22 net__u1_wdata21 net__u1_wdata20 net__u1_wdata19 net__u1_wdata18 net__u1_wdata17 net__u1_wdata10 net__u1_wdata15 net__u1_wdata14 net__u1_wdata13 net__u1_wdata12 net__u1_wdata10 net__u1_wdata10 net__u1_wdata10 net__u1_wdata10 net__u1_wdata10 net__u1_wdata10 net__u1_wdata5 net__u1_wdata4 net__u1_wdata3 net__u1_wdata2 net__u1_wdata1 net__u1_wdata0 net__u1_rdata31 net__u1_rdata30 net__u1_rdata29 net__u1_rdata28 net__u1_rdata27 net__u1_rdata26 net__u1_rdata25 net__u1_rdata24 net__u1_rdata23 net__u1_rdata22 net__u1_rdata21 net__u1_rdata20 net__u1_rdata19 net__u1_rdata18 net__u1_rdata17 net__u1_rdata16 net__u1_rdata15 net__u1_rdata14 net__u1_rdata13 net__u1_rdata12 net__u1_rdata11 net__u1_rdata10 net__u1_rdata9 net__u1_rdata8 net__u1_rdata7 net__u1_rdata6 net__u1_rdata5 net__u1_rdata4 net__u1_rdata3 net__u1_rdata2 net__u1_rdata1 net__u1_rdata0 pcie_ep_lite_regctrl
+u2 net__u2_in1 net__u2_in2 clk rst_n adc_bridge_2
+u3 net__u3_in1 net__u3_in2 net__u3_in3 net__u3_in4 net__u3_in5 net__u3_in6 cs0 we0 re0 addr2 addr1 addr0 adc_bridge_6
+u4 net__u4_in1 net__u1_wdata0 adc_bridge_1
+u5 net__u1_rdata31 net__u1_rdata30 net__u1_rdata29 net__u1_rdata28 net__u1_rdata27 net__u1_rdata26 net__u1_rdata25 net__u1_rdata24 rdata31 rdata30 rdata29 rdata28 rdata27 rdata26 rdata25 rdata24 adc_bridge_8
+u6 net__u1_rdata23 net__u1_rdata22 net__u1_rdata21 net__u1_rdata20 net__u1_rdata19 net__u1_rdata18 net__u1_rdata17 net__u1_rdata16 rdata23 rdata22 rdata21 rdata20 rdata19 rdata18 rdata17 rdata16 adc_bridge_8
+u7 net__u1_rdata15 net__u1_rdata14 net__u1_rdata13 net__u1_rdata12 net__u1_rdata11 net__u1_rdata10 net__u1_rdata9 net__u1_rdata8 rdata15 rdata14 rdata13 rdata12 rdata11 rdata10 rdata9 rdata8 adc_bridge_8
+u8 net__u1_rdata7 net__u1_rdata6 net__u1_rdata5 net__u1_rdata4 net__u1_rdata3 net__u1_rdata2 net__u1_rdata1 net__u1_rdata0 rdata7 rdata6 rdata5 rdata4 rdata3 rdata2 rdata1 rdata0 adc_bridge_8
+u9 rdata31 plot_v1
+u10 rdata30 plot_v1
+u11 rdata29 plot_v1
+u12 rdata28 plot_v1
+u13 rdata27 plot_v1
+u14 rdata26 plot_v1
+u15 rdata25 plot_v1
+u16 rdata24 plot_v1
+u17 rdata23 plot_v1
+u18 rdata22 plot_v1
+u19 rdata21 plot_v1
+u20 rdata20 plot_v1
+u21 rdata19 plot_v1
+u22 rdata18 plot_v1
+u23 rdata17 plot_v1
+u24 rdata16 plot_v1
+u25 rdata15 plot_v1
+u26 rdata14 plot_v1
+u27 rdata13 plot_v1
+u28 rdata12 plot_v1
+u29 rdata11 plot_v1
+u30 rdata10 plot_v1
+u31 rdata9 plot_v1
+u32 rdata8 plot_v1
+u33 rdata7 plot_v1
+u34 rdata6 plot_v1
+u35 rdata5 plot_v1
+u36 rdata4 plot_v1
+u37 rdata3 plot_v1
+u38 rdata2 plot_v1
+u39 rdata1 plot_v1
+u40 rdata0 plot_v1
+u41 net__u41_in1 net__u41_in2 net__u41_in3 net__u41_in4 net__u41_in5 net__u1_wdata5 net__u1_wdata4 net__u1_wdata3 net__u1_wdata2 net__u1_wdata1 adc_bridge_5
+u42 net__u42_in1 net__u42_in2 net__u1_wdata31 net__u1_wdata30 adc_bridge_2
+u43 net__u42_in1 net__u42_in1 net__u42_in1 net__u42_in1 net__u42_in1 net__u42_in1 net__u42_in1 net__u1_wdata23 net__u1_wdata22 net__u1_wdata21 net__u1_wdata20 net__u1_wdata19 net__u1_wdata18 net__u1_wdata17 adc_bridge_7
+u44 net__u42_in1 net__u42_in1 net__u1_wdata27 net__u1_wdata25 adc_bridge_2
+u45 net__u42_in1 net__u42_in1 net__u42_in1 net__u42_in1 net__u1_wdata15 net__u1_wdata14 net__u1_wdata13 net__u1_wdata12 adc_bridge_4
+v1 net__u3_in1 0 pwl(0 0 139.5n 0 140n 5 142n 5 142.5n 0 159.5n 0 160n 5 162n 5 162.5n 0 179.5n 0 180n 5 182n 5 182.5n 0 199.5n 0 200n 5 202n 5 202.5n 0 799.5n 0 800n 5 802n 5 802.5n 0 899.5n 0 900n 5 902n 5 902.5n 0 919.5n 0 920n 5 922n 5 922.5n 0 939.5n 0 940n 5 942n 5 942.5n 0 959.5n 0 960n 5 962n 5 962.5n 0 1499.5n 0 1500n 5 1502n 5 1502.5n 0 1519.5n 0 1520n 5 1522n 5 1522.5n 0 1539.5n 0 1540n 5 1542n 5 1542.5n 0 1559.5n 0 1560n 5 1562n 5 1562.5n 0 2099.5n 0 2100n 5 2102n 5 2102.5n 0 2119.5n 0 2120n 5 2122n 5 2122.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2159.5n 0 2160n 5 2162n 5 2162.5n 0 2799.5n 0 2800n 5 2802n 5 2802.5n 0 2819.5n 0 2820n 5 2822n 5 2822.5n 0 2839.5n 0 2840n 5 2842n 5 2842.5n 0 3399.5n 0 3400n 5 3402n 5 3402.5n 0)
+v2 net__u3_in2 0 pwl(0 0 139.5n 0 140n 5 142n 5 142.5n 0 159.5n 0 160n 5 162n 5 162.5n 0 179.5n 0 180n 5 182n 5 182.5n 0 199.5n 0 200n 5 202n 5 202.5n 0 899.5n 0 900n 5 902n 5 902.5n 0 919.5n 0 920n 5 922n 5 922.5n 0 939.5n 0 940n 5 942n 5 942.5n 0 959.5n 0 960n 5 962n 5 962.5n 0 1499.5n 0 1500n 5 1502n 5 1502.5n 0 1519.5n 0 1520n 5 1522n 5 1522.5n 0 1539.5n 0 1540n 5 1542n 5 1542.5n 0 1559.5n 0 1560n 5 1562n 5 1562.5n 0 2099.5n 0 2100n 5 2102n 5 2102.5n 0 2119.5n 0 2120n 5 2122n 5 2122.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2159.5n 0 2160n 5 2162n 5 2162.5n 0 2799.5n 0 2800n 5 2802n 5 2802.5n 0 2819.5n 0 2820n 5 2822n 5 2822.5n 0 2839.5n 0 2840n 5 2842n 5 2842.5n 0)
+v3 net__u3_in3 0 pwl(0 0 799.5n 0 800n 5 802n 5 802.5n 0 3399.5n 0 3400n 5 3402n 5 3402.5n 0)
+v4 net__u3_in4 0 pwl(0 0 799.5n 0 800n 5 802n 5 802.5n 0 3399.5n 0 3400n 5 3402n 5 3402.5n 0)
+v5 net__u3_in5 0 pwl(0 0 159.5n 0 160n 5 162n 5 162.5n 0 179.5n 0 180n 5 182n 5 182.5n 0 919.5n 0 920n 5 922n 5 922.5n 0 939.5n 0 940n 5 942n 5 942.5n 0 1519.5n 0 1520n 5 1522n 5 1522.5n 0 1539.5n 0 1540n 5 1542n 5 1542.5n 0 2119.5n 0 2120n 5 2122n 5 2122.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2819.5n 0 2820n 5 2822n 5 2822.5n 0)
+v6 net__u3_in6 0 pwl(0 0 139.5n 0 140n 5 142n 5 142.5n 0 179.5n 0 180n 5 182n 5 182.5n 0 799.5n 0 800n 5 802n 5 802.5n 0 899.5n 0 900n 5 902n 5 902.5n 0 939.5n 0 940n 5 942n 5 942.5n 0 1499.5n 0 1500n 5 1502n 5 1502.5n 0 1539.5n 0 1540n 5 1542n 5 1542.5n 0 2099.5n 0 2100n 5 2102n 5 2102.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2799.5n 0 2800n 5 2802n 5 2802.5n 0 3399.5n 0 3400n 5 3402n 5 3402.5n 0)
+v7 net__u4_in1 0 pwl(0 0 199.5n 0 200n 5 202n 5 202.5n 0 899.5n 0 900n 5 902n 5 902.5n 0 959.5n 0 960n 5 962n 5 962.5n 0 1499.5n 0 1500n 5 1502n 5 1502.5n 0 1559.5n 0 1560n 5 1562n 5 1562.5n 0 2099.5n 0 2100n 5 2102n 5 2102.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2159.5n 0 2160n 5 2162n 5 2162.5n 0 2839.5n 0 2840n 5 2842n 5 2842.5n 0)
+v8 net__u1_wdata10 0 0
+v9 net__u42_in2 0 pwl(0 0 939.5n 0 940n 5 942n 5 942.5n 0 2119.5n 0 2120n 5 2122n 5 2122.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0 2819.5n 0 2820n 5 2822n 5 2822.5n 0)
+v10 net__u42_in1 0 pwl(0 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0)
+v11 net__u41_in5 0 pwl(0 0 1539.5n 0 1540n 5 1542n 5 1542.5n 0 2099.5n 0 2100n 5 2102n 5 2102.5n 0 2799.5n 0 2800n 5 2802n 5 2802.5n 0)
+v12 net__u41_in1 0 pwl(0 0 2119.5n 0 2120n 5 2122n 5 2122.5n 0 2819.5n 0 2820n 5 2822n 5 2822.5n 0)
+v13 net__u41_in2 0 pwl(0 0 899.5n 0 900n 5 902n 5 902.5n 0)
+v14 net__u41_in3 0 pwl(0 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0)
+v15 net__u41_in4 0 pwl(0 0 1499.5n 0 1500n 5 1502n 5 1502.5n 0 2139.5n 0 2140n 5 2142n 5 2142.5n 0)
+vclk net__u2_in1 0 pulse(0 5 0 0.1n 0.1n 5n 10n)
+vrst_n net__u2_in2 0 pwl(0 0 99n 0 100n 5)
+.end

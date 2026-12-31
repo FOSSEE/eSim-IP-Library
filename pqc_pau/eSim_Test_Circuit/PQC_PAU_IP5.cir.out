@@ -1,0 +1,168 @@
+* pqc_pau_ip5 (esim netlist via kicad-cli kicadxml)
+
+* u1 clk rst_n cfg_op2 cfg_op1 cfg_op0 cfg_d1 cfg_d0 cfg_len8 cfg_len7 cfg_len6 cfg_len5 cfg_len4 cfg_len3 cfg_len2 cfg_len1 cfg_len0 cfg_start0 s_axis_a_tdata11 s_axis_a_tdata10 s_axis_a_tdata9 s_axis_a_tdata8 s_axis_a_tdata7 s_axis_a_tdata6 s_axis_a_tdata5 s_axis_a_tdata4 s_axis_a_tdata3 s_axis_a_tdata2 s_axis_a_tdata1 s_axis_a_tdata0 s_axis_a_tvalid0 s_axis_b_tdata11 s_axis_b_tdata10 s_axis_b_tdata9 s_axis_b_tdata8 s_axis_b_tdata7 s_axis_b_tdata6 s_axis_b_tdata5 s_axis_b_tdata4 s_axis_b_tdata3 s_axis_b_tdata2 s_axis_b_tdata1 s_axis_b_tdata0 m_axis_coef_tready0 m_axis_coef_tready0 s_axis_byte_tdata7 s_axis_byte_tdata6 s_axis_byte_tdata5 s_axis_byte_tdata4 s_axis_byte_tdata3 s_axis_byte_tdata2 s_axis_byte_tdata1 s_axis_byte_tdata0 s_axis_byte_tvalid0 m_axis_byte_tready0 net__u1_cfg_done0 net__u1_s_axis_a_tready0 net__u1_s_axis_b_tready0 net__u1_m_axis_coef_tdata11 net__u1_m_axis_coef_tdata10 net__u1_m_axis_coef_tdata9 net__u1_m_axis_coef_tdata8 net__u1_m_axis_coef_tdata7 net__u1_m_axis_coef_tdata6 net__u1_m_axis_coef_tdata5 net__u1_m_axis_coef_tdata4 net__u1_m_axis_coef_tdata3 net__u1_m_axis_coef_tdata2 net__u1_m_axis_coef_tdata1 net__u1_m_axis_coef_tdata0 net__u1_m_axis_coef_tvalid0 net__u1_s_axis_byte_tready0 net__u1_m_axis_byte_tdata7 net__u1_m_axis_byte_tdata6 net__u1_m_axis_byte_tdata5 net__u1_m_axis_byte_tdata4 net__u1_m_axis_byte_tdata3 net__u1_m_axis_byte_tdata2 net__u1_m_axis_byte_tdata1 net__u1_m_axis_byte_tdata0 net__u1_m_axis_byte_tvalid0 net__u1_err_overflow0 pqc_pau_top
+* u2 net__u2_in1 net__u2_in2 clk rst_n adc_bridge_2
+* u3 clk plot_v1
+* u4 rst_n plot_v1
+* u5 net__u1_cfg_done0 net__u1_s_axis_a_tready0 net__u1_s_axis_b_tready0 net__u1_m_axis_coef_tdata11 net__u1_m_axis_coef_tdata10 net__u1_m_axis_coef_tdata9 net__u1_m_axis_coef_tdata8 net__u1_m_axis_coef_tdata7 cfg_done0 s_axis_a_tready0 s_axis_b_tready0 m_axis_coef_tdata11 m_axis_coef_tdata10 m_axis_coef_tdata9 m_axis_coef_tdata8 m_axis_coef_tdata7 dac_bridge_8
+* u6 net__u1_m_axis_coef_tdata6 net__u1_m_axis_coef_tdata5 net__u1_m_axis_coef_tdata4 net__u1_m_axis_coef_tdata3 net__u1_m_axis_coef_tdata2 net__u1_m_axis_coef_tdata1 net__u1_m_axis_coef_tdata0 net__u1_m_axis_coef_tvalid0 m_axis_coef_tdata6 m_axis_coef_tdata5 m_axis_coef_tdata4 m_axis_coef_tdata3 m_axis_coef_tdata2 m_axis_coef_tdata1 m_axis_coef_tdata0 m_axis_coef_tvalid0 dac_bridge_8
+* u7 net__u1_s_axis_byte_tready0 net__u1_m_axis_byte_tdata7 net__u1_m_axis_byte_tdata6 net__u1_m_axis_byte_tdata5 net__u1_m_axis_byte_tdata4 net__u1_m_axis_byte_tdata3 net__u1_m_axis_byte_tdata2 net__u1_m_axis_byte_tdata1 s_axis_byte_tready0 m_axis_byte_tdata7 m_axis_byte_tdata6 m_axis_byte_tdata5 m_axis_byte_tdata4 m_axis_byte_tdata3 m_axis_byte_tdata2 m_axis_byte_tdata1 dac_bridge_8
+* u8 net__u1_m_axis_byte_tdata0 net__u1_m_axis_byte_tvalid0 net__u1_err_overflow0 m_axis_byte_tdata0 m_axis_byte_tvalid0 err_overflow0 dac_bridge_3
+* u9 cfg_done0 plot_v1
+* u10 s_axis_a_tready0 plot_v1
+* u11 s_axis_b_tready0 plot_v1
+* u12 m_axis_coef_tdata11 plot_v1
+* u13 m_axis_coef_tdata10 plot_v1
+* u14 m_axis_coef_tdata9 plot_v1
+* u15 m_axis_coef_tdata8 plot_v1
+* u16 m_axis_coef_tdata7 plot_v1
+* u17 m_axis_coef_tdata6 plot_v1
+* u18 m_axis_coef_tdata5 plot_v1
+* u19 m_axis_coef_tdata4 plot_v1
+* u20 m_axis_coef_tdata3 plot_v1
+* u21 m_axis_coef_tdata2 plot_v1
+* u22 m_axis_coef_tdata1 plot_v1
+* u23 m_axis_coef_tdata0 plot_v1
+* u24 m_axis_coef_tvalid0 plot_v1
+* u25 s_axis_byte_tready0 plot_v1
+* u26 m_axis_byte_tdata7 plot_v1
+* u27 m_axis_byte_tdata6 plot_v1
+* u28 m_axis_byte_tdata5 plot_v1
+* u29 m_axis_byte_tdata4 plot_v1
+* u30 m_axis_byte_tdata3 plot_v1
+* u31 m_axis_byte_tdata2 plot_v1
+* u32 m_axis_byte_tdata1 plot_v1
+* u33 m_axis_byte_tdata0 plot_v1
+* u34 m_axis_byte_tvalid0 plot_v1
+* u35 err_overflow0 plot_v1
+* u36 net__u36_in1 net__u36_in1 net__u36_in3 cfg_op2 cfg_op1 cfg_op0 adc_bridge_3
+* u37 net__u37_in1 net__u37_in1 cfg_d1 cfg_d0 adc_bridge_2
+* u38 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 cfg_len8 cfg_len7 cfg_len6 cfg_len5 cfg_len4 cfg_len3 cfg_len2 cfg_len1 adc_bridge_8
+* u39 net__u38_in1 cfg_len0 adc_bridge_1
+* u40 net__u38_in1 cfg_start0 adc_bridge_1
+* u41 net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in6 net__u41_in6 net__u41_in1 s_axis_a_tdata11 s_axis_a_tdata10 s_axis_a_tdata9 s_axis_a_tdata8 s_axis_a_tdata7 s_axis_a_tdata6 s_axis_a_tdata5 s_axis_a_tdata4 adc_bridge_8
+* u42 net__u41_in1 net__u41_in6 net__u41_in1 net__u41_in1 s_axis_a_tdata3 s_axis_a_tdata2 s_axis_a_tdata1 s_axis_a_tdata0 adc_bridge_4
+* u43 net__u41_in6 s_axis_a_tvalid0 adc_bridge_1
+* u44 net__u44_in1 net__u44_in1 net__u44_in1 net__u44_in1 net__u44_in5 net__u44_in5 net__u44_in1 net__u44_in1 s_axis_b_tdata11 s_axis_b_tdata10 s_axis_b_tdata9 s_axis_b_tdata8 s_axis_b_tdata7 s_axis_b_tdata6 s_axis_b_tdata5 s_axis_b_tdata4 adc_bridge_8
+* u45 net__u44_in5 net__u44_in1 net__u44_in1 net__u44_in1 s_axis_b_tdata3 s_axis_b_tdata2 s_axis_b_tdata1 s_axis_b_tdata0 adc_bridge_4
+* u46 net__u44_in5 m_axis_coef_tready0 adc_bridge_1
+* u47 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 s_axis_byte_tdata7 s_axis_byte_tdata6 s_axis_byte_tdata5 s_axis_byte_tdata4 s_axis_byte_tdata3 s_axis_byte_tdata2 s_axis_byte_tdata1 s_axis_byte_tdata0 adc_bridge_8
+* u48 net__u47_in1 s_axis_byte_tvalid0 adc_bridge_1
+* u49 net__u49_in1 m_axis_byte_tready0 adc_bridge_1
+v0 net__u36_in1 0 0
+v1 unconnected__v1_pad1 0 5
+v2 net__u37_in1 0 0
+v3 net__u38_in1 0 0
+v4 net__u41_in6 0 5
+v5 net__u36_in3 0 5
+v6 net__u41_in1 0 0
+v7 net__u44_in5 0 5
+v8 net__u44_in1 0 0
+v9 net__u47_in1 0 0
+v10 net__u49_in1 0 5
+vclk1 net__u2_in1 0 pulse(0 5 0 0.1n 0.1n 5n 10n)
+vrst_n1 net__u2_in2 0 pwl(0 0 100p 0 101p 5 10u 5)
+a1 [clk ] [rst_n ] [cfg_op2 cfg_op1 cfg_op0 ] [cfg_d1 cfg_d0 ] [cfg_len8 cfg_len7 cfg_len6 cfg_len5 cfg_len4 cfg_len3 cfg_len2 cfg_len1 cfg_len0 ] [cfg_start0 ] [s_axis_a_tdata11 s_axis_a_tdata10 s_axis_a_tdata9 s_axis_a_tdata8 s_axis_a_tdata7 s_axis_a_tdata6 s_axis_a_tdata5 s_axis_a_tdata4 s_axis_a_tdata3 s_axis_a_tdata2 s_axis_a_tdata1 s_axis_a_tdata0 ] [s_axis_a_tvalid0 ] [s_axis_b_tdata11 s_axis_b_tdata10 s_axis_b_tdata9 s_axis_b_tdata8 s_axis_b_tdata7 s_axis_b_tdata6 s_axis_b_tdata5 s_axis_b_tdata4 s_axis_b_tdata3 s_axis_b_tdata2 s_axis_b_tdata1 s_axis_b_tdata0 ] [m_axis_coef_tready0 ] [m_axis_coef_tready0 ] [s_axis_byte_tdata7 s_axis_byte_tdata6 s_axis_byte_tdata5 s_axis_byte_tdata4 s_axis_byte_tdata3 s_axis_byte_tdata2 s_axis_byte_tdata1 s_axis_byte_tdata0 ] [s_axis_byte_tvalid0 ] [m_axis_byte_tready0 ] [net__u1_cfg_done0 ] [net__u1_s_axis_a_tready0 ] [net__u1_s_axis_b_tready0 ] [net__u1_m_axis_coef_tdata11 net__u1_m_axis_coef_tdata10 net__u1_m_axis_coef_tdata9 net__u1_m_axis_coef_tdata8 net__u1_m_axis_coef_tdata7 net__u1_m_axis_coef_tdata6 net__u1_m_axis_coef_tdata5 net__u1_m_axis_coef_tdata4 net__u1_m_axis_coef_tdata3 net__u1_m_axis_coef_tdata2 net__u1_m_axis_coef_tdata1 net__u1_m_axis_coef_tdata0 ] [net__u1_m_axis_coef_tvalid0 ] [net__u1_s_axis_byte_tready0 ] [net__u1_m_axis_byte_tdata7 net__u1_m_axis_byte_tdata6 net__u1_m_axis_byte_tdata5 net__u1_m_axis_byte_tdata4 net__u1_m_axis_byte_tdata3 net__u1_m_axis_byte_tdata2 net__u1_m_axis_byte_tdata1 net__u1_m_axis_byte_tdata0 ] [net__u1_m_axis_byte_tvalid0 ] [net__u1_err_overflow0 ] u1
+a2 [net__u2_in1 net__u2_in2 ] [clk rst_n ] u2
+a3 [net__u1_cfg_done0 net__u1_s_axis_a_tready0 net__u1_s_axis_b_tready0 net__u1_m_axis_coef_tdata11 net__u1_m_axis_coef_tdata10 net__u1_m_axis_coef_tdata9 net__u1_m_axis_coef_tdata8 net__u1_m_axis_coef_tdata7 ] [cfg_done0 s_axis_a_tready0 s_axis_b_tready0 m_axis_coef_tdata11 m_axis_coef_tdata10 m_axis_coef_tdata9 m_axis_coef_tdata8 m_axis_coef_tdata7 ] u5
+a4 [net__u1_m_axis_coef_tdata6 net__u1_m_axis_coef_tdata5 net__u1_m_axis_coef_tdata4 net__u1_m_axis_coef_tdata3 net__u1_m_axis_coef_tdata2 net__u1_m_axis_coef_tdata1 net__u1_m_axis_coef_tdata0 net__u1_m_axis_coef_tvalid0 ] [m_axis_coef_tdata6 m_axis_coef_tdata5 m_axis_coef_tdata4 m_axis_coef_tdata3 m_axis_coef_tdata2 m_axis_coef_tdata1 m_axis_coef_tdata0 m_axis_coef_tvalid0 ] u6
+a5 [net__u1_s_axis_byte_tready0 net__u1_m_axis_byte_tdata7 net__u1_m_axis_byte_tdata6 net__u1_m_axis_byte_tdata5 net__u1_m_axis_byte_tdata4 net__u1_m_axis_byte_tdata3 net__u1_m_axis_byte_tdata2 net__u1_m_axis_byte_tdata1 ] [s_axis_byte_tready0 m_axis_byte_tdata7 m_axis_byte_tdata6 m_axis_byte_tdata5 m_axis_byte_tdata4 m_axis_byte_tdata3 m_axis_byte_tdata2 m_axis_byte_tdata1 ] u7
+a6 [net__u1_m_axis_byte_tdata0 net__u1_m_axis_byte_tvalid0 net__u1_err_overflow0 ] [m_axis_byte_tdata0 m_axis_byte_tvalid0 err_overflow0 ] u8
+a7 [net__u36_in1 net__u36_in1 net__u36_in3 ] [cfg_op2 cfg_op1 cfg_op0 ] u36
+a8 [net__u37_in1 net__u37_in1 ] [cfg_d1 cfg_d0 ] u37
+a9 [net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 net__u38_in1 ] [cfg_len8 cfg_len7 cfg_len6 cfg_len5 cfg_len4 cfg_len3 cfg_len2 cfg_len1 ] u38
+a10 [net__u38_in1 ] [cfg_len0 ] u39
+a11 [net__u38_in1 ] [cfg_start0 ] u40
+a12 [net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in1 net__u41_in6 net__u41_in6 net__u41_in1 ] [s_axis_a_tdata11 s_axis_a_tdata10 s_axis_a_tdata9 s_axis_a_tdata8 s_axis_a_tdata7 s_axis_a_tdata6 s_axis_a_tdata5 s_axis_a_tdata4 ] u41
+a13 [net__u41_in1 net__u41_in6 net__u41_in1 net__u41_in1 ] [s_axis_a_tdata3 s_axis_a_tdata2 s_axis_a_tdata1 s_axis_a_tdata0 ] u42
+a14 [net__u41_in6 ] [s_axis_a_tvalid0 ] u43
+a15 [net__u44_in1 net__u44_in1 net__u44_in1 net__u44_in1 net__u44_in5 net__u44_in5 net__u44_in1 net__u44_in1 ] [s_axis_b_tdata11 s_axis_b_tdata10 s_axis_b_tdata9 s_axis_b_tdata8 s_axis_b_tdata7 s_axis_b_tdata6 s_axis_b_tdata5 s_axis_b_tdata4 ] u44
+a16 [net__u44_in5 net__u44_in1 net__u44_in1 net__u44_in1 ] [s_axis_b_tdata3 s_axis_b_tdata2 s_axis_b_tdata1 s_axis_b_tdata0 ] u45
+a17 [net__u44_in5 ] [m_axis_coef_tready0 ] u46
+a18 [net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 net__u47_in1 ] [s_axis_byte_tdata7 s_axis_byte_tdata6 s_axis_byte_tdata5 s_axis_byte_tdata4 s_axis_byte_tdata3 s_axis_byte_tdata2 s_axis_byte_tdata1 s_axis_byte_tdata0 ] u47
+a19 [net__u47_in1 ] [s_axis_byte_tvalid0 ] u48
+a20 [net__u49_in1 ] [m_axis_byte_tready0 ] u49
+* Schematic Name:                             pqc_pau_top, Ngspice Name: pqc_pau_top
+.model u1 pqc_pau_top(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_3, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_3, Ngspice Name: adc_bridge
+.model u36 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_2, Ngspice Name: adc_bridge
+.model u37 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u38 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u39 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u40 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u41 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u42 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u43 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u44 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_4, Ngspice Name: adc_bridge
+.model u45 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u46 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_8, Ngspice Name: adc_bridge
+.model u47 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u48 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u49 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+.tran 0.5e-09 50e-09 0e-09
+
+* Control Statements 
+.control
+set width=1000
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+set filetype=ascii
+write plot_data.raw
+eprint clk rst_n > plot_data_event.txt
+if $?batchmode = 0
+  plot v(clk)
+  plot v(rst_n)
+  plot v(cfg_done0)
+  plot v(s_axis_a_tready0)
+  plot v(s_axis_b_tready0)
+  plot v(m_axis_coef_tdata11)
+  plot v(m_axis_coef_tdata10)
+  plot v(m_axis_coef_tdata9)
+  plot v(m_axis_coef_tdata8)
+  plot v(m_axis_coef_tdata7)
+  plot v(m_axis_coef_tdata6)
+  plot v(m_axis_coef_tdata5)
+  plot v(m_axis_coef_tdata4)
+  plot v(m_axis_coef_tdata3)
+  plot v(m_axis_coef_tdata2)
+  plot v(m_axis_coef_tdata1)
+  plot v(m_axis_coef_tdata0)
+  plot v(m_axis_coef_tvalid0)
+  plot v(s_axis_byte_tready0)
+  plot v(m_axis_byte_tdata7)
+  plot v(m_axis_byte_tdata6)
+  plot v(m_axis_byte_tdata5)
+  plot v(m_axis_byte_tdata4)
+  plot v(m_axis_byte_tdata3)
+  plot v(m_axis_byte_tdata2)
+  plot v(m_axis_byte_tdata1)
+  plot v(m_axis_byte_tdata0)
+  plot v(m_axis_byte_tvalid0)
+  plot v(err_overflow0)
+end
+.endc
+.end
