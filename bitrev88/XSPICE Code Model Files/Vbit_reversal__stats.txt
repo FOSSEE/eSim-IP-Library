@@ -1,0 +1,866 @@
+Verilator Statistics Report
+
+Information:
+  Version: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+  Arguments: --stats -O3 -CFLAGS -O3 -CFLAGS -DVL_TIME_CONTEXT -LDFLAGS -static --x-assign fast --x-initial fast --noassert --bbox-sys -Wall -Wno-UNUSED -Wno-DECLFILENAME -Wno-BLKSEQ -Wno-WIDTH -Wno-SELRANGE -Wno-PINCONNECTEMPTY -Wno-DEFPARAM -Wno-IMPLICIT -Wno-COMBDLY -Wno-SYNCASYNCNET -Wno-UNOPTFLAT -Wno-UNSIGNED -Wno-CASEINCOMPLETE -Wno-UNDRIVEN -Wno-VARHIDDEN -Wno-CASEX -Wno-CASEOVERLAP -Wno-PINMISSING -Wno-LATCH -Wno-BLKANDNBLK -Wno-MULTIDRIVEN -Wno-NULLPORT -Wno-EOFNEWLINE -Wno-WIDTHCONCAT -Wno-ASSIGNDLY -Wno-MODDUP -Wno-STMTDLY -Wno-LITENDIAN -Wno-INITIALDLY --prefix Vbit_reversal --top-module bit_reversal --cc --exe --no-MMD --Mdir . -CFLAGS -fPIC -output-split 0 sim_main_bit_reversal.cpp --autoflush -DBSV_RESET_FIFO_HEAD -DBSV_RESET_FIFO_ARRAY bit_reversal.v
+  Build jobs: 1
+  Verilate jobs: 1
+
+Global Statistics:
+
+  Assertions, $past variables                                                               0
+  Assertions, assert immediate statements                                                   0
+  Assertions, assert non-immediate statements                                               0
+  Assertions, assertOn checks combined                                                      0
+  Assertions, assertOn checks hoisted                                                       0
+  Assertions, cover statements                                                              0
+  Assertions, full/parallel case                                                            0
+  ConstPool, Tables emitted                                                                 1
+  FileLines, Message enable sets                                                           32
+  FileLines, Number of filenames                                                            5
+  IfaceCapture, Dead refs fixed in modules                                                  0
+  IfaceCapture, Dead refs fixed in type table                                               0
+  IfaceCapture, Entries cloned                                                              0
+  IfaceCapture, Entries template                                                            0
+  IfaceCapture, Entries total                                                               0
+  IfaceCapture, Wrong-clone refs fixed                                                      0
+  Input, Verilog bytes read                                                             32779
+  Input, Verilog modules read                                                               2
+  LiftExpr, lifted Cond                                                                     0
+  LiftExpr, lifted ExprStmt                                                                 0
+  LiftExpr, lifted LogAnd                                                                   0
+  LiftExpr, lifted LogOr                                                                    0
+  LiftExpr, lifted calls                                                                    0
+  LiftExpr, lifted calls as lvalue                                                          0
+  LiftExpr, lifted impure expressions                                                       0
+  LiftExpr, temporaries created                                                             0
+  LiftExpr, temporaries reused                                                              0
+  Makefile targets, VM_CLASSES_FAST                                                         2
+  Makefile targets, VM_CLASSES_SLOW                                                         3
+  Makefile targets, VM_GLOBAL_FAST                                                          2
+  Makefile targets, VM_GLOBAL_SLOW                                                          0
+  Makefile targets, VM_SUPPORT_FAST                                                         0
+  Makefile targets, VM_SUPPORT_SLOW                                                         1
+  NBA, variables using FlagShared scheme                                                    0
+  NBA, variables using FlagUnique scheme                                                    0
+  NBA, variables using ShadowVar scheme                                                     0
+  NBA, variables using ShadowVarMasked scheme                                               0
+  NBA, variables using ValueQueuePartial scheme                                             0
+  NBA, variables using ValueQueueWhole scheme                                               0
+  Optimizations, Cases complex                                                              0
+  Optimizations, Cases decoder                                                              0
+  Optimizations, Cases parallelized                                                         0
+  Optimizations, Cases proven assertions                                                    0
+  Optimizations, Cases table normal                                                         0
+  Optimizations, Cases table tiny                                                           0
+  Optimizations, Class ToString emitted                                                     0
+  Optimizations, Combined CFuncs                                                            1
+  Optimizations, Const bit op reduction                                                     0
+  Optimizations, Const bit op reduction                                                     0
+  Optimizations, DFG, AstToDfg, input processes                                             3
+  Optimizations, DFG, AstToDfg, non-representable (cfg)                                     0
+  Optimizations, DFG, AstToDfg, non-representable (live)                                    0
+  Optimizations, DFG, AstToDfg, non-representable (var)                                     0
+  Optimizations, DFG, AstToDfg, representable                                               3
+  Optimizations, DFG, BinToOneHot, decoders created                                         0
+  Optimizations, DFG, BreakCycles, changes applied                                          0
+  Optimizations, DFG, BreakCycles, improved                                                 0
+  Optimizations, DFG, BreakCycles, left unchanged                                           0
+  Optimizations, DFG, BreakCycles, made acyclic                                             0
+  Optimizations, DFG, BreakCycles, trivial                                                  0
+  Optimizations, DFG, CSE 1st, expressions eliminated                                       0
+  Optimizations, DFG, CSE 2nd, expressions eliminated                                       0
+  Optimizations, DFG, DfgToAst, expressions inlined                                         0
+  Optimizations, DFG, DfgToAst, output variables                                            1
+  Optimizations, DFG, DfgToAst, output variables with default driver                        0
+  Optimizations, DFG, DfgToAst, result equations                                            1
+  Optimizations, DFG, DfgToAst, var refs substituted                                        0
+  Optimizations, DFG, Peephole, fold arraysel table                                         0
+  Optimizations, DFG, Peephole, fold assoc binary lhs of rhs                                0
+  Optimizations, DFG, Peephole, fold assoc binary rhs of lhs                                0
+  Optimizations, DFG, Peephole, fold binary                                                 0
+  Optimizations, DFG, Peephole, fold matchmasked                                            0
+  Optimizations, DFG, Peephole, fold mux from ones                                          0
+  Optimizations, DFG, Peephole, fold mux from zero                                          0
+  Optimizations, DFG, Peephole, fold rep                                                    0
+  Optimizations, DFG, Peephole, fold sel                                                    0
+  Optimizations, DFG, Peephole, fold self eq                                                0
+  Optimizations, DFG, Peephole, fold self gt                                                0
+  Optimizations, DFG, Peephole, fold self gte                                               0
+  Optimizations, DFG, Peephole, fold self gtes                                              0
+  Optimizations, DFG, Peephole, fold self gts                                               0
+  Optimizations, DFG, Peephole, fold self lt                                                0
+  Optimizations, DFG, Peephole, fold self lte                                               0
+  Optimizations, DFG, Peephole, fold self ltes                                              0
+  Optimizations, DFG, Peephole, fold self lts                                               0
+  Optimizations, DFG, Peephole, fold self neq                                               0
+  Optimizations, DFG, Peephole, fold self sub                                               0
+  Optimizations, DFG, Peephole, fold unary                                                  0
+  Optimizations, DFG, Peephole, inline arraysel splice                                      0
+  Optimizations, DFG, Peephole, inline arraysel unit                                        0
+  Optimizations, DFG, Peephole, narrow concat                                               0
+  Optimizations, DFG, Peephole, pull nots through cond                                      0
+  Optimizations, DFG, Peephole, push bitwise op through concat                              0
+  Optimizations, DFG, Peephole, push bitwise through reduction                              0
+  Optimizations, DFG, Peephole, push bitwise through sel                                    0
+  Optimizations, DFG, Peephole, push commutative binary through cond                        0
+  Optimizations, DFG, Peephole, push compare op through concat                              0
+  Optimizations, DFG, Peephole, push concat through cond lhs                                0
+  Optimizations, DFG, Peephole, push concat through cond rhs                                0
+  Optimizations, DFG, Peephole, push concat through nots                                    0
+  Optimizations, DFG, Peephole, push not through cond                                       0
+  Optimizations, DFG, Peephole, push reduction through bitwise of concat                    0
+  Optimizations, DFG, Peephole, push reduction through bitwise of sels                      0
+  Optimizations, DFG, Peephole, push reduction through concat                               0
+  Optimizations, DFG, Peephole, push reduction through cond with const branch               0
+  Optimizations, DFG, Peephole, push sel through cond                                       0
+  Optimizations, DFG, Peephole, push sel through not                                        0
+  Optimizations, DFG, Peephole, push sel through rep                                        0
+  Optimizations, DFG, Peephole, push sel through shiftl                                     0
+  Optimizations, DFG, Peephole, push sel through splice                                     0
+  Optimizations, DFG, Peephole, push shiftl through cond                                    0
+  Optimizations, DFG, Peephole, push shiftr through cond                                    0
+  Optimizations, DFG, Peephole, remove aci binary lhs                                       0
+  Optimizations, DFG, Peephole, remove aci binary rhs                                       0
+  Optimizations, DFG, Peephole, remove add zero                                             0
+  Optimizations, DFG, Peephole, remove and with ones                                        0
+  Optimizations, DFG, Peephole, remove concat of adjoining sels                             0
+  Optimizations, DFG, Peephole, remove cond with branches same                              0
+  Optimizations, DFG, Peephole, remove cond with false condition                            0
+  Optimizations, DFG, Peephole, remove cond with true condition                             0
+  Optimizations, DFG, Peephole, remove div one                                              0
+  Optimizations, DFG, Peephole, remove divs one                                             0
+  Optimizations, DFG, Peephole, remove eq bit 1                                             0
+  Optimizations, DFG, Peephole, remove full width sel                                       0
+  Optimizations, DFG, Peephole, remove idempotent binary                                    0
+  Optimizations, DFG, Peephole, remove mul one                                              0
+  Optimizations, DFG, Peephole, remove mul zero                                             0
+  Optimizations, DFG, Peephole, remove muls one                                             0
+  Optimizations, DFG, Peephole, remove muls zero                                            0
+  Optimizations, DFG, Peephole, remove neq bit 0                                            0
+  Optimizations, DFG, Peephole, remove not not                                              0
+  Optimizations, DFG, Peephole, remove or with zero                                         0
+  Optimizations, DFG, Peephole, remove redundant zext on rhs of shift                       0
+  Optimizations, DFG, Peephole, remove rep once                                             0
+  Optimizations, DFG, Peephole, remove sel from lhs of concat                               0
+  Optimizations, DFG, Peephole, remove sel from rhs of concat                               0
+  Optimizations, DFG, Peephole, remove shiftl zero                                          0
+  Optimizations, DFG, Peephole, remove shiftr zero                                          0
+  Optimizations, DFG, Peephole, remove sub zero                                             0
+  Optimizations, DFG, Peephole, remove var                                                  0
+  Optimizations, DFG, Peephole, remove width one reduction                                  0
+  Optimizations, DFG, Peephole, remove xor with zero                                        0
+  Optimizations, DFG, Peephole, replace add with count ones                                 0
+  Optimizations, DFG, Peephole, replace and of not and neq                                  0
+  Optimizations, DFG, Peephole, replace and of not and not                                  0
+  Optimizations, DFG, Peephole, replace and rep cond else zero                              0
+  Optimizations, DFG, Peephole, replace and with zero                                       0
+  Optimizations, DFG, Peephole, replace bitwise of reduction of sels with reduction         0
+  Optimizations, DFG, Peephole, replace bitwise of sels with reduction                      0
+  Optimizations, DFG, Peephole, replace concat same                                         0
+  Optimizations, DFG, Peephole, replace concat same rep on lhs                              0
+  Optimizations, DFG, Peephole, replace concat same rep on rhs                              0
+  Optimizations, DFG, Peephole, replace concat sel bottom and zero with shiftl              0
+  Optimizations, DFG, Peephole, replace concat zero and sel top with shiftr                 0
+  Optimizations, DFG, Peephole, replace cond common lsbs                                    0
+  Optimizations, DFG, Peephole, replace cond common msbs                                    0
+  Optimizations, DFG, Peephole, replace cond const one zero                                 0
+  Optimizations, DFG, Peephole, replace cond const ones zero                                0
+  Optimizations, DFG, Peephole, replace cond const zero one                                 0
+  Optimizations, DFG, Peephole, replace cond const zero ones                                0
+  Optimizations, DFG, Peephole, replace cond dec                                            0
+  Optimizations, DFG, Peephole, replace cond inc                                            0
+  Optimizations, DFG, Peephole, replace cond or then cond lhs                               0
+  Optimizations, DFG, Peephole, replace cond or then cond rhs                               0
+  Optimizations, DFG, Peephole, replace cond same cond else                                 0
+  Optimizations, DFG, Peephole, replace cond same cond then                                 0
+  Optimizations, DFG, Peephole, replace cond then or lhs                                    0
+  Optimizations, DFG, Peephole, replace cond then or rhs                                    0
+  Optimizations, DFG, Peephole, replace cond with else branch cond                          0
+  Optimizations, DFG, Peephole, replace cond with else branch ones                          0
+  Optimizations, DFG, Peephole, replace cond with else branch zero                          0
+  Optimizations, DFG, Peephole, replace cond with then branch cond                          0
+  Optimizations, DFG, Peephole, replace cond with then branch ones                          0
+  Optimizations, DFG, Peephole, replace cond with then branch zero                          0
+  Optimizations, DFG, Peephole, replace contradictory and                                   0
+  Optimizations, DFG, Peephole, replace contradictory and 3                                 0
+  Optimizations, DFG, Peephole, replace distributive binary                                 0
+  Optimizations, DFG, Peephole, replace eq bit 0                                            0
+  Optimizations, DFG, Peephole, replace extend                                              0
+  Optimizations, DFG, Peephole, replace logand with and                                     0
+  Optimizations, DFG, Peephole, replace logor with or                                       0
+  Optimizations, DFG, Peephole, replace mux with sel                                        0
+  Optimizations, DFG, Peephole, replace neq bit 1                                           0
+  Optimizations, DFG, Peephole, replace nested concat of adjoining sels on lhs              0
+  Optimizations, DFG, Peephole, replace nested concat of adjoining sels on rhs              0
+  Optimizations, DFG, Peephole, replace not eq                                              0
+  Optimizations, DFG, Peephole, replace not gt                                              0
+  Optimizations, DFG, Peephole, replace not gte                                             0
+  Optimizations, DFG, Peephole, replace not gtes                                            0
+  Optimizations, DFG, Peephole, replace not gts                                             0
+  Optimizations, DFG, Peephole, replace not lt                                              0
+  Optimizations, DFG, Peephole, replace not lte                                             0
+  Optimizations, DFG, Peephole, replace not ltes                                            0
+  Optimizations, DFG, Peephole, replace not lts                                             0
+  Optimizations, DFG, Peephole, replace not neq                                             0
+  Optimizations, DFG, Peephole, replace or of concat lhs zero and concat zero rhs           0
+  Optimizations, DFG, Peephole, replace or of concat zero lhs and concat rhs zero           0
+  Optimizations, DFG, Peephole, replace or of not and neq                                   0
+  Optimizations, DFG, Peephole, replace or of not and not                                   0
+  Optimizations, DFG, Peephole, replace or with ones                                        0
+  Optimizations, DFG, Peephole, replace rep rep                                             0
+  Optimizations, DFG, Peephole, replace sel from sel                                        0
+  Optimizations, DFG, Peephole, replace shiftl cat                                          0
+  Optimizations, DFG, Peephole, replace shiftl over                                         0
+  Optimizations, DFG, Peephole, replace shiftl sel                                          0
+  Optimizations, DFG, Peephole, replace shiftl shiftl                                       0
+  Optimizations, DFG, Peephole, replace shiftr cat                                          0
+  Optimizations, DFG, Peephole, replace shiftr over                                         0
+  Optimizations, DFG, Peephole, replace shiftr sel                                          0
+  Optimizations, DFG, Peephole, replace shiftr shiftr                                       0
+  Optimizations, DFG, Peephole, replace sub with not                                        0
+  Optimizations, DFG, Peephole, replace tautological or                                     0
+  Optimizations, DFG, Peephole, replace tautological or 3                                   0
+  Optimizations, DFG, Peephole, replace with equivalent                                     0
+  Optimizations, DFG, Peephole, replace xor with ones                                       0
+  Optimizations, DFG, Peephole, replace xor with self                                       0
+  Optimizations, DFG, Peephole, reuse assoc binary lhs with lhs of rhs                      0
+  Optimizations, DFG, Peephole, reuse assoc binary lhs with rhs of rhs                      0
+  Optimizations, DFG, Peephole, right leaning assoc                                         0
+  Optimizations, DFG, Peephole, rotate assoc comm multiuse                                  0
+  Optimizations, DFG, Peephole, swap cond with neq condition                                0
+  Optimizations, DFG, Peephole, swap cond with not condition                                0
+  Optimizations, DFG, Peephole, swap sides in binary                                        0
+  Optimizations, DFG, PushDownSels, sels pushed down                                        0
+  Optimizations, DFG, PushDownSels, would be cyclic                                         0
+  Optimizations, DFG, Regularize, temporaries introduced                                    0
+  Optimizations, DFG, Regularize, unused vertices removed                                   0
+  Optimizations, DFG, Regularize, used variables inlined                                    0
+  Optimizations, DFG, RemoveSelects, full width selects removed                             0
+  Optimizations, DFG, RemoveSelects, replaced with partial driver                           0
+  Optimizations, DFG, RemoveSelects, replaced with sel from full driver                     0
+  Optimizations, DFG, RemoveSelects, replaced with sel from partial driver                  0
+  Optimizations, DFG, RemoveUnobservable, logic deleted                                     2
+  Optimizations, DFG, RemoveUnobservable, logic removed                                     0
+  Optimizations, DFG, RemoveUnobservable, variables deleted                                 0
+  Optimizations, DFG, RemoveUnobservable, variables removed                                 3
+  Optimizations, DFG, Synthesis, conv / input assignments                                   2
+  Optimizations, DFG, Synthesis, conv / input expressions                                   0
+  Optimizations, DFG, Synthesis, conv / non-representable (dtype)                           0
+  Optimizations, DFG, Synthesis, conv / non-representable (impure)                          0
+  Optimizations, DFG, Synthesis, conv / non-representable (lhs)                             0
+  Optimizations, DFG, Synthesis, conv / non-representable (node)                            0
+  Optimizations, DFG, Synthesis, conv / non-representable (oobsel)                          0
+  Optimizations, DFG, Synthesis, conv / non-representable (unknown)                         0
+  Optimizations, DFG, Synthesis, conv / non-representable (varref)                          0
+  Optimizations, DFG, Synthesis, conv / representable inputs                                2
+  Optimizations, DFG, Synthesis, synt / always blocks considered                            1
+  Optimizations, DFG, Synthesis, synt / always blocks synthesized                           1
+  Optimizations, DFG, Synthesis, synt / continuous assignments considered                   0
+  Optimizations, DFG, Synthesis, synt / continuous assignments synthesized                  0
+  Optimizations, DFG, Synthesis, synt / input CFG cyclic                                    0
+  Optimizations, DFG, Synthesis, synt / input CFG dag                                       0
+  Optimizations, DFG, Synthesis, synt / input CFG sp                                        0
+  Optimizations, DFG, Synthesis, synt / input CFG trivial                                   1
+  Optimizations, DFG, Synthesis, synt / joins using branch condition                        0
+  Optimizations, DFG, Synthesis, synt / joins using path predicate                          0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (array)                           0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (conv)                            0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (ext write)                       0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (false write)                     0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (join input)                      0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (latch)                           0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (loop)                            0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (multidrive)                      0
+  Optimizations, DFG, Synthesis, synt / non-synthesizable (stmt)                            0
+  Optimizations, DFG, Synthesis, synt / reverted (multidrive)                               0
+  Optimizations, DFG, Synthesis, synt / reverted (non-synthesizable)                        0
+  Optimizations, FuncOpt concat splits                                                      0
+  Optimizations, FuncOpt concat trees balanced                                              0
+  Optimizations, Functions inlined                                                          0
+  Optimizations, Gate assign merged                                                         0
+  Optimizations, Gate reads replaced                                                        0
+  Optimizations, Gate signals inlined                                                       0
+  Optimizations, Gate signals not inlined due to cost                                       0
+  Optimizations, Gate sigs deduped                                                          0
+  Optimizations, Hierarchical DPI wrappers with costs                                       0
+  Optimizations, Inline CFuncs, calls inlined                                               6
+  Optimizations, Inline CFuncs, functions inlined                                           5
+  Optimizations, Inline CFuncs, functions removed                                           5
+  Optimizations, Inlined instances                                                          1
+  Optimizations, Interface ToString emitted                                                 0
+  Optimizations, Lifetime postassign deletions                                              0
+  Optimizations, Loop unrolling, Failed - contains fork                                     0
+  Optimizations, Loop unrolling, Failed - contains timing control                           0
+  Optimizations, Loop unrolling, Failed - infinite loop                                     0
+  Optimizations, Loop unrolling, Failed - loop test in sub-statement                        0
+  Optimizations, Loop unrolling, Failed - non-inlined call                                  0
+  Optimizations, Loop unrolling, Failed - reached --unroll-count                            0
+  Optimizations, Loop unrolling, Failed - reached --unroll-stmts                            0
+  Optimizations, Loop unrolling, Failed - unknown loop condition                            0
+  Optimizations, Loop unrolling, Lowered count-set-bits to countones                        0
+  Optimizations, Loop unrolling, Lowered priority-encoder to mostsetbitp1                   0
+  Optimizations, Loop unrolling, Pragma unroll_disable                                      0
+  Optimizations, Loop unrolling, Unrolled iterations                                        0
+  Optimizations, Loop unrolling, Unrolled loops                                             0
+  Optimizations, MergeCond candidate items                                                  2
+  Optimizations, MergeCond longest merge                                                    0
+  Optimizations, MergeCond merged items                                                     0
+  Optimizations, MergeCond merges                                                           0
+  Optimizations, NBA flags shared                                                           0
+  Optimizations, Prelim extracted value to ConstPool                                        0
+  Optimizations, Prelim temporary variables created                                         0
+  Optimizations, Reloop iterations                                                          0
+  Optimizations, Reloops                                                                    0
+  Optimizations, Slice array assignments                                                    0
+  Optimizations, Slice array skips due to size limit                                        0
+  Optimizations, Split always                                                               0
+  Optimizations, Struct/union ToString emitted                                              0
+  Optimizations, Subst, Constant words reinlined                                            0
+  Optimizations, Subst, Substituted temps                                                   0
+  Optimizations, Subst, Whole variable assignments deleted                                  0
+  Optimizations, Subst, Whole variables substituted                                         0
+  Optimizations, Subst, Word assignments deleted                                            0
+  Optimizations, Subst, Words substituted                                                   0
+  Optimizations, Tables created                                                             1
+  Optimizations, Vars localized                                                             4
+  Optimizations, expand limited                                                             0
+  Optimizations, expand wide words                                                          0
+  Optimizations, expand wides                                                               0
+  Output, C++ bytes written                                                             23590
+  Output, C++ files written                                                                 6
+  Peak Memory Usage (MB)                                                                   13
+  Procedures needing initial NBA trigger                                                    0
+  Scheduling, 'act' extra triggers                                                          0
+  Scheduling, 'act' pre triggers                                                            0
+  Scheduling, 'act' sense triggers                                                          0
+  Scheduling, 'ico' change detect triggers                                                  1
+  Scheduling, 'ico' extra triggers                                                          1
+  Scheduling, 'ico' pre triggers                                                            0
+  Scheduling, 'ico' sense triggers                                                          1
+  Scheduling, 'stl' extra triggers                                                          1
+  Scheduling, 'stl' pre triggers                                                            0
+  Scheduling, 'stl' sense triggers                                                          0
+  Scheduling, size of class: clocked                                                        0
+  Scheduling, size of class: combinational                                                  6
+  Scheduling, size of class: final                                                          0
+  Scheduling, size of class: hybrid                                                         0
+  Scheduling, size of class: initial                                                        0
+  Scheduling, size of class: static                                                         0
+  Scheduling, size of region: Active                                                        0
+  Scheduling, size of region: Active Pre                                                    0
+  Scheduling, size of region: NBA                                                           6
+  Scheduling, size of region: Observed                                                      0
+  Scheduling, size of region: Reactive                                                      0
+  Scheduling, size of replicated logic: Active                                              0
+  Scheduling, size of replicated logic: Input                                               6
+  Scheduling, size of replicated logic: NBA                                                 0
+  Scheduling, size of replicated logic: Observed                                            0
+  Scheduling, size of replicated logic: Reactive                                            0
+  Size prediction, Heap, from Var Scopes (bytes)                                            0
+  Size prediction, Model total (bytes)                                                    156
+  Size prediction, Stack (bytes)                                                          156
+  SplitVar, packed variables split automatically                                            0
+  SplitVar, packed variables split due to attribute                                         0
+  SplitVar, unpacked arrays split due to attribute                                          0
+  Tristate, Tristate resolved nets                                                          0
+  Unknowns, else branches created                                                           0
+  Unknowns, variables created                                                               0
+  Warnings, Suppressed DECLFILENAME                                                         1
+
+Performance Statistics:
+
+  Stage, Elapsed time (sec), 001_cells                                               0.000000
+  Stage, Elapsed time (sec), 002_cellsort                                            0.000000
+  Stage, Elapsed time (sec), 003_linkparse                                           0.000000
+  Stage, Elapsed time (sec), 004_linkdot                                             0.001000
+  Stage, Elapsed time (sec), 005_linkresolve                                         0.000000
+  Stage, Elapsed time (sec), 006_linklvalue                                          0.000000
+  Stage, Elapsed time (sec), 007_linkjump                                            0.000000
+  Stage, Elapsed time (sec), 008_linkinc                                             0.000000
+  Stage, Elapsed time (sec), 009_param                                               0.000000
+  Stage, Elapsed time (sec), 010_linkdotparam                                        0.000000
+  Stage, Elapsed time (sec), 011_linklvalue                                          0.000000
+  Stage, Elapsed time (sec), 012_linkwith                                            0.000000
+  Stage, Elapsed time (sec), 013_deadModules                                         0.000000
+  Stage, Elapsed time (sec), 014_width                                               0.000998
+  Stage, Elapsed time (sec), 015_widthcommit                                         0.000000
+  Stage, Elapsed time (sec), 016_const                                               0.000000
+  Stage, Elapsed time (sec), 017_undriven                                            0.000000
+  Stage, Elapsed time (sec), 018_assertnfa                                           0.000000
+  Stage, Elapsed time (sec), 019_assertpre                                           0.000000
+  Stage, Elapsed time (sec), 020_assert                                              0.000000
+  Stage, Elapsed time (sec), 021_wraptop                                             0.000000
+  Stage, Elapsed time (sec), 022_const                                               0.000000
+  Stage, Elapsed time (sec), 023_split_var                                           0.000000
+  Stage, Elapsed time (sec), 024_split_var                                           0.000000
+  Stage, Elapsed time (sec), 025_dearray                                             0.000000
+  Stage, Elapsed time (sec), 026_linkdot                                             0.001000
+  Stage, Elapsed time (sec), 027_begin                                               0.000000
+  Stage, Elapsed time (sec), 028_tristate                                            0.000000
+  Stage, Elapsed time (sec), 029_lift_expr                                           0.000000
+  Stage, Elapsed time (sec), 030_unknown                                             0.000000
+  Stage, Elapsed time (sec), 031_inline                                              0.000000
+  Stage, Elapsed time (sec), 032_linkdot                                             0.000000
+  Stage, Elapsed time (sec), 033_const                                               0.000000
+  Stage, Elapsed time (sec), 034_deadDtypes                                          0.000000
+  Stage, Elapsed time (sec), 035_inst                                                0.000000
+  Stage, Elapsed time (sec), 036_const                                               0.000000
+  Stage, Elapsed time (sec), 037_scope                                               0.000000
+  Stage, Elapsed time (sec), 038_linkdot                                             0.000000
+  Stage, Elapsed time (sec), 039_class                                               0.000000
+  Stage, Elapsed time (sec), 040_const                                               0.000000
+  Stage, Elapsed time (sec), 041_deadDtypesScoped                                    0.000000
+  Stage, Elapsed time (sec), 042_case                                                0.001001
+  Stage, Elapsed time (sec), 043_task                                                0.000000
+  Stage, Elapsed time (sec), 044_name                                                0.000000
+  Stage, Elapsed time (sec), 045_unroll                                              0.000999
+  Stage, Elapsed time (sec), 046_slice                                               0.000000
+  Stage, Elapsed time (sec), 047_const                                               0.000000
+  Stage, Elapsed time (sec), 048_life                                                0.000000
+  Stage, Elapsed time (sec), 049_table                                               0.003004
+  Stage, Elapsed time (sec), 050_const                                               0.000000
+  Stage, Elapsed time (sec), 051_deadDtypesScoped                                    0.000000
+  Stage, Elapsed time (sec), 052_active                                              0.000997
+  Stage, Elapsed time (sec), 053_split                                               0.000000
+  Stage, Elapsed time (sec), 054_dfg-init                                            0.000000
+  Stage, Elapsed time (sec), 055_dfg-astToDfg                                        0.000000
+  Stage, Elapsed time (sec), 056_dfg-removeUnobservable                              0.000000
+  Stage, Elapsed time (sec), 057_dfg-synthesize                                      0.000000
+  Stage, Elapsed time (sec), 058_dfg-extractCyclic                                   0.000000
+  Stage, Elapsed time (sec), 059_dfg-breakCycles                                     0.000000
+  Stage, Elapsed time (sec), 060_dfg-removeSelects                                   0.000000
+  Stage, Elapsed time (sec), 061_dfg-splitAcyclic                                    0.000000
+  Stage, Elapsed time (sec), 062_dfg-inlineVars                                      0.000000
+  Stage, Elapsed time (sec), 063_dfg-cse0                                            0.000000
+  Stage, Elapsed time (sec), 064_dfg-binToOneHot                                     0.000000
+  Stage, Elapsed time (sec), 065_dfg-peephole                                        0.000000
+  Stage, Elapsed time (sec), 066_dfg-pushDownSels                                    0.000000
+  Stage, Elapsed time (sec), 067_dfg-cse1                                            0.000000
+  Stage, Elapsed time (sec), 068_dfg-optimized                                       0.000000
+  Stage, Elapsed time (sec), 069_dfg-regularize                                      0.001002
+  Stage, Elapsed time (sec), 070_dfg-dfgToAst                                        0.000000
+  Stage, Elapsed time (sec), 071_dfg-fini                                            0.000000
+  Stage, Elapsed time (sec), 072_dfg-optimize                                        0.000000
+  Stage, Elapsed time (sec), 073_gate                                                0.000000
+  Stage, Elapsed time (sec), 074_const                                               0.000000
+  Stage, Elapsed time (sec), 075_deadAllScoped                                       0.000000
+  Stage, Elapsed time (sec), 076_reorder                                             0.000000
+  Stage, Elapsed time (sec), 077_delayed                                             0.000000
+  Stage, Elapsed time (sec), 078_activetop                                           0.000000
+  Stage, Elapsed time (sec), 079_sched-gather                                        0.000000
+  Stage, Elapsed time (sec), 080_sched-static                                        0.000000
+  Stage, Elapsed time (sec), 081_sched-initial                                       0.000000
+  Stage, Elapsed time (sec), 082_sched-final                                         0.000000
+  Stage, Elapsed time (sec), 083_sched-break-cycles                                  0.000000
+  Stage, Elapsed time (sec), 084_sched-settle                                        0.000999
+  Stage, Elapsed time (sec), 085_sched-partition                                     0.000000
+  Stage, Elapsed time (sec), 086_sched-replicate                                     0.000000
+  Stage, Elapsed time (sec), 087_sched-create-ico                                    0.000000
+  Stage, Elapsed time (sec), 088_sched-create-triggers                               0.000000
+  Stage, Elapsed time (sec), 089_sched-create-act                                    0.000000
+  Stage, Elapsed time (sec), 090_sched-create-nba                                    0.000000
+  Stage, Elapsed time (sec), 091_sched                                               0.000000
+  Stage, Elapsed time (sec), 092_clock                                               0.000000
+  Stage, Elapsed time (sec), 093_const                                               0.000000
+  Stage, Elapsed time (sec), 094_life                                                0.000000
+  Stage, Elapsed time (sec), 095_life_post                                           0.001000
+  Stage, Elapsed time (sec), 096_const                                               0.000000
+  Stage, Elapsed time (sec), 097_deadAllScoped                                       0.000000
+  Stage, Elapsed time (sec), 098_localize                                            0.000000
+  Stage, Elapsed time (sec), 099_descope                                             0.000000
+  Stage, Elapsed time (sec), 100_combine                                             0.000000
+  Stage, Elapsed time (sec), 101_funcopt                                             0.000000
+  Stage, Elapsed time (sec), 102_const                                               0.000000
+  Stage, Elapsed time (sec), 103_deadAll                                             0.000000
+  Stage, Elapsed time (sec), 104_clean                                               0.000000
+  Stage, Elapsed time (sec), 105_premit                                              0.000000
+  Stage, Elapsed time (sec), 106_expand                                              0.000000
+  Stage, Elapsed time (sec), 107_const_cpp                                           0.000000
+  Stage, Elapsed time (sec), 108_subst                                               0.001004
+  Stage, Elapsed time (sec), 109_const_cpp                                           0.000000
+  Stage, Elapsed time (sec), 110_deadAll                                             0.000000
+  Stage, Elapsed time (sec), 111_merge_cond                                          0.000000
+  Stage, Elapsed time (sec), 112_reloop                                              0.000000
+  Stage, Elapsed time (sec), 113_inlinecfuncs                                        0.000000
+  Stage, Elapsed time (sec), 114_depth                                               0.000000
+  Stage, Elapsed time (sec), 115_branch                                              0.000000
+  Stage, Elapsed time (sec), 116_cast                                                0.000000
+  Stage, Elapsed time (sec), 117_cctors                                              0.000000
+  Stage, Elapsed time (sec), 118_common                                              0.000000
+  Stage, Elapsed time (sec), 119_variableorder-gather                                0.000000
+  Stage, Elapsed time (sec), 120_variableorder-sort                                  0.000000
+  Stage, Elapsed time (sec), 121_variableorder                                       0.000000
+  Stage, Elapsed time (sec), 122_cuse                                                0.000000
+  Stage, Elapsed time (sec), 123_emit                                                0.032000
+  Stage, Elapsed time (sec), 124_final                                               0.000999
+  Stage, Elapsed time (sec), 125_released                                            0.052005
+  Stage, Elapsed time (sec), TOTAL                                                   0.098008
+  Stage, Memory current (MB), 001_cells                                              6.554688
+  Stage, Memory current (MB), 002_cellsort                                           6.609375
+  Stage, Memory current (MB), 003_linkparse                                          6.679688
+  Stage, Memory current (MB), 004_linkdot                                            6.898438
+  Stage, Memory current (MB), 005_linkresolve                                        6.933594
+  Stage, Memory current (MB), 006_linklvalue                                         6.957031
+  Stage, Memory current (MB), 007_linkjump                                           6.988281
+  Stage, Memory current (MB), 008_linkinc                                            7.011719
+  Stage, Memory current (MB), 009_param                                              7.230469
+  Stage, Memory current (MB), 010_linkdotparam                                       7.234375
+  Stage, Memory current (MB), 011_linklvalue                                         7.238281
+  Stage, Memory current (MB), 012_linkwith                                           7.253906
+  Stage, Memory current (MB), 013_deadModules                                        7.367188
+  Stage, Memory current (MB), 014_width                                              7.578125
+  Stage, Memory current (MB), 015_widthcommit                                        7.621094
+  Stage, Memory current (MB), 016_const                                              7.691406
+  Stage, Memory current (MB), 017_undriven                                           7.750000
+  Stage, Memory current (MB), 018_assertnfa                                          7.796875
+  Stage, Memory current (MB), 019_assertpre                                          7.835938
+  Stage, Memory current (MB), 020_assert                                             7.855469
+  Stage, Memory current (MB), 021_wraptop                                            7.871094
+  Stage, Memory current (MB), 022_const                                              7.910156
+  Stage, Memory current (MB), 023_split_var                                          7.968750
+  Stage, Memory current (MB), 024_split_var                                          8.000000
+  Stage, Memory current (MB), 025_dearray                                            8.058594
+  Stage, Memory current (MB), 026_linkdot                                            8.070312
+  Stage, Memory current (MB), 027_begin                                              8.089844
+  Stage, Memory current (MB), 028_tristate                                           8.226562
+  Stage, Memory current (MB), 029_lift_expr                                          8.257812
+  Stage, Memory current (MB), 030_unknown                                            8.281250
+  Stage, Memory current (MB), 031_inline                                             8.390625
+  Stage, Memory current (MB), 032_linkdot                                            8.402344
+  Stage, Memory current (MB), 033_const                                              8.406250
+  Stage, Memory current (MB), 034_deadDtypes                                         8.406250
+  Stage, Memory current (MB), 035_inst                                               8.421875
+  Stage, Memory current (MB), 036_const                                              8.421875
+  Stage, Memory current (MB), 037_scope                                              8.472656
+  Stage, Memory current (MB), 038_linkdot                                            8.496094
+  Stage, Memory current (MB), 039_class                                              8.535156
+  Stage, Memory current (MB), 040_const                                              8.542969
+  Stage, Memory current (MB), 041_deadDtypesScoped                                   8.554688
+  Stage, Memory current (MB), 042_case                                               9.828125
+  Stage, Memory current (MB), 043_task                                               9.878906
+  Stage, Memory current (MB), 044_name                                               9.902344
+  Stage, Memory current (MB), 045_unroll                                             9.957031
+  Stage, Memory current (MB), 046_slice                                              9.976562
+  Stage, Memory current (MB), 047_const                                              9.976562
+  Stage, Memory current (MB), 048_life                                              10.019531
+  Stage, Memory current (MB), 049_table                                             10.542969
+  Stage, Memory current (MB), 050_const                                             10.554688
+  Stage, Memory current (MB), 051_deadDtypesScoped                                  10.511719
+  Stage, Memory current (MB), 052_active                                            10.542969
+  Stage, Memory current (MB), 053_split                                             10.605469
+  Stage, Memory current (MB), 054_dfg-init                                          10.664062
+  Stage, Memory current (MB), 055_dfg-astToDfg                                      10.824219
+  Stage, Memory current (MB), 056_dfg-removeUnobservable                            10.855469
+  Stage, Memory current (MB), 057_dfg-synthesize                                    11.023438
+  Stage, Memory current (MB), 058_dfg-extractCyclic                                 11.031250
+  Stage, Memory current (MB), 059_dfg-breakCycles                                   11.031250
+  Stage, Memory current (MB), 060_dfg-removeSelects                                 11.031250
+  Stage, Memory current (MB), 061_dfg-splitAcyclic                                  11.042969
+  Stage, Memory current (MB), 062_dfg-inlineVars                                    11.042969
+  Stage, Memory current (MB), 063_dfg-cse0                                          11.058594
+  Stage, Memory current (MB), 064_dfg-binToOneHot                                   11.074219
+  Stage, Memory current (MB), 065_dfg-peephole                                      11.121094
+  Stage, Memory current (MB), 066_dfg-pushDownSels                                  11.125000
+  Stage, Memory current (MB), 067_dfg-cse1                                          11.128906
+  Stage, Memory current (MB), 068_dfg-optimized                                     11.136719
+  Stage, Memory current (MB), 069_dfg-regularize                                    11.156250
+  Stage, Memory current (MB), 070_dfg-dfgToAst                                      11.171875
+  Stage, Memory current (MB), 071_dfg-fini                                          11.175781
+  Stage, Memory current (MB), 072_dfg-optimize                                      11.261719
+  Stage, Memory current (MB), 073_gate                                              11.320312
+  Stage, Memory current (MB), 074_const                                             11.320312
+  Stage, Memory current (MB), 075_deadAllScoped                                     11.324219
+  Stage, Memory current (MB), 076_reorder                                           11.355469
+  Stage, Memory current (MB), 077_delayed                                           11.382812
+  Stage, Memory current (MB), 078_activetop                                         11.410156
+  Stage, Memory current (MB), 079_sched-gather                                      11.464844
+  Stage, Memory current (MB), 080_sched-static                                      11.500000
+  Stage, Memory current (MB), 081_sched-initial                                     11.503906
+  Stage, Memory current (MB), 082_sched-final                                       11.507812
+  Stage, Memory current (MB), 083_sched-break-cycles                                11.531250
+  Stage, Memory current (MB), 084_sched-settle                                      11.824219
+  Stage, Memory current (MB), 085_sched-partition                                   11.871094
+  Stage, Memory current (MB), 086_sched-replicate                                   11.894531
+  Stage, Memory current (MB), 087_sched-create-ico                                  12.015625
+  Stage, Memory current (MB), 088_sched-create-triggers                             12.015625
+  Stage, Memory current (MB), 089_sched-create-act                                  12.023438
+  Stage, Memory current (MB), 090_sched-create-nba                                  12.027344
+  Stage, Memory current (MB), 091_sched                                             12.031250
+  Stage, Memory current (MB), 092_clock                                             12.054688
+  Stage, Memory current (MB), 093_const                                             12.136719
+  Stage, Memory current (MB), 094_life                                              12.136719
+  Stage, Memory current (MB), 095_life_post                                         12.160156
+  Stage, Memory current (MB), 096_const                                             12.160156
+  Stage, Memory current (MB), 097_deadAllScoped                                     12.160156
+  Stage, Memory current (MB), 098_localize                                          12.191406
+  Stage, Memory current (MB), 099_descope                                           12.230469
+  Stage, Memory current (MB), 100_combine                                           12.277344
+  Stage, Memory current (MB), 101_funcopt                                           12.312500
+  Stage, Memory current (MB), 102_const                                             12.316406
+  Stage, Memory current (MB), 103_deadAll                                           12.316406
+  Stage, Memory current (MB), 104_clean                                             12.335938
+  Stage, Memory current (MB), 105_premit                                            12.371094
+  Stage, Memory current (MB), 106_expand                                            12.437500
+  Stage, Memory current (MB), 107_const_cpp                                         12.445312
+  Stage, Memory current (MB), 108_subst                                             12.468750
+  Stage, Memory current (MB), 109_const_cpp                                         12.468750
+  Stage, Memory current (MB), 110_deadAll                                           12.468750
+  Stage, Memory current (MB), 111_merge_cond                                        12.519531
+  Stage, Memory current (MB), 112_reloop                                            12.531250
+  Stage, Memory current (MB), 113_inlinecfuncs                                      12.585938
+  Stage, Memory current (MB), 114_depth                                             12.597656
+  Stage, Memory current (MB), 115_branch                                            12.613281
+  Stage, Memory current (MB), 116_cast                                              12.632812
+  Stage, Memory current (MB), 117_cctors                                            12.667969
+  Stage, Memory current (MB), 118_common                                            12.679688
+  Stage, Memory current (MB), 119_variableorder-gather                              12.687500
+  Stage, Memory current (MB), 120_variableorder-sort                                12.707031
+  Stage, Memory current (MB), 121_variableorder                                     12.710938
+  Stage, Memory current (MB), 122_cuse                                              12.722656
+  Stage, Memory current (MB), 123_emit                                              13.285156
+  Stage, Memory current (MB), 124_final                                             13.417969
+  Stage, Memory current (MB), 125_released                                          13.253906
+  Stage, Memory peak (MB), 001_cells                                                 6.558594
+  Stage, Memory peak (MB), 002_cellsort                                              6.613281
+  Stage, Memory peak (MB), 003_linkparse                                             6.683594
+  Stage, Memory peak (MB), 004_linkdot                                               6.902344
+  Stage, Memory peak (MB), 005_linkresolve                                           6.937500
+  Stage, Memory peak (MB), 006_linklvalue                                            6.960938
+  Stage, Memory peak (MB), 007_linkjump                                              6.992188
+  Stage, Memory peak (MB), 008_linkinc                                               7.015625
+  Stage, Memory peak (MB), 009_param                                                 7.234375
+  Stage, Memory peak (MB), 010_linkdotparam                                          7.238281
+  Stage, Memory peak (MB), 011_linklvalue                                            7.242188
+  Stage, Memory peak (MB), 012_linkwith                                              7.257812
+  Stage, Memory peak (MB), 013_deadModules                                           7.371094
+  Stage, Memory peak (MB), 014_width                                                 7.582031
+  Stage, Memory peak (MB), 015_widthcommit                                           7.625000
+  Stage, Memory peak (MB), 016_const                                                 7.695312
+  Stage, Memory peak (MB), 017_undriven                                              7.753906
+  Stage, Memory peak (MB), 018_assertnfa                                             7.800781
+  Stage, Memory peak (MB), 019_assertpre                                             7.839844
+  Stage, Memory peak (MB), 020_assert                                                7.882812
+  Stage, Memory peak (MB), 021_wraptop                                               7.882812
+  Stage, Memory peak (MB), 022_const                                                 7.914062
+  Stage, Memory peak (MB), 023_split_var                                             7.972656
+  Stage, Memory peak (MB), 024_split_var                                             8.003906
+  Stage, Memory peak (MB), 025_dearray                                               8.062500
+  Stage, Memory peak (MB), 026_linkdot                                               8.074219
+  Stage, Memory peak (MB), 027_begin                                                 8.093750
+  Stage, Memory peak (MB), 028_tristate                                              8.230469
+  Stage, Memory peak (MB), 029_lift_expr                                             8.261719
+  Stage, Memory peak (MB), 030_unknown                                               8.285156
+  Stage, Memory peak (MB), 031_inline                                                8.394531
+  Stage, Memory peak (MB), 032_linkdot                                               8.406250
+  Stage, Memory peak (MB), 033_const                                                 8.410156
+  Stage, Memory peak (MB), 034_deadDtypes                                            8.410156
+  Stage, Memory peak (MB), 035_inst                                                  8.425781
+  Stage, Memory peak (MB), 036_const                                                 8.425781
+  Stage, Memory peak (MB), 037_scope                                                 8.476562
+  Stage, Memory peak (MB), 038_linkdot                                               8.500000
+  Stage, Memory peak (MB), 039_class                                                 8.539062
+  Stage, Memory peak (MB), 040_const                                                 8.546875
+  Stage, Memory peak (MB), 041_deadDtypesScoped                                      8.558594
+  Stage, Memory peak (MB), 042_case                                                  9.832031
+  Stage, Memory peak (MB), 043_task                                                  9.882812
+  Stage, Memory peak (MB), 044_name                                                  9.906250
+  Stage, Memory peak (MB), 045_unroll                                                9.960938
+  Stage, Memory peak (MB), 046_slice                                                 9.980469
+  Stage, Memory peak (MB), 047_const                                                 9.980469
+  Stage, Memory peak (MB), 048_life                                                 10.023438
+  Stage, Memory peak (MB), 049_table                                                10.675781
+  Stage, Memory peak (MB), 050_const                                                10.675781
+  Stage, Memory peak (MB), 051_deadDtypesScoped                                     10.675781
+  Stage, Memory peak (MB), 052_active                                               10.675781
+  Stage, Memory peak (MB), 053_split                                                10.675781
+  Stage, Memory peak (MB), 054_dfg-init                                             10.675781
+  Stage, Memory peak (MB), 055_dfg-astToDfg                                         10.828125
+  Stage, Memory peak (MB), 056_dfg-removeUnobservable                               10.859375
+  Stage, Memory peak (MB), 057_dfg-synthesize                                       11.027344
+  Stage, Memory peak (MB), 058_dfg-extractCyclic                                    11.035156
+  Stage, Memory peak (MB), 059_dfg-breakCycles                                      11.035156
+  Stage, Memory peak (MB), 060_dfg-removeSelects                                    11.035156
+  Stage, Memory peak (MB), 061_dfg-splitAcyclic                                     11.046875
+  Stage, Memory peak (MB), 062_dfg-inlineVars                                       11.046875
+  Stage, Memory peak (MB), 063_dfg-cse0                                             11.062500
+  Stage, Memory peak (MB), 064_dfg-binToOneHot                                      11.078125
+  Stage, Memory peak (MB), 065_dfg-peephole                                         11.125000
+  Stage, Memory peak (MB), 066_dfg-pushDownSels                                     11.128906
+  Stage, Memory peak (MB), 067_dfg-cse1                                             11.132812
+  Stage, Memory peak (MB), 068_dfg-optimized                                        11.140625
+  Stage, Memory peak (MB), 069_dfg-regularize                                       11.160156
+  Stage, Memory peak (MB), 070_dfg-dfgToAst                                         11.175781
+  Stage, Memory peak (MB), 071_dfg-fini                                             11.179688
+  Stage, Memory peak (MB), 072_dfg-optimize                                         11.265625
+  Stage, Memory peak (MB), 073_gate                                                 11.324219
+  Stage, Memory peak (MB), 074_const                                                11.324219
+  Stage, Memory peak (MB), 075_deadAllScoped                                        11.328125
+  Stage, Memory peak (MB), 076_reorder                                              11.359375
+  Stage, Memory peak (MB), 077_delayed                                              11.386719
+  Stage, Memory peak (MB), 078_activetop                                            11.414062
+  Stage, Memory peak (MB), 079_sched-gather                                         11.468750
+  Stage, Memory peak (MB), 080_sched-static                                         11.503906
+  Stage, Memory peak (MB), 081_sched-initial                                        11.507812
+  Stage, Memory peak (MB), 082_sched-final                                          11.511719
+  Stage, Memory peak (MB), 083_sched-break-cycles                                   11.535156
+  Stage, Memory peak (MB), 084_sched-settle                                         11.828125
+  Stage, Memory peak (MB), 085_sched-partition                                      11.875000
+  Stage, Memory peak (MB), 086_sched-replicate                                      11.898438
+  Stage, Memory peak (MB), 087_sched-create-ico                                     12.019531
+  Stage, Memory peak (MB), 088_sched-create-triggers                                12.019531
+  Stage, Memory peak (MB), 089_sched-create-act                                     12.027344
+  Stage, Memory peak (MB), 090_sched-create-nba                                     12.031250
+  Stage, Memory peak (MB), 091_sched                                                12.035156
+  Stage, Memory peak (MB), 092_clock                                                12.058594
+  Stage, Memory peak (MB), 093_const                                                12.140625
+  Stage, Memory peak (MB), 094_life                                                 12.140625
+  Stage, Memory peak (MB), 095_life_post                                            12.164062
+  Stage, Memory peak (MB), 096_const                                                12.164062
+  Stage, Memory peak (MB), 097_deadAllScoped                                        12.164062
+  Stage, Memory peak (MB), 098_localize                                             12.195312
+  Stage, Memory peak (MB), 099_descope                                              12.234375
+  Stage, Memory peak (MB), 100_combine                                              12.281250
+  Stage, Memory peak (MB), 101_funcopt                                              12.316406
+  Stage, Memory peak (MB), 102_const                                                12.320312
+  Stage, Memory peak (MB), 103_deadAll                                              12.320312
+  Stage, Memory peak (MB), 104_clean                                                12.339844
+  Stage, Memory peak (MB), 105_premit                                               12.375000
+  Stage, Memory peak (MB), 106_expand                                               12.441406
+  Stage, Memory peak (MB), 107_const_cpp                                            12.449219
+  Stage, Memory peak (MB), 108_subst                                                12.472656
+  Stage, Memory peak (MB), 109_const_cpp                                            12.472656
+  Stage, Memory peak (MB), 110_deadAll                                              12.472656
+  Stage, Memory peak (MB), 111_merge_cond                                           12.523438
+  Stage, Memory peak (MB), 112_reloop                                               12.535156
+  Stage, Memory peak (MB), 113_inlinecfuncs                                         12.589844
+  Stage, Memory peak (MB), 114_depth                                                12.601562
+  Stage, Memory peak (MB), 115_branch                                               12.617188
+  Stage, Memory peak (MB), 116_cast                                                 12.636719
+  Stage, Memory peak (MB), 117_cctors                                               12.671875
+  Stage, Memory peak (MB), 118_common                                               12.683594
+  Stage, Memory peak (MB), 119_variableorder-gather                                 12.691406
+  Stage, Memory peak (MB), 120_variableorder-sort                                   12.710938
+  Stage, Memory peak (MB), 121_variableorder                                        12.714844
+  Stage, Memory peak (MB), 122_cuse                                                 12.726562
+  Stage, Memory peak (MB), 123_emit                                                 13.414062
+  Stage, Memory peak (MB), 124_final                                                13.421875
+  Stage, Memory peak (MB), 125_released                                             13.449219
+  Wall time, Conversion (sec)                                                        0.021006
+  Wall time, Elaboration (sec)                                                       0.001999
+
+Stage Statistics:
+  Stat                              Link      PreOrder  Scoped    WroteAll  WroteFast
+  --------                          -------   -------   -------   -------   -------  
+
+  Branch prediction,                                         11        11         3
+  Branch prediction, VL_UNLIKELY                              3         3         2
+
+  Node count, ACTIVE                                1
+  Node count, ADD                                             4         4         2
+  Node count, ALWAYS                      1         1
+  Node count, AND                                             2         9         2
+  Node count, ARRAYSEL                              1        12        14         6
+  Node count, ASSIGN                                         20        32        11
+  Node count, ASSIGNW                     1         1         2         2         1
+  Node count, BASICDTYPE                 12         4         9        12
+  Node count, CCALL                                          16        10         4
+  Node count, CCAST                                                    16         7
+  Node count, CFILE                                                    10
+  Node count, CFUNC                                          17        13         4
+  Node count, CLOCALSCOPE                                               6         3
+  Node count, COMMENT                                                   6         3
+  Node count, CONCAT                      7
+  Node count, CONST                      13       258       301       305        18
+  Node count, CONSTPOOL                   1         1         1         1
+  Node count, CRESET                                                   12         1
+  Node count, CRETURN                                         6         6         3
+  Node count, CSTMT                                          11        11         3
+  Node count, EXTEND                                          1
+  Node count, GT                                              2         2         1
+  Node count, IF                                             14        14         5
+  Node count, INITARRAY                             1         1         1
+  Node count, INITITEM                            255       255       255
+  Node count, LOOP                                            4         4         2
+  Node count, LOOPTEST                                        4         4         2
+  Node count, LT                                              2         2         1
+  Node count, MODULE                      2         2         2         2
+  Node count, NEQ                                             1         1         1
+  Node count, NETLIST                     1         1         1         1
+  Node count, NOT                                             3         3         1
+  Node count, OR                                                        2         1
+  Node count, RANGE                       2         1         3         3
+  Node count, REPLICATE                   1
+  Node count, SCOPE                       1         2         2         2
+  Node count, SEL                                             5
+  Node count, SELBIT                      8
+  Node count, SENITEM                               1
+  Node count, SENTREE                               1
+  Node count, STMTEXPR                                       10         4         2
+  Node count, TEXT                                           24        24         7
+  Node count, TOPSCOPE                              1         1         1
+  Node count, TYPETABLE                   1         1         1         1
+  Node count, UNPACKARRAYDTYPE                      1         3         3
+  Node count, VAR                         2         3        22        22         4
+  Node count, VARREF                      9         3        68        82        32
+  Node count, VARSCOPE                              3        22         1
+  Node count, VOIDDTYPE                   1         1         1         1
+
+  Node mem %, ACTIVE                             0.19
+  Node mem %, ADD                                          0.39      0.37      1.28
+  Node mem %, ALWAYS                   1.23      0.16
+  Node mem %, AND                                          0.20      0.84      1.28
+  Node mem %, ARRAYSEL                           0.16      1.18      1.31      3.84
+  Node mem %, ASSIGN                                       1.87      2.85      6.68
+  Node mem %, ASSIGNW                  1.17      0.15      0.19      0.18      0.61
+  Node mem %, BASICDTYPE              17.03      0.74      1.02      1.29
+  Node mem %, CCALL                                        2.13      1.26      3.45
+  Node mem %, CCAST                                                  1.57      4.70
+  Node mem %, CFILE                                                  1.17
+  Node mem %, CFUNC                                        3.44      2.49      5.24
+  Node mem %, CLOCALSCOPE                                            0.53      1.82
+  Node mem %, COMMENT                                                0.67      2.30
+  Node mem %, CONCAT                   8.64
+  Node mem %, CONST                   20.85     54.06     38.57     37.12     14.96
+  Node mem %, CONSTPOOL                2.16      0.28      0.17      0.16
+  Node mem %, CRESET                                                 1.12      0.64
+  Node mem %, CRETURN                                      0.56      0.53      1.82
+  Node mem %, CSTMT                                        1.08      1.03      1.92
+  Node mem %, EXTEND                                       0.10
+  Node mem %, GT                                           0.20      0.19      0.64
+  Node mem %, IF                                           1.38      1.31      3.20
+  Node mem %, INITARRAY                          0.20      0.12      0.12
+  Node mem %, INITITEM                          39.05     23.88     22.68
+  Node mem %, LOOP                                         0.39      0.37      1.28
+  Node mem %, LOOPTEST                                     0.39      0.37      1.28
+  Node mem %, LT                                           0.20      0.19      0.64
+  Node mem %, MODULE                   4.81      0.63      0.38      0.37
+  Node mem %, NEQ                                          0.10      0.09      0.64
+  Node mem %, NETLIST                  3.15      0.41      0.25      0.24
+  Node mem %, NOT                                          0.30      0.28      0.64
+  Node mem %, OR                                                     0.19      0.64
+  Node mem %, RANGE                    2.47      0.16      0.30      0.28
+  Node mem %, REPLICATE                1.23
+  Node mem %, SCOPE                    1.60      0.42      0.26      0.24
+  Node mem %, SEL                                          0.57
+  Node mem %, SELBIT                  10.36
+  Node mem %, SENITEM                            0.16
+  Node mem %, SENTREE                            0.16
+  Node mem %, STMTEXPR                                     0.94      0.36      1.21
+  Node mem %, TEXT                                         2.72      2.58      5.15
+  Node mem %, TOPSCOPE                           0.15      0.09      0.09
+  Node mem %, TYPETABLE                3.58      0.47      0.29      0.27
+  Node mem %, UNPACKARRAYDTYPE                   0.19      0.34      0.32
+  Node mem %, VAR                      4.32      0.85      3.79      3.60      4.48
+  Node mem %, VARREF                  16.10      0.70      9.72     11.13     29.67
+  Node mem %, VARSCOPE                           0.53      2.39      0.10
+  Node mem %, VOIDDTYPE                1.30      0.17      0.10      0.10
+
+  Node mem TOTAL (MiB)                    0         0         0         0         0
+
+  Vars Table, width     8 x   256                   1         1         1         1
+
+  Vars, width     1                                           6         6         6
+  Vars, width     8                                 2         3         3         3
+  Vars, width    32                                           4         4         4
+  Vars, width    64                                           8         8         8

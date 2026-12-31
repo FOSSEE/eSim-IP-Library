@@ -1,0 +1,22 @@
+* csa (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 net__u1_c7 net__u1_c6 net__u1_c5 net__u1_c4 net__u1_c3 net__u1_c2 net__u1_c1 net__u1_c0 net__u1_sum7 net__u1_sum6 net__u1_sum5 net__u1_sum4 net__u1_sum3 net__u1_sum2 net__u1_sum1 net__u1_sum0 net__u1_carry7 net__u1_carry6 net__u1_carry5 net__u1_carry4 net__u1_carry3 net__u1_carry2 net__u1_carry1 net__u1_carry0 csa
+u2 0 0 0 0 net__u2_in5 net__u2_in6 net__u2_in7 net__u2_in8 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 adc_bridge_8
+u3 0 0 0 0 0 hi5v 0 hi5v net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 adc_bridge_8
+u4 0 0 0 0 0 0 hi5v hi5v net__u1_c7 net__u1_c6 net__u1_c5 net__u1_c4 net__u1_c3 net__u1_c2 net__u1_c1 net__u1_c0 adc_bridge_8
+u5 net__u1_sum7 net__u1_sum6 net__u1_sum5 net__u1_sum4 net__u1_sum3 net__u1_sum2 net__u1_sum1 net__u1_sum0 unconnected__u5_out1_pad9 unconnected__u5_out2_pad10 unconnected__u5_out3_pad11 unconnected__u5_out4_pad12 net__u5_out5 net__u5_out6 net__u5_out7 net__u5_out8 dac_bridge_8
+u6 net__u1_carry7 net__u1_carry6 net__u1_carry5 net__u1_carry4 net__u1_carry3 net__u1_carry2 net__u1_carry1 net__u1_carry0 unconnected__u6_out1_pad9 unconnected__u6_out2_pad10 unconnected__u6_out3_pad11 unconnected__u6_out4_pad12 net__u6_out5 net__u6_out6 net__u6_out7 net__u6_out8 dac_bridge_8
+u7 net__u5_out6 plot_v1
+u8 net__u5_out5 plot_v1
+u9 net__u5_out8 plot_v1
+u10 net__u5_out7 plot_v1
+u11 net__u6_out5 plot_v1
+u12 net__u6_out7 plot_v1
+u13 net__u6_out6 plot_v1
+u14 net__u6_out8 plot_v1
+v1 net__u2_in5 0 PULSE(0 5 0 1n 80u 160u)
+v2 net__u2_in6 0 PULSE(0 5 0 1n 1n 40u 80u)
+v3 net__u2_in7 0 PULSE(0 5 0 1n 1n 20u 40u)
+v4 net__u2_in8 0 PULSE(0 5 0 1n 1n 10u 20u)
+v5 hi5v 0 DC
+.end

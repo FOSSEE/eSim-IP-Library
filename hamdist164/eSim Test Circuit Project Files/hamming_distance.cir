@@ -1,0 +1,13 @@
+* hamming_distance (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 net__u1_hd3 net__u1_hd2 net__u1_hd1 net__u1_hd0 hamming_distance
+u2 hi5v hi5v hi5v hi5v hi5v hi5v hi5v hi5v net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 adc_bridge_8
+u3 0 0 0 0 0 0 0 net__u3_in8 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 adc_bridge_8
+u4 net__u1_hd3 net__u1_hd2 net__u1_hd1 net__u1_hd0 net__u4_out1 net__u4_out2 net__u4_out3 net__u4_out4 dac_bridge_4
+u5 net__u4_out1 plot_v1
+u6 net__u4_out2 plot_v1
+u7 net__u4_out3 plot_v1
+u8 net__u4_out4 plot_v1
+v1 hi5v 0 DC
+v2 net__u3_in8 0 pulse
+.end

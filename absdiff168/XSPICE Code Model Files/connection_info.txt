@@ -1,0 +1,3 @@
+	A                   input   8
+	B                   input   8
+	DIFF                output  8

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1e3a5f"/>
+  </marker>
+</defs>
+<rect width="760" height="240" fill="#f8fafc" rx="12"/>
+<text x="380.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">8-bit Leading Zero Detector (LZD) — lzd85</text>
+<rect x="230" y="56" width="300" height="144" rx="10" fill="#e0f2fe" stroke="#1e3a5f" stroke-width="2.5"/>
+<text x="380.0" y="94" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#0c4a6e">leading_zero_detector</text>
+<text x="380.0" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">(8 in / 5 out)</text>
+<text x="380.0" y="130.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#1e293b">MSB-to-LSB Priority Check</text>
+<text x="380.0" y="150.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#1e293b">All-Zero: count=8, valid=0</text>
+<line x1="70" y1="128.0" x2="226" y2="128.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="150" y="120.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">A[7:0]</text>
+<line x1="530" y1="104.0" x2="690" y2="104.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="610" y="96.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">count[3:0]</text>
+<line x1="530" y1="152.0" x2="690" y2="152.0" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="610" y="144.0" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#0f172a">valid</text>
+<text x="380.0" y="224" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Combinational Digital IP | Verilog HDL + eSim (NgVeri / NgSpice)</text>
+</svg>

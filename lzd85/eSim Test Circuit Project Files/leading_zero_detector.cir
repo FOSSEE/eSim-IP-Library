@@ -1,0 +1,14 @@
+* leading_zero_detector (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 net__u1_count3 net__u1_count2 net__u1_count1 net__u1_count0 net__u1_valid0 leading_zero_detector
+u2 0 0 net__u2_in3 0 hi5v 0 0 0 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 adc_bridge_8
+u3 net__u1_count3 net__u1_count2 net__u1_count1 net__u1_count0 net__u3_out1 net__u3_out2 net__u3_out3 net__u3_out4 dac_bridge_4
+u4 net__u1_valid0 net__u4_out1 dac_bridge_1
+u5 net__u3_out1 plot_v1
+u6 net__u3_out3 plot_v1
+u7 net__u3_out4 plot_v1
+u8 net__u3_out2 plot_v1
+u9 net__u4_out1 plot_v1
+v1 net__u2_in3 0 pulse
+v2 hi5v 0 DC
+.end

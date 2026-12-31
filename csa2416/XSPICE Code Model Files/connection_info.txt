@@ -1,0 +1,5 @@
+	A                   input   8
+	B                   input   8
+	C                   input   8
+	SUM                 output  8
+	CARRY               output  8

@@ -1,0 +1,16 @@
+* Gray-to-Binary_Converter (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_g7 net__u1_g6 net__u1_g5 net__u1_g4 net__u1_g3 net__u1_g2 net__u1_g1 net__u1_g0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 gray_to_binary
+u2 0 hi5v net__u2_in3 0 0 0 0 0 net__u1_g7 net__u1_g6 net__u1_g5 net__u1_g4 net__u1_g3 net__u1_g2 net__u1_g1 net__u1_g0 adc_bridge_8
+u3 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 net__u3_out1 net__u3_out2 net__u3_out3 net__u3_out4 net__u3_out5 net__u3_out6 net__u3_out7 net__u3_out8 dac_bridge_8
+u4 net__u3_out1 plot_v1
+u5 net__u3_out2 plot_v1
+u6 net__u3_out3 plot_v1
+u7 net__u3_out5 plot_v1
+u8 net__u3_out4 plot_v1
+u9 net__u3_out6 plot_v1
+u10 net__u3_out7 plot_v1
+u11 net__u3_out8 plot_v1
+v1 hi5v 0 DC
+v2 net__u2_in3 0 pulse
+.end

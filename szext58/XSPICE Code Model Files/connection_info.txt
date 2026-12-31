@@ -1,0 +1,3 @@
+	data_in             input   4
+	mode                input   1
+	data_out            output  8
