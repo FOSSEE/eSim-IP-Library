@@ -1,0 +1,40 @@
+* bresenham_line_drawing (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_x09 net__u1_x08 net__u1_x07 net__u1_x06 net__u1_x05 net__u1_x04 net__u1_x03 net__u1_x02 net__u1_x01 net__u1_x00 net__u1_y09 net__u1_y08 net__u1_y07 net__u1_y06 net__u1_y05 net__u1_y04 net__u1_y03 net__u1_y02 net__u1_y01 net__u1_y00 net__u1_x19 net__u1_x18 net__u1_x17 net__u1_x16 net__u1_x15 net__u1_x14 net__u1_x13 net__u1_x12 net__u1_x11 net__u1_x10 net__u1_y19 net__u1_y18 net__u1_y17 net__u1_y16 net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 net__u1_start0 net__u1_pixel_x9 net__u1_pixel_x8 net__u1_pixel_x7 net__u1_pixel_x6 net__u1_pixel_x5 net__u1_pixel_x4 net__u1_pixel_x3 net__u1_pixel_x2 net__u1_pixel_x1 net__u1_pixel_x0 net__u1_pixel_y9 net__u1_pixel_y8 net__u1_pixel_y7 net__u1_pixel_y6 net__u1_pixel_y5 net__u1_pixel_y4 net__u1_pixel_y3 net__u1_pixel_y2 net__u1_pixel_y1 net__u1_pixel_y0 net__u1_pixel_valid0 net__u1_done0 bresenham_line
+u2 net__u16_out1 plot_v1
+u3 net__u16_out2 plot_v1
+u4 net__u16_out3 plot_v1
+u5 net__u16_out4 plot_v1
+u6 net__u16_out5 plot_v1
+u7 net__u16_out6 plot_v1
+u8 net__u16_out7 plot_v1
+u9 net__u16_out8 plot_v1
+u10 net__u19_out1 plot_v1
+u11 net__u19_out2 plot_v1
+u12 net__u19_out3 plot_v1
+u13 net__u19_out4 plot_v1
+u14 net__u19_out5 plot_v1
+u15 net__u19_out6 plot_v1
+u16 net__u1_pixel_x9 net__u1_pixel_x8 net__u1_pixel_x7 net__u1_pixel_x6 net__u1_pixel_x5 net__u1_pixel_x4 net__u1_pixel_x3 net__u1_pixel_x2 net__u16_out1 net__u16_out2 net__u16_out3 net__u16_out4 net__u16_out5 net__u16_out6 net__u16_out7 net__u16_out8 dac_bridge_8
+u17 net__u19_out7 plot_v1
+u18 net__u19_out8 plot_v1
+u19 net__u1_pixel_x1 net__u1_pixel_x0 net__u1_pixel_y9 net__u1_pixel_y8 net__u1_pixel_y7 net__u1_pixel_y6 net__u1_pixel_y5 net__u1_pixel_y4 net__u19_out1 net__u19_out2 net__u19_out3 net__u19_out4 net__u19_out5 net__u19_out6 net__u19_out7 net__u19_out8 dac_bridge_8
+u20 net__u26_out1 plot_v1
+u21 net__u26_out2 plot_v1
+u22 net__u26_out3 plot_v1
+u23 net__u26_out4 plot_v1
+u24 net__u26_out5 plot_v1
+u25 net__u26_out6 plot_v1
+u26 net__u1_pixel_y3 net__u1_pixel_y2 net__u1_pixel_y1 net__u1_pixel_y0 net__u1_pixel_valid0 net__u1_done0 net__u26_out1 net__u26_out2 net__u26_out3 net__u26_out4 net__u26_out5 net__u26_out6 dac_bridge_6
+u27 0 0 0 0 0 0 0 0 net__u1_x09 net__u1_x08 net__u1_x07 net__u1_x06 net__u1_x05 net__u1_x04 net__u1_x03 net__u1_x02 adc_bridge_8
+u28 0 0 0 0 0 0 0 0 net__u1_x01 net__u1_x00 net__u1_y09 net__u1_y08 net__u1_y07 net__u1_y06 net__u1_y05 net__u1_y04 adc_bridge_8
+u29 0 0 0 0 0 0 0 0 net__u1_y03 net__u1_y02 net__u1_y01 net__u1_y00 net__u1_x19 net__u1_x18 net__u1_x17 net__u1_x16 adc_bridge_8
+u30 0 0 0 high 0 high 0 0 net__u1_x15 net__u1_x14 net__u1_x13 net__u1_x12 net__u1_x11 net__u1_x10 net__u1_y19 net__u1_y18 adc_bridge_8
+u31 0 0 0 0 0 0 high high net__u1_y17 net__u1_y16 net__u1_y15 net__u1_y14 net__u1_y13 net__u1_y12 net__u1_y11 net__u1_y10 adc_bridge_8
+u32 net__u32_in1 net__u32_in2 net__u1_clk0 net__u1_rst0 adc_bridge_2
+u33 net__u33_in1 net__u1_start0 adc_bridge_1
+v1 net__u32_in1 0 pulse
+v2 net__u32_in2 0 pulse
+v3 net__u33_in1 0 pulse
+v4 high 0 3V
+.end

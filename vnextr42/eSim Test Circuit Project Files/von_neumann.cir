@@ -1,0 +1,12 @@
+* von_neumann (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 rnd_bit 0 100000
+r2 rnd_valid 0 100000
+u1 net__u1_clk0 net__u1_rst_n0 net__u1_raw_bit_in0 net__u1_raw_valid_in0 net__u1_rnd_bit_out0 net__u1_rnd_valid_out0 von_neumann_extractor
+u2 net__u2_in1 net__u2_in2 net__u2_in3 net__u2_in4 net__u1_clk0 net__u1_rst_n0 net__u1_raw_bit_in0 net__u1_raw_valid_in0 adc_bridge_4
+u3 net__u1_rnd_bit_out0 net__u1_rnd_valid_out0 rnd_bit rnd_valid dac_bridge_2
+v1 net__u2_in1 0 pulse
+v2 net__u2_in2 0 pulse
+v3 net__u2_in3 0 pulse
+v4 net__u2_in4 0 DC
+.end

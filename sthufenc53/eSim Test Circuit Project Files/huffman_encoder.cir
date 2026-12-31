@@ -1,0 +1,23 @@
+* huffman_encoder (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 o7 low 1000
+r2 o6 low 1000
+r3 o5 low 1000
+r4 o4 low 1000
+r5 o3 low 1000
+r6 o2 low 1000
+r7 o1 low 1000
+r8 o0 low 1000
+r9 valid low 1000
+r10 busy low 1000
+u1 net__u1_clk0 net__u1_rst_n0 net__u1_in_valid0 net__u1_in_last0 net__u1_in_symbol7 net__u1_in_symbol6 net__u1_in_symbol5 net__u1_in_symbol4 net__u1_in_symbol3 net__u1_in_symbol2 net__u1_in_symbol1 net__u1_in_symbol0 net__u1_out_byte7 net__u1_out_byte6 net__u1_out_byte5 net__u1_out_byte4 net__u1_out_byte3 net__u1_out_byte2 net__u1_out_byte1 net__u1_out_byte0 net__u1_out_valid0 net__u1_busy0 huffman_encoder
+u2 low high low low low low low high net__u1_in_symbol7 net__u1_in_symbol6 net__u1_in_symbol5 net__u1_in_symbol4 net__u1_in_symbol3 net__u1_in_symbol2 net__u1_in_symbol1 net__u1_in_symbol0 adc_bridge_8
+u3 net__u3_in1 net__u3_in2 net__u3_in3 net__u3_in4 net__u1_clk0 net__u1_rst_n0 net__u1_in_valid0 net__u1_in_last0 adc_bridge_4
+u4 net__u1_out_byte7 net__u1_out_byte6 net__u1_out_byte5 net__u1_out_byte4 net__u1_out_byte3 net__u1_out_byte2 net__u1_out_byte1 net__u1_out_byte0 o7 o6 o5 o4 o3 o2 o1 o0 dac_bridge_8
+u5 net__u1_out_valid0 net__u1_busy0 valid busy dac_bridge_2
+v1 net__u3_in1 low pulse
+v2 net__u3_in2 low pulse
+v3 high low DC
+v4 net__u3_in3 low pulse
+v5 net__u3_in4 low pulse
+.end

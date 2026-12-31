@@ -1,0 +1,24 @@
+* karatsuba_8bit (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 net__u1_p15 net__u1_p14 net__u1_p13 net__u1_p12 net__u1_p11 net__u1_p10 net__u1_p9 net__u1_p8 net__u1_p7 net__u1_p6 net__u1_p5 net__u1_p4 net__u1_p3 net__u1_p2 net__u1_p1 net__u1_p0 karatsuba_8bit
+u2 b7 b6 b5 b4 b3 b2 b1 b0 net__u1_b7 net__u1_b6 net__u1_b5 net__u1_b4 net__u1_b3 net__u1_b2 net__u1_b1 net__u1_b0 adc_bridge_8
+u3 a7 a6 a5 a4 a3 a2 a1 a0 net__u1_a7 net__u1_a6 net__u1_a5 net__u1_a4 net__u1_a3 net__u1_a2 net__u1_a1 net__u1_a0 adc_bridge_8
+u4 net__u1_p7 net__u1_p6 net__u1_p5 net__u1_p4 net__u1_p3 net__u1_p2 net__u1_p1 net__u1_p0 p8 p7 p6 p5 p4 p3 p2 p1 dac_bridge_8
+u5 net__u1_p15 net__u1_p14 net__u1_p13 net__u1_p12 net__u1_p11 net__u1_p10 net__u1_p9 net__u1_p8 p16 p15 p14 p13 p12 p11 p10 p9 dac_bridge_8
+v1 a7 0 DC
+v2 a6 0 DC
+v3 a5 0 DC
+v4 a4 0 DC
+v5 a3 0 DC
+v6 a2 0 DC
+v7 a1 0 DC
+v8 a0 0 DC
+v9 b7 0 DC
+v10 b6 0 DC
+v11 b5 0 DC
+v12 b4 0 DC
+v13 b3 0 DC
+v14 b2 0 DC
+v15 b1 0 DC
+v16 b0 0 DC
+.end
